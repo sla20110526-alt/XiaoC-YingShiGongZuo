@@ -486,9 +486,457 @@
       "sha256": "dea867928792b39b764fd24721cc8c0bc35d9e380808d5e0887d81257f5989a1",
       "bytes": 2557,
       "relation": "verbatim"
+    },
+    {
+      "source_path": "D:/003-AI制作/003-Codex/Codex影视制作系统 Skill/InTheMoodForLoveStyleProfiles/00-证据审计与适用边界.md",
+      "library_path": "大师／作品 Profile/_配套资料/花样年华-v001/00-证据审计与适用边界.md",
+      "source_sha256": "29563f34a670cb96a9bb9b3c3b306a7cc91b5acedaa718a87db00d00c1978c61",
+      "sha256": "29563f34a670cb96a9bb9b3c3b306a7cc91b5acedaa718a87db00d00c1978c61",
+      "bytes": 9890,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "D:/003-AI制作/003-Codex/Codex影视制作系统 Skill/InTheMoodForLoveStyleProfiles/01-导演风格-Profile.md",
+      "library_path": "大师／作品 Profile/导演/《花样年华》导演风格 Profile@v001.md",
+      "source_sha256": "15804a20d102e6df1d303d0e4defa89277fed3efa2da99a8733ff77023b66b5b",
+      "sha256": "15804a20d102e6df1d303d0e4defa89277fed3efa2da99a8733ff77023b66b5b",
+      "bytes": 7600,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "D:/003-AI制作/003-Codex/Codex影视制作系统 Skill/InTheMoodForLoveStyleProfiles/02-镜头设计-Profile.md",
+      "library_path": "大师／作品 Profile/摄影/《花样年华》镜头设计 Profile@v001.md",
+      "source_sha256": "18ba7de00d3417d4fc76fac99788e9a4234af4d84f0337ee81b0d0ccb71f4152",
+      "sha256": "18ba7de00d3417d4fc76fac99788e9a4234af4d84f0337ee81b0d0ccb71f4152",
+      "bytes": 7131,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "D:/003-AI制作/003-Codex/Codex影视制作系统 Skill/InTheMoodForLoveStyleProfiles/03-光影风格-Profile.md",
+      "library_path": "大师／作品 Profile/灯光/《花样年华》光影风格 Profile@v001.md",
+      "source_sha256": "6dfbec8458e72dcae9ac436eb96820b0b16f252c8308d5079947b0f229f4a00c",
+      "sha256": "6dfbec8458e72dcae9ac436eb96820b0b16f252c8308d5079947b0f229f4a00c",
+      "bytes": 7239,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "D:/003-AI制作/003-Codex/Codex影视制作系统 Skill/InTheMoodForLoveStyleProfiles/04-运镜风格-Profile.md",
+      "library_path": "大师／作品 Profile/摄影/《花样年华》运镜风格 Profile@v001.md",
+      "source_sha256": "b2b26c5effbb4555a830d3ac2027fd93b9a77cadee68056ab39f1ef2cf76459f",
+      "sha256": "b2b26c5effbb4555a830d3ac2027fd93b9a77cadee68056ab39f1ef2cf76459f",
+      "bytes": 7098,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "D:/003-AI制作/003-Codex/Codex影视制作系统 Skill/skills/in-the-mood-for-love-directing-style/agents/openai.yaml",
+      "library_path": "专业 Skill/创作方法与风格应用/导演/in-the-mood-for-love-directing-style/v001/agents/openai.yaml",
+      "source_sha256": "ed881db021d7d380c36f102d53cb1ad71012a4eaa99134b52439abe0eeeece07",
+      "sha256": "ed881db021d7d380c36f102d53cb1ad71012a4eaa99134b52439abe0eeeece07",
+      "bytes": 302,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "D:/003-AI制作/003-Codex/Codex影视制作系统 Skill/skills/in-the-mood-for-love-directing-style/references/evidence-boundaries.md",
+      "library_path": "专业 Skill/创作方法与风格应用/导演/in-the-mood-for-love-directing-style/v001/references/evidence-boundaries.md",
+      "source_sha256": "7d399f885d8debae925e4f842c4e53eba55c2bc15c3d6ad8ed7386f524a0684b",
+      "sha256": "7d399f885d8debae925e4f842c4e53eba55c2bc15c3d6ad8ed7386f524a0684b",
+      "bytes": 1406,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "D:/003-AI制作/003-Codex/Codex影视制作系统 Skill/skills/in-the-mood-for-love-directing-style/references/profile.md",
+      "library_path": "专业 Skill/创作方法与风格应用/导演/in-the-mood-for-love-directing-style/v001/references/profile.md",
+      "source_sha256": "06bc48a1d24fe6ecabca5b6daaf918c2a476c1d2bad361f5f408bae585a71c98",
+      "sha256": "06bc48a1d24fe6ecabca5b6daaf918c2a476c1d2bad361f5f408bae585a71c98",
+      "bytes": 2240,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "D:/003-AI制作/003-Codex/Codex影视制作系统 Skill/skills/in-the-mood-for-love-directing-style/SKILL.md",
+      "library_path": "专业 Skill/创作方法与风格应用/导演/in-the-mood-for-love-directing-style/v001/SKILL.md",
+      "source_sha256": "24d7fb529ece24a9e6510b197b90a8dbad1a370f5d71cd77cf2aab3890d67bce",
+      "sha256": "24d7fb529ece24a9e6510b197b90a8dbad1a370f5d71cd77cf2aab3890d67bce",
+      "bytes": 3342,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "D:/003-AI制作/003-Codex/Codex影视制作系统 Skill/skills/in-the-mood-for-love-shot-design/agents/openai.yaml",
+      "library_path": "专业 Skill/创作方法与风格应用/摄影/in-the-mood-for-love-shot-design/v001/agents/openai.yaml",
+      "source_sha256": "4ec6c4e3cfcc19ff1eeb03ea394fc28424b11a75dd7af0dcc9282ee7483c3ffb",
+      "sha256": "4ec6c4e3cfcc19ff1eeb03ea394fc28424b11a75dd7af0dcc9282ee7483c3ffb",
+      "bytes": 304,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "D:/003-AI制作/003-Codex/Codex影视制作系统 Skill/skills/in-the-mood-for-love-shot-design/references/evidence-boundaries.md",
+      "library_path": "专业 Skill/创作方法与风格应用/摄影/in-the-mood-for-love-shot-design/v001/references/evidence-boundaries.md",
+      "source_sha256": "d31f7f8793191486c23285df1ba78c7ab3871be75c88fe8a4d2f1d7290d739b4",
+      "sha256": "d31f7f8793191486c23285df1ba78c7ab3871be75c88fe8a4d2f1d7290d739b4",
+      "bytes": 1123,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "D:/003-AI制作/003-Codex/Codex影视制作系统 Skill/skills/in-the-mood-for-love-shot-design/references/profile.md",
+      "library_path": "专业 Skill/创作方法与风格应用/摄影/in-the-mood-for-love-shot-design/v001/references/profile.md",
+      "source_sha256": "cc3d817900a2431822b1ec62da7f594987a9cbf4d6929a7e1ff6d56de3cdadc6",
+      "sha256": "cc3d817900a2431822b1ec62da7f594987a9cbf4d6929a7e1ff6d56de3cdadc6",
+      "bytes": 2087,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "D:/003-AI制作/003-Codex/Codex影视制作系统 Skill/skills/in-the-mood-for-love-shot-design/SKILL.md",
+      "library_path": "专业 Skill/创作方法与风格应用/摄影/in-the-mood-for-love-shot-design/v001/SKILL.md",
+      "source_sha256": "dcea096d9350c2c8739a7fa6d1de3fc45d0d42ac0d0e2670af8d3fb0e1752b27",
+      "sha256": "dcea096d9350c2c8739a7fa6d1de3fc45d0d42ac0d0e2670af8d3fb0e1752b27",
+      "bytes": 3107,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "D:/003-AI制作/003-Codex/Codex影视制作系统 Skill/skills/in-the-mood-for-love-lighting-style/agents/openai.yaml",
+      "library_path": "专业 Skill/创作方法与风格应用/灯光/in-the-mood-for-love-lighting-style/v001/agents/openai.yaml",
+      "source_sha256": "976cfb5c4057d66619a336c0424f0d02ac83134531bc44c6d628b642d5bae82e",
+      "sha256": "976cfb5c4057d66619a336c0424f0d02ac83134531bc44c6d628b642d5bae82e",
+      "bytes": 301,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "D:/003-AI制作/003-Codex/Codex影视制作系统 Skill/skills/in-the-mood-for-love-lighting-style/references/evidence-boundaries.md",
+      "library_path": "专业 Skill/创作方法与风格应用/灯光/in-the-mood-for-love-lighting-style/v001/references/evidence-boundaries.md",
+      "source_sha256": "5267667807a26a75fe9848e14afea3f5ee1ac15a7845a4a44685b4efce528d16",
+      "sha256": "5267667807a26a75fe9848e14afea3f5ee1ac15a7845a4a44685b4efce528d16",
+      "bytes": 1168,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "D:/003-AI制作/003-Codex/Codex影视制作系统 Skill/skills/in-the-mood-for-love-lighting-style/references/profile.md",
+      "library_path": "专业 Skill/创作方法与风格应用/灯光/in-the-mood-for-love-lighting-style/v001/references/profile.md",
+      "source_sha256": "654e966a25a1e2e0e23bd1c0b37e794660526c1e8657865ccad764afc9cb3236",
+      "sha256": "654e966a25a1e2e0e23bd1c0b37e794660526c1e8657865ccad764afc9cb3236",
+      "bytes": 2112,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "D:/003-AI制作/003-Codex/Codex影视制作系统 Skill/skills/in-the-mood-for-love-lighting-style/SKILL.md",
+      "library_path": "专业 Skill/创作方法与风格应用/灯光/in-the-mood-for-love-lighting-style/v001/SKILL.md",
+      "source_sha256": "717c67e778252a4ab3b7df602687263507e912f854adb6ea7fbd9748637f974c",
+      "sha256": "717c67e778252a4ab3b7df602687263507e912f854adb6ea7fbd9748637f974c",
+      "bytes": 3252,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "D:/003-AI制作/003-Codex/Codex影视制作系统 Skill/skills/in-the-mood-for-love-camera-movement/agents/openai.yaml",
+      "library_path": "专业 Skill/创作方法与风格应用/摄影/in-the-mood-for-love-camera-movement/v001/agents/openai.yaml",
+      "source_sha256": "e616eccd46eae3c8efb12370cbdff608d0090f2b821856ee14e5c12bba77605c",
+      "sha256": "e616eccd46eae3c8efb12370cbdff608d0090f2b821856ee14e5c12bba77605c",
+      "bytes": 305,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "D:/003-AI制作/003-Codex/Codex影视制作系统 Skill/skills/in-the-mood-for-love-camera-movement/references/evidence-boundaries.md",
+      "library_path": "专业 Skill/创作方法与风格应用/摄影/in-the-mood-for-love-camera-movement/v001/references/evidence-boundaries.md",
+      "source_sha256": "9f9a6bce4cbfb8bc210d58d6d4ff1d247aa9b596415fd1bed4fe7d3b5dd84433",
+      "sha256": "9f9a6bce4cbfb8bc210d58d6d4ff1d247aa9b596415fd1bed4fe7d3b5dd84433",
+      "bytes": 1404,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "D:/003-AI制作/003-Codex/Codex影视制作系统 Skill/skills/in-the-mood-for-love-camera-movement/references/profile.md",
+      "library_path": "专业 Skill/创作方法与风格应用/摄影/in-the-mood-for-love-camera-movement/v001/references/profile.md",
+      "source_sha256": "36ead4088f8075fec8257793950c8e636d113be48d12c7d6665c271dae59af88",
+      "sha256": "36ead4088f8075fec8257793950c8e636d113be48d12c7d6665c271dae59af88",
+      "bytes": 1874,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "D:/003-AI制作/003-Codex/Codex影视制作系统 Skill/skills/in-the-mood-for-love-camera-movement/SKILL.md",
+      "library_path": "专业 Skill/创作方法与风格应用/摄影/in-the-mood-for-love-camera-movement/v001/SKILL.md",
+      "source_sha256": "10e01c491489cfe60df7db8b25180ebb7a9b2f0b75b366dfbe76bb4513ac325f",
+      "sha256": "10e01c491489cfe60df7db8b25180ebb7a9b2f0b75b366dfbe76bb4513ac325f",
+      "bytes": 3179,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "D:/003-AI制作/003-Codex/Codex影视制作系统 Skill/NanjingPhotoStudioStyleProfiles/00-证据审计与适用边界.md",
+      "library_path": "大师／作品 Profile/_配套资料/南京照相馆-v001/00-证据审计与适用边界.md",
+      "source_sha256": "ff4ad140337eed034eb69979cd45868e7d333a722b6f4abc72b234004d6e7cf3",
+      "sha256": "ff4ad140337eed034eb69979cd45868e7d333a722b6f4abc72b234004d6e7cf3",
+      "bytes": 7508,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "D:/003-AI制作/003-Codex/Codex影视制作系统 Skill/NanjingPhotoStudioStyleProfiles/01-导演风格-Profile.md",
+      "library_path": "大师／作品 Profile/导演/《南京照相馆》导演风格 Profile@v001.md",
+      "source_sha256": "fa43e61a90263bc8167746ba021718e07e09bf91e84e27d7a2ba18e710a04d89",
+      "sha256": "fa43e61a90263bc8167746ba021718e07e09bf91e84e27d7a2ba18e710a04d89",
+      "bytes": 8723,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "D:/003-AI制作/003-Codex/Codex影视制作系统 Skill/NanjingPhotoStudioStyleProfiles/02-摄影风格-Profile.md",
+      "library_path": "大师／作品 Profile/摄影/《南京照相馆》摄影风格 Profile@v001.md",
+      "source_sha256": "cd74975c9ec1876002e98243a156f3c8fe513d7053328453cdc44aa6e0b55884",
+      "sha256": "cd74975c9ec1876002e98243a156f3c8fe513d7053328453cdc44aa6e0b55884",
+      "bytes": 6496,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "D:/003-AI制作/003-Codex/Codex影视制作系统 Skill/NanjingPhotoStudioStyleProfiles/03-光影风格-Profile.md",
+      "library_path": "大师／作品 Profile/灯光/《南京照相馆》光影风格 Profile@v001.md",
+      "source_sha256": "4b0a97112f92ef12161e9c4d253e2be6420037a2bcc0fc20d6c17f500c00bead",
+      "sha256": "4b0a97112f92ef12161e9c4d253e2be6420037a2bcc0fc20d6c17f500c00bead",
+      "bytes": 6915,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "D:/003-AI制作/003-Codex/Codex影视制作系统 Skill/NanjingPhotoStudioStyleProfiles/04-表演风格-Profile.md",
+      "library_path": "大师／作品 Profile/表演/《南京照相馆》表演风格 Profile@v001.md",
+      "source_sha256": "c1c76e5935c4df4ba6342408361fdd691e68457b17129b0258a3288c15a64fef",
+      "sha256": "c1c76e5935c4df4ba6342408361fdd691e68457b17129b0258a3288c15a64fef",
+      "bytes": 8643,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "D:/003-AI制作/003-Codex/Codex影视制作系统 Skill/skills/nanjing-photo-studio-directing-style/agents/openai.yaml",
+      "library_path": "专业 Skill/创作方法与风格应用/导演/nanjing-photo-studio-directing-style/v001/agents/openai.yaml",
+      "source_sha256": "b8b791ca022fa324290603656f2cb9b7e22e41dc5fa773d3e0ad34facd7fd9e3",
+      "sha256": "b8b791ca022fa324290603656f2cb9b7e22e41dc5fa773d3e0ad34facd7fd9e3",
+      "bytes": 308,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "D:/003-AI制作/003-Codex/Codex影视制作系统 Skill/skills/nanjing-photo-studio-directing-style/references/evidence-boundaries.md",
+      "library_path": "专业 Skill/创作方法与风格应用/导演/nanjing-photo-studio-directing-style/v001/references/evidence-boundaries.md",
+      "source_sha256": "9b355f054277031f6a250ab15377ab36e6eb6bcbb7d13bba3be14a6c6d6af225",
+      "sha256": "9b355f054277031f6a250ab15377ab36e6eb6bcbb7d13bba3be14a6c6d6af225",
+      "bytes": 1518,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "D:/003-AI制作/003-Codex/Codex影视制作系统 Skill/skills/nanjing-photo-studio-directing-style/references/profile.md",
+      "library_path": "专业 Skill/创作方法与风格应用/导演/nanjing-photo-studio-directing-style/v001/references/profile.md",
+      "source_sha256": "e50bd55726fe15384bd0110a11aadac0d3619b32a7b9aeb7462a6b7f7649714e",
+      "sha256": "e50bd55726fe15384bd0110a11aadac0d3619b32a7b9aeb7462a6b7f7649714e",
+      "bytes": 3951,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "D:/003-AI制作/003-Codex/Codex影视制作系统 Skill/skills/nanjing-photo-studio-directing-style/SKILL.md",
+      "library_path": "专业 Skill/创作方法与风格应用/导演/nanjing-photo-studio-directing-style/v001/SKILL.md",
+      "source_sha256": "2643229679960e6919721d967bccac550a2c93266413c72e01de5bf79474c4f1",
+      "sha256": "2643229679960e6919721d967bccac550a2c93266413c72e01de5bf79474c4f1",
+      "bytes": 3300,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "D:/003-AI制作/003-Codex/Codex影视制作系统 Skill/skills/nanjing-photo-studio-cinematography-style/agents/openai.yaml",
+      "library_path": "专业 Skill/创作方法与风格应用/摄影/nanjing-photo-studio-cinematography-style/v001/agents/openai.yaml",
+      "source_sha256": "071ff03a805bfeabd8def268bbc3e665a18969bd4c1541f2f10c0fa41f1ff6ea",
+      "sha256": "071ff03a805bfeabd8def268bbc3e665a18969bd4c1541f2f10c0fa41f1ff6ea",
+      "bytes": 328,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "D:/003-AI制作/003-Codex/Codex影视制作系统 Skill/skills/nanjing-photo-studio-cinematography-style/references/evidence-boundaries.md",
+      "library_path": "专业 Skill/创作方法与风格应用/摄影/nanjing-photo-studio-cinematography-style/v001/references/evidence-boundaries.md",
+      "source_sha256": "dc915731aa91e43f22023f2bb0188de3ac5629a52d59508aca7d55158f5bfde6",
+      "sha256": "dc915731aa91e43f22023f2bb0188de3ac5629a52d59508aca7d55158f5bfde6",
+      "bytes": 1229,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "D:/003-AI制作/003-Codex/Codex影视制作系统 Skill/skills/nanjing-photo-studio-cinematography-style/references/profile.md",
+      "library_path": "专业 Skill/创作方法与风格应用/摄影/nanjing-photo-studio-cinematography-style/v001/references/profile.md",
+      "source_sha256": "421e56b29cc08b4b54fee34b8665feec50ca43a8a896e18fcf90718ba69f108f",
+      "sha256": "421e56b29cc08b4b54fee34b8665feec50ca43a8a896e18fcf90718ba69f108f",
+      "bytes": 3478,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "D:/003-AI制作/003-Codex/Codex影视制作系统 Skill/skills/nanjing-photo-studio-cinematography-style/SKILL.md",
+      "library_path": "专业 Skill/创作方法与风格应用/摄影/nanjing-photo-studio-cinematography-style/v001/SKILL.md",
+      "source_sha256": "7c52ee2a7bbab10bc946f34eba82e11593d8432efb543c31a90c427d2b0f8fff",
+      "sha256": "7c52ee2a7bbab10bc946f34eba82e11593d8432efb543c31a90c427d2b0f8fff",
+      "bytes": 2884,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "D:/003-AI制作/003-Codex/Codex影视制作系统 Skill/skills/nanjing-photo-studio-lighting-style/agents/openai.yaml",
+      "library_path": "专业 Skill/创作方法与风格应用/灯光/nanjing-photo-studio-lighting-style/v001/agents/openai.yaml",
+      "source_sha256": "306ce696c5eca9a8bbe1468b67fc69f71734bcdc12b0b7d7fffaad734e07e726",
+      "sha256": "306ce696c5eca9a8bbe1468b67fc69f71734bcdc12b0b7d7fffaad734e07e726",
+      "bytes": 313,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "D:/003-AI制作/003-Codex/Codex影视制作系统 Skill/skills/nanjing-photo-studio-lighting-style/references/evidence-boundaries.md",
+      "library_path": "专业 Skill/创作方法与风格应用/灯光/nanjing-photo-studio-lighting-style/v001/references/evidence-boundaries.md",
+      "source_sha256": "31cae9eedc8d7a2182e2bb17d4d96317ec4fc35eb2714fab6cade17b159e00ad",
+      "sha256": "31cae9eedc8d7a2182e2bb17d4d96317ec4fc35eb2714fab6cade17b159e00ad",
+      "bytes": 1226,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "D:/003-AI制作/003-Codex/Codex影视制作系统 Skill/skills/nanjing-photo-studio-lighting-style/references/profile.md",
+      "library_path": "专业 Skill/创作方法与风格应用/灯光/nanjing-photo-studio-lighting-style/v001/references/profile.md",
+      "source_sha256": "16bcd660ec48ab608ceecee4271c5dd95e66d3233262cae8cb03e72e641685f6",
+      "sha256": "16bcd660ec48ab608ceecee4271c5dd95e66d3233262cae8cb03e72e641685f6",
+      "bytes": 3623,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "D:/003-AI制作/003-Codex/Codex影视制作系统 Skill/skills/nanjing-photo-studio-lighting-style/SKILL.md",
+      "library_path": "专业 Skill/创作方法与风格应用/灯光/nanjing-photo-studio-lighting-style/v001/SKILL.md",
+      "source_sha256": "cf3651611456df047fbb5e0cb75176c825f1f8cbfee0fe6a50e1ad684fa08995",
+      "sha256": "cf3651611456df047fbb5e0cb75176c825f1f8cbfee0fe6a50e1ad684fa08995",
+      "bytes": 2923,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "D:/003-AI制作/003-Codex/Codex影视制作系统 Skill/skills/nanjing-photo-studio-performance-style/agents/openai.yaml",
+      "library_path": "专业 Skill/创作方法与风格应用/表演/nanjing-photo-studio-performance-style/v001/agents/openai.yaml",
+      "source_sha256": "8b0aae64873ea88c8ecf03813e7fc133b4d9df3f010bbf2c63e9b4061065e617",
+      "sha256": "8b0aae64873ea88c8ecf03813e7fc133b4d9df3f010bbf2c63e9b4061065e617",
+      "bytes": 316,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "D:/003-AI制作/003-Codex/Codex影视制作系统 Skill/skills/nanjing-photo-studio-performance-style/references/evidence-boundaries.md",
+      "library_path": "专业 Skill/创作方法与风格应用/表演/nanjing-photo-studio-performance-style/v001/references/evidence-boundaries.md",
+      "source_sha256": "402703da34b03635df50ecf3e148f9aae155cd6cbb16087febc7f7011451ebde",
+      "sha256": "402703da34b03635df50ecf3e148f9aae155cd6cbb16087febc7f7011451ebde",
+      "bytes": 1403,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "D:/003-AI制作/003-Codex/Codex影视制作系统 Skill/skills/nanjing-photo-studio-performance-style/references/profile.md",
+      "library_path": "专业 Skill/创作方法与风格应用/表演/nanjing-photo-studio-performance-style/v001/references/profile.md",
+      "source_sha256": "c4acd636cc01ec59e5c962b6eb70020db51487fc12a6813b4e06fa49efd7a7a2",
+      "sha256": "c4acd636cc01ec59e5c962b6eb70020db51487fc12a6813b4e06fa49efd7a7a2",
+      "bytes": 4411,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "D:/003-AI制作/003-Codex/Codex影视制作系统 Skill/skills/nanjing-photo-studio-performance-style/SKILL.md",
+      "library_path": "专业 Skill/创作方法与风格应用/表演/nanjing-photo-studio-performance-style/v001/SKILL.md",
+      "source_sha256": "32bbbd0cdef2ab44c2fde55cc572a98793863e3e6e4259aaef030971f73dae1b",
+      "sha256": "32bbbd0cdef2ab44c2fde55cc572a98793863e3e6e4259aaef030971f73dae1b",
+      "bytes": 3110,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "../小虫的影视生产流-Skills/能力建设候选/修订_2026-11-09/blender-previz/agents/openai.yaml",
+      "library_path": "专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/agents/openai.yaml",
+      "source_sha256": "31d94329dc08463d53caac7809656046d14c6631f772e61a0f8c3df0205fdbce",
+      "sha256": "31d94329dc08463d53caac7809656046d14c6631f772e61a0f8c3df0205fdbce",
+      "bytes": 366,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "../小虫的影视生产流-Skills/能力建设候选/修订_2026-11-09/blender-previz/references/astra-blender-basis.md",
+      "library_path": "专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/references/astra-blender-basis.md",
+      "source_sha256": "5eb6e91878bfacd9752c6473e3173dcc891dbd0312313517945b590d8f0ea171",
+      "sha256": "5eb6e91878bfacd9752c6473e3173dcc891dbd0312313517945b590d8f0ea171",
+      "bytes": 2590,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "../小虫的影视生产流-Skills/能力建设候选/修订_2026-11-09/blender-previz/references/execution.md",
+      "library_path": "专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/references/execution.md",
+      "source_sha256": "e5c661a5600c4502827f4bf796083093daa1c90608dd62fbabca580436c300b7",
+      "sha256": "e5c661a5600c4502827f4bf796083093daa1c90608dd62fbabca580436c300b7",
+      "bytes": 2125,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "../小虫的影视生产流-Skills/能力建设候选/修订_2026-11-09/blender-previz/references/input-contract.md",
+      "library_path": "专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/references/input-contract.md",
+      "source_sha256": "79372f5fe9c3ddd80ac08465d97a87f7ddb0ba2e80d3a79bb3511ceddfe1275b",
+      "sha256": "79372f5fe9c3ddd80ac08465d97a87f7ddb0ba2e80d3a79bb3511ceddfe1275b",
+      "bytes": 2124,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "../小虫的影视生产流-Skills/能力建设候选/修订_2026-11-09/blender-previz/references/output-contract.md",
+      "library_path": "专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/references/output-contract.md",
+      "source_sha256": "77978d5ce83ff1aec220540612e44062a03d4e6b518cfe10f21131e96bb4decf",
+      "sha256": "77978d5ce83ff1aec220540612e44062a03d4e6b518cfe10f21131e96bb4decf",
+      "bytes": 2367,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "../小虫的影视生产流-Skills/能力建设候选/修订_2026-11-09/blender-previz/references/validation.md",
+      "library_path": "专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/references/validation.md",
+      "source_sha256": "0f58caf06958feacab7a2a5daa9a0de60677502d43814af034842eea38baa087",
+      "sha256": "0f58caf06958feacab7a2a5daa9a0de60677502d43814af034842eea38baa087",
+      "bytes": 1969,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.0/runtime/engine-source/blender/scene_builder.py",
+      "library_path": "专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/runtime/engine-source/blender/scene_builder.py",
+      "source_sha256": "9dcb5d118f01d443bb83f66eb1aa74a8620d24ed2004996718690b657d839534",
+      "sha256": "9dcb5d118f01d443bb83f66eb1aa74a8620d24ed2004996718690b657d839534",
+      "bytes": 20847,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.0/runtime/engine-source/engine/blender_driver.py",
+      "library_path": "专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/runtime/engine-source/engine/blender_driver.py",
+      "source_sha256": "a64cdf4c97576042bf02f4160f928519c6b10492de6872331540b24713be326f",
+      "sha256": "a64cdf4c97576042bf02f4160f928519c6b10492de6872331540b24713be326f",
+      "bytes": 6777,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.0/runtime/engine-source/examples/selected-shot.json",
+      "library_path": "专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/runtime/engine-source/examples/selected-shot.json",
+      "source_sha256": "7661e43c0b6725a567a5d81294482b684ac587f3337bfef714fde890203f3bf8",
+      "sha256": "7661e43c0b6725a567a5d81294482b684ac587f3337bfef714fde890203f3bf8",
+      "bytes": 2193,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.0/runtime/engine-source/README.md",
+      "library_path": "专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/runtime/engine-source/README.md",
+      "source_sha256": "c444a1d8b6d8d6194e0552d99d3f90e01950201f0e2c3fdaa3a8a33d72407bad",
+      "sha256": "c444a1d8b6d8d6194e0552d99d3f90e01950201f0e2c3fdaa3a8a33d72407bad",
+      "bytes": 2100,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.0/runtime/engine-source/run_previz.py",
+      "library_path": "专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/runtime/engine-source/run_previz.py",
+      "source_sha256": "e54d9c9529e44c3f9e2167ddd768996d1b2abc5e92a9eedd351a1738cbe37daa",
+      "sha256": "e54d9c9529e44c3f9e2167ddd768996d1b2abc5e92a9eedd351a1738cbe37daa",
+      "bytes": 9661,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.0/runtime/engine-source/schemas/previz-scene-v0.1.schema.json",
+      "library_path": "专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/runtime/engine-source/schemas/previz-scene-v0.1.schema.json",
+      "source_sha256": "dea867928792b39b764fd24721cc8c0bc35d9e380808d5e0887d81257f5989a1",
+      "sha256": "dea867928792b39b764fd24721cc8c0bc35d9e380808d5e0887d81257f5989a1",
+      "bytes": 2557,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "../小虫的影视生产流-Skills/能力建设候选/修订_2026-11-09/blender-previz/scripts/check_runtime.py",
+      "library_path": "专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/scripts/check_runtime.py",
+      "source_sha256": "eca8ee137a02aae45576ec0b1a9f9be6beca99fd9f6eaf2631edf3baa05c0988",
+      "sha256": "eca8ee137a02aae45576ec0b1a9f9be6beca99fd9f6eaf2631edf3baa05c0988",
+      "bytes": 3250,
+      "relation": "verbatim"
+    },
+    {
+      "source_path": "../小虫的影视生产流-Skills/能力建设候选/修订_2026-11-09/blender-previz/SKILL.md",
+      "library_path": "专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/SKILL.md",
+      "source_sha256": "8bc24397d18a3874bb3a6a2072b4fa6bcaf58091bd9d31a0c0625d0975889f64",
+      "sha256": "8bc24397d18a3874bb3a6a2072b4fa6bcaf58091bd9d31a0c0625d0975889f64",
+      "bytes": 4498,
+      "relation": "verbatim"
     }
   ],
-  "updated_at": "2026-09-07T01:00:51+08:00",
+  "updated_at": "2026-11-09",
   "generated_files": [
     {
       "library_path": "专业 Skill/创作方法与风格应用/导演/train-to-busan-film-profile/1.0/SOURCE.md",
@@ -503,6 +951,13 @@
       "bytes": 3436,
       "relation": "generated",
       "purpose": "记录用户确认、0.1.0 适用边界、引擎依赖和实际验证"
+    },
+    {
+      "library_path": "专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/SOURCE.md",
+      "sha256": "c51e017a7ea33e49b768df6690cf4b690c9480af1558cd6e139edf1eab56054b",
+      "bytes": 2005,
+      "relation": "generated",
+      "purpose": "记录 0.1.1 登记资产名交接维护依据、版本保留及未重跑渲染的验证边界"
     }
   ]
 }

@@ -1,0 +1,4 @@
+interface:
+  display_name: "《花样年华》镜头设计"
+  short_description: "用旁观机位、遮挡、反射、关系分层与重复机位制作分镜"
+  default_prompt: "使用 $in-the-mood-for-love-shot-design，以《花样年华》提炼出的镜头语法设计这个原创场景的分镜。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "《花样年华》运镜风格"
+  short_description: "以固定机位为基线，只在关系变化时使用稀缺而有启停的运镜"
+  default_prompt: "使用 $in-the-mood-for-love-camera-movement，以《花样年华》提炼出的运动语法设计这个原创场景。"

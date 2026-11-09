@@ -1,11 +1,11 @@
 {
-  "entries": 38,
-  "profiles": 31,
-  "packaged_skills": 6,
+  "entries": 55,
+  "profiles": 39,
+  "packaged_skills": 15,
   "external_skill_sources": 1,
-  "copied_files": 70,
-  "sha256_checks": "原文收存文件与来源一致；适配文件分别核对来源与归档校验值；所有已登记来源保持未变。",
-  "local_markdown_links_checked": 87,
+  "copied_files": 126,
+  "sha256_checks": "各归档文件按对应版本的来源与校验值核对；历史来源记录保留，版本内容不覆盖。",
+  "local_markdown_links_checked": 143,
   "broken_links": 0,
   "utf8": "通过",
   "json": "通过",
@@ -38,13 +38,61 @@
       "id": "blender-previz",
       "version": "0.1.0",
       "yaml": "通过"
+    },
+    {
+      "id": "in-the-mood-for-love-directing-style",
+      "version": "v001",
+      "yaml": "通过"
+    },
+    {
+      "id": "in-the-mood-for-love-shot-design",
+      "version": "v001",
+      "yaml": "通过"
+    },
+    {
+      "id": "in-the-mood-for-love-lighting-style",
+      "version": "v001",
+      "yaml": "通过"
+    },
+    {
+      "id": "in-the-mood-for-love-camera-movement",
+      "version": "v001",
+      "yaml": "通过"
+    },
+    {
+      "id": "nanjing-photo-studio-directing-style",
+      "version": "v001",
+      "yaml": "通过"
+    },
+    {
+      "id": "nanjing-photo-studio-cinematography-style",
+      "version": "v001",
+      "yaml": "通过"
+    },
+    {
+      "id": "nanjing-photo-studio-lighting-style",
+      "version": "v001",
+      "yaml": "通过"
+    },
+    {
+      "id": "nanjing-photo-studio-performance-style",
+      "version": "v001",
+      "yaml": "通过"
+    },
+    {
+      "id": "blender-previz",
+      "version": "0.1.1",
+      "yaml": "通过"
     }
   ],
-  "new_system_integration": "专业控制部与共享库入口已接入；blender-previz 0.1.0 已归档并完成本机安装",
+  "new_system_integration": "22 岗位准确版本入口与 Blender Previz 0.1.1 命名补丁已接入共享目录；本机状态以安装回执及当前检查为准",
   "notes": [
     "H3 官方兼容性字段按原文保存；入库完整性检查不代表新版接入或生成效果验证。",
     "《釜山行》1.0 按 1 项综合专业 Skill 归档，内附 Profile 不另计。能力侧交接规则已适配；声音部分不采用。原始 6 个文件保持未变；本次未复核原片或验证实际生成效果。",
-    "blender-previz 0.1.0 以显式启动的局部镜头预演 Skill 入库；TEST01 全段与单镜头闭环验证通过。真实资产通用导入、多节点动线和复杂运镜仍待具体项目验证。"
+    "blender-previz 0.1.0 以显式启动的局部镜头预演 Skill 入库；TEST01 全段与单镜头闭环验证通过。真实资产通用导入、多节点动线和复杂运镜仍待具体项目验证。",
+    "《花样年华》4 张作品 Profile 与 4 个独立专业 Skill 按 v001 归档；已完成全片时间轴接触表、40 个连续片段、密集序列、高清帧与字幕的交叉验证。自动镜头检测漏切与 SDR 映射限制持续有效。",
+    "《南京照相馆》4 张作品 Profile 与 4 个独立专业 Skill 按 v001 补入正式共享库；项目仓库与本机安装副本同版同内容，原证据与声音限制持续有效。",
+    "2026-11-09 新增 blender-previz 0.1.1：只修正登记资产名交接；0.1.0 及既有共享版本原字节保留，本补丁未重跑 Blender 渲染。"
   ],
   "quick_validate": [
     {
@@ -83,6 +131,60 @@
       "version": "0.1.0",
       "exit_code": 0,
       "result": "Skill is valid!"
+    },
+    {
+      "id": "in-the-mood-for-love-directing-style",
+      "version": "v001",
+      "exit_code": 0,
+      "result": "Skill is valid!"
+    },
+    {
+      "id": "in-the-mood-for-love-shot-design",
+      "version": "v001",
+      "exit_code": 0,
+      "result": "Skill is valid!"
+    },
+    {
+      "id": "in-the-mood-for-love-lighting-style",
+      "version": "v001",
+      "exit_code": 0,
+      "result": "Skill is valid!"
+    },
+    {
+      "id": "in-the-mood-for-love-camera-movement",
+      "version": "v001",
+      "exit_code": 0,
+      "result": "Skill is valid!"
+    },
+    {
+      "id": "nanjing-photo-studio-directing-style",
+      "version": "v001",
+      "exit_code": 0,
+      "result": "Skill is valid!"
+    },
+    {
+      "id": "nanjing-photo-studio-cinematography-style",
+      "version": "v001",
+      "exit_code": 0,
+      "result": "Skill is valid!"
+    },
+    {
+      "id": "nanjing-photo-studio-lighting-style",
+      "version": "v001",
+      "exit_code": 0,
+      "result": "Skill is valid!"
+    },
+    {
+      "id": "nanjing-photo-studio-performance-style",
+      "version": "v001",
+      "exit_code": 0,
+      "result": "Skill is valid!"
+    },
+    {
+      "id": "blender-previz",
+      "version": "0.1.1",
+      "exit_code": 0,
+      "result": "Skill is valid!"
     }
   ],
   "creative_method_categories": [
@@ -103,7 +205,7 @@
   "technical_preview_categories": [
     "Blender"
   ],
-  "catalog_sha256": "dc446b040987f0cc331e273da2b77620611b126d9bb830654ecd81eb410072f2",
+  "catalog_sha256": "51a48645880397dc6c479b89ef622a0c9ab3f39c8dd6a9552381d53c426e7748",
   "blender_previz": {
     "version": "0.1.0",
     "formal_files": 15,
@@ -117,9 +219,43 @@
     "blender_version": "5.2.1 LTS",
     "ffmpeg_version": "9.0"
   },
-  "updated_at": "2026-09-07T01:00:51+08:00",
+  "updated_at": "2026-11-09",
   "adapted_files": 4,
-  "generated_files": 2,
-  "source_backed_files": 74,
-  "archived_content_files": 76
+  "generated_files": 3,
+  "source_backed_files": 130,
+  "archived_content_files": 133,
+  "in_the_mood_for_love": {
+    "version": "v001",
+    "profiles": 4,
+    "skills": 4,
+    "archived_files": 21,
+    "installed_files": 16,
+    "status": "selectable",
+    "manifest_sha256": "e4e739c3afdda403ab6da69f234544752dbac3b6588d53da01a7ac14b6929"
+  },
+  "nanjing_photo_studio": {
+    "version": "v001",
+    "profiles": 4,
+    "skills": 4,
+    "archived_files": 21,
+    "installed_files": 16,
+    "status": "selectable",
+    "manifest_sha256": "647db489da1a39cae0b99d298775251164f1e0cb5c3c096f90bda07ab6e2ef68"
+  },
+  "unique_packaged_skills": 14,
+  "blender_previz_0_1_1": {
+    "version": "0.1.1",
+    "formal_files": 15,
+    "candidate_files_compared": 8,
+    "engine_files_unchanged": 6,
+    "index_resources": 15,
+    "source_records": 15,
+    "validation_scope": "结构、文件哈希和命名交接规则；未重新运行 Blender 渲染",
+    "runtime_status": "本轮未运行；启动具体预演时检查实际依赖",
+    "installed_files": 15,
+    "installed_files_changed": 3,
+    "install_hash_mismatches": 0,
+    "new_markdown_links_checked": 20,
+    "broken_new_links": 0
+  }
 }

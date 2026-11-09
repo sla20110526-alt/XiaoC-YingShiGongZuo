@@ -1,0 +1,4 @@
+interface:
+  display_name: "《花样年华》导演风格"
+  short_description: "用社会目光、重复变奏、间接证据与空场余韵设计原创场景"
+  default_prompt: "使用 $in-the-mood-for-love-directing-style，以《花样年华》提炼出的导演方法设计这个原创场景。"

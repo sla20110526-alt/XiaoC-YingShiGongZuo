@@ -1,0 +1,4 @@
+interface:
+  display_name: "《南京照相馆》表演风格"
+  short_description: "把任务、反应链、称谓、重复、幅度与余震转成可排练表演方案"
+  default_prompt: "使用 $nanjing-photo-studio-performance-style，以《南京照相馆》提炼出的表演语法设计这个原创场景。"

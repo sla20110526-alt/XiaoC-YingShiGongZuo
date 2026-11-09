@@ -512,7 +512,279 @@
       },
       "independent_dependencies": [],
       "boundary": "仅在用户显式启动后处理其点名的疑难镜头或局部人物动线；不替代分镜创作，不批量预演未点名镜头，不装配最终视频 Prompt。当前通用能力以基础代理、每角色一段起终点移动、固定机位和硬切为主；正式资产导入、多节点动线与复杂运镜须按实际任务验证。"
+    },
+    {
+      "id": "PRF-ITMFL-DIR",
+      "version": "v001",
+      "selectable": true,
+      "reason": "用户已确认正式入库；保持证据边界并按需选用",
+      "minimum_resources": [],
+      "resources": {
+        "大师／作品 Profile/导演/《花样年华》导演风格 Profile@v001.md": "15804a20d102e6df1d303d0e4defa89277fed3efa2da99a8733ff77023b66b5b",
+        "大师／作品 Profile/_配套资料/花样年华-v001/00-证据审计与适用边界.md": "29563f34a670cb96a9bb9b3c3b306a7cc91b5acedaa718a87db00d00c1978c61"
+      },
+      "independent_dependencies": [],
+      "boundary": "只复用可迁移方法，不复制原片人物、台词、情节、服装、音乐或具体镜头；技术参数和声音结论受证据边界限制。"
+    },
+    {
+      "id": "PRF-ITMFL-SHOT",
+      "version": "v001",
+      "selectable": true,
+      "reason": "用户已确认正式入库；保持证据边界并按需选用",
+      "minimum_resources": [],
+      "resources": {
+        "大师／作品 Profile/摄影/《花样年华》镜头设计 Profile@v001.md": "18ba7de00d3417d4fc76fac99788e9a4234af4d84f0337ee81b0d0ccb71f4152",
+        "大师／作品 Profile/_配套资料/花样年华-v001/00-证据审计与适用边界.md": "29563f34a670cb96a9bb9b3c3b306a7cc91b5acedaa718a87db00d00c1978c61"
+      },
+      "independent_dependencies": [],
+      "boundary": "只复用可迁移方法，不复制原片人物、台词、情节、服装、音乐或具体镜头；技术参数和声音结论受证据边界限制。"
+    },
+    {
+      "id": "PRF-ITMFL-LGT",
+      "version": "v001",
+      "selectable": true,
+      "reason": "用户已确认正式入库；保持证据边界并按需选用",
+      "minimum_resources": [],
+      "resources": {
+        "大师／作品 Profile/灯光/《花样年华》光影风格 Profile@v001.md": "6dfbec8458e72dcae9ac436eb96820b0b16f252c8308d5079947b0f229f4a00c",
+        "大师／作品 Profile/_配套资料/花样年华-v001/00-证据审计与适用边界.md": "29563f34a670cb96a9bb9b3c3b306a7cc91b5acedaa718a87db00d00c1978c61"
+      },
+      "independent_dependencies": [],
+      "boundary": "只复用可迁移方法，不复制原片人物、台词、情节、服装、音乐或具体镜头；技术参数和声音结论受证据边界限制。"
+    },
+    {
+      "id": "PRF-ITMFL-MOVE",
+      "version": "v001",
+      "selectable": true,
+      "reason": "用户已确认正式入库；保持证据边界并按需选用",
+      "minimum_resources": [],
+      "resources": {
+        "大师／作品 Profile/摄影/《花样年华》运镜风格 Profile@v001.md": "b2b26c5effbb4555a830d3ac2027fd93b9a77cadee68056ab39f1ef2cf76459f",
+        "大师／作品 Profile/_配套资料/花样年华-v001/00-证据审计与适用边界.md": "29563f34a670cb96a9bb9b3c3b306a7cc91b5acedaa718a87db00d00c1978c61"
+      },
+      "independent_dependencies": [],
+      "boundary": "只复用可迁移方法，不复制原片人物、台词、情节、服装、音乐或具体镜头；技术参数和声音结论受证据边界限制。"
+    },
+    {
+      "id": "in-the-mood-for-love-directing-style",
+      "version": "v001",
+      "selectable": true,
+      "reason": "用户已确认正式入库；结构验证通过并完成本机安装",
+      "minimum_resources": [
+        "专业 Skill/创作方法与风格应用/导演/in-the-mood-for-love-directing-style/v001/references/profile.md"
+      ],
+      "resources": {
+        "专业 Skill/创作方法与风格应用/导演/in-the-mood-for-love-directing-style/v001/agents/openai.yaml": "ed881db021d7d380c36f102d53cb1ad71012a4eaa99134b52439abe0eeeece07",
+        "专业 Skill/创作方法与风格应用/导演/in-the-mood-for-love-directing-style/v001/references/evidence-boundaries.md": "7d399f885d8debae925e4f842c4e53eba55c2bc15c3d6ad8ed7386f524a0684b",
+        "专业 Skill/创作方法与风格应用/导演/in-the-mood-for-love-directing-style/v001/references/profile.md": "06bc48a1d24fe6ecabca5b6daaf918c2a476c1d2bad361f5f408bae585a71c98",
+        "专业 Skill/创作方法与风格应用/导演/in-the-mood-for-love-directing-style/v001/SKILL.md": "24d7fb529ece24a9e6510b197b90a8dbad1a370f5d71cd77cf2aab3890d67bce"
+      },
+      "independent_dependencies": [],
+      "boundary": "只复用可迁移方法，不复制原片表面元素；不虚构资料包不能证明的器材、焦段、灯位、曝光、速度或声音参数。"
+    },
+    {
+      "id": "in-the-mood-for-love-shot-design",
+      "version": "v001",
+      "selectable": true,
+      "reason": "用户已确认正式入库；结构验证通过并完成本机安装",
+      "minimum_resources": [
+        "专业 Skill/创作方法与风格应用/摄影/in-the-mood-for-love-shot-design/v001/references/profile.md"
+      ],
+      "resources": {
+        "专业 Skill/创作方法与风格应用/摄影/in-the-mood-for-love-shot-design/v001/agents/openai.yaml": "4ec6c4e3cfcc19ff1eeb03ea394fc28424b11a75dd7af0dcc9282ee7483c3ffb",
+        "专业 Skill/创作方法与风格应用/摄影/in-the-mood-for-love-shot-design/v001/references/evidence-boundaries.md": "d31f7f8793191486c23285df1ba78c7ab3871be75c88fe8a4d2f1d7290d739b4",
+        "专业 Skill/创作方法与风格应用/摄影/in-the-mood-for-love-shot-design/v001/references/profile.md": "cc3d817900a2431822b1ec62da7f594987a9cbf4d6929a7e1ff6d56de3cdadc6",
+        "专业 Skill/创作方法与风格应用/摄影/in-the-mood-for-love-shot-design/v001/SKILL.md": "dcea096d9350c2c8739a7fa6d1de3fc45d0d42ac0d0e2670af8d3fb0e1752b27"
+      },
+      "independent_dependencies": [],
+      "boundary": "只复用可迁移方法，不复制原片表面元素；不虚构资料包不能证明的器材、焦段、灯位、曝光、速度或声音参数。"
+    },
+    {
+      "id": "in-the-mood-for-love-lighting-style",
+      "version": "v001",
+      "selectable": true,
+      "reason": "用户已确认正式入库；结构验证通过并完成本机安装",
+      "minimum_resources": [
+        "专业 Skill/创作方法与风格应用/灯光/in-the-mood-for-love-lighting-style/v001/references/profile.md"
+      ],
+      "resources": {
+        "专业 Skill/创作方法与风格应用/灯光/in-the-mood-for-love-lighting-style/v001/agents/openai.yaml": "976cfb5c4057d66619a336c0424f0d02ac83134531bc44c6d628b642d5bae82e",
+        "专业 Skill/创作方法与风格应用/灯光/in-the-mood-for-love-lighting-style/v001/references/evidence-boundaries.md": "5267667807a26a75fe9848e14afea3f5ee1ac15a7845a4a44685b4efce528d16",
+        "专业 Skill/创作方法与风格应用/灯光/in-the-mood-for-love-lighting-style/v001/references/profile.md": "654e966a25a1e2e0e23bd1c0b37e794660526c1e8657865ccad764afc9cb3236",
+        "专业 Skill/创作方法与风格应用/灯光/in-the-mood-for-love-lighting-style/v001/SKILL.md": "717c67e778252a4ab3b7df602687263507e912f854adb6ea7fbd9748637f974c"
+      },
+      "independent_dependencies": [],
+      "boundary": "只复用可迁移方法，不复制原片表面元素；不虚构资料包不能证明的器材、焦段、灯位、曝光、速度或声音参数。"
+    },
+    {
+      "id": "in-the-mood-for-love-camera-movement",
+      "version": "v001",
+      "selectable": true,
+      "reason": "用户已确认正式入库；结构验证通过并完成本机安装",
+      "minimum_resources": [
+        "专业 Skill/创作方法与风格应用/摄影/in-the-mood-for-love-camera-movement/v001/references/profile.md"
+      ],
+      "resources": {
+        "专业 Skill/创作方法与风格应用/摄影/in-the-mood-for-love-camera-movement/v001/agents/openai.yaml": "e616eccd46eae3c8efb12370cbdff608d0090f2b821856ee14e5c12bba77605c",
+        "专业 Skill/创作方法与风格应用/摄影/in-the-mood-for-love-camera-movement/v001/references/evidence-boundaries.md": "9f9a6bce4cbfb8bc210d58d6d4ff1d247aa9b596415fd1bed4fe7d3b5dd84433",
+        "专业 Skill/创作方法与风格应用/摄影/in-the-mood-for-love-camera-movement/v001/references/profile.md": "36ead4088f8075fec8257793950c8e636d113be48d12c7d6665c271dae59af88",
+        "专业 Skill/创作方法与风格应用/摄影/in-the-mood-for-love-camera-movement/v001/SKILL.md": "10e01c491489cfe60df7db8b25180ebb7a9b2f0b75b366dfbe76bb4513ac325f"
+      },
+      "independent_dependencies": [],
+      "boundary": "只复用可迁移方法，不复制原片表面元素；不虚构资料包不能证明的器材、焦段、灯位、曝光、速度或声音参数。"
+    },
+    {
+      "id": "PRF-NPS-DIR",
+      "version": "v001",
+      "selectable": true,
+      "reason": "用户已确认正式入库；保持证据边界并按需选用",
+      "minimum_resources": [],
+      "resources": {
+        "大师／作品 Profile/导演/《南京照相馆》导演风格 Profile@v001.md": "fa43e61a90263bc8167746ba021718e07e09bf91e84e27d7a2ba18e710a04d89",
+        "大师／作品 Profile/_配套资料/南京照相馆-v001/00-证据审计与适用边界.md": "ff4ad140337eed034eb69979cd45868e7d333a722b6f4abc72b234004d6e7cf3"
+      },
+      "independent_dependencies": [],
+      "boundary": "只复用可迁移方法，不复制原片人物、台词、情节、服装、音乐或具体镜头；技术参数和声音结论受证据边界限制。"
+    },
+    {
+      "id": "PRF-NPS-CIN",
+      "version": "v001",
+      "selectable": true,
+      "reason": "用户已确认正式入库；保持证据边界并按需选用",
+      "minimum_resources": [],
+      "resources": {
+        "大师／作品 Profile/摄影/《南京照相馆》摄影风格 Profile@v001.md": "cd74975c9ec1876002e98243a156f3c8fe513d7053328453cdc44aa6e0b55884",
+        "大师／作品 Profile/_配套资料/南京照相馆-v001/00-证据审计与适用边界.md": "ff4ad140337eed034eb69979cd45868e7d333a722b6f4abc72b234004d6e7cf3"
+      },
+      "independent_dependencies": [],
+      "boundary": "只复用可迁移方法，不复制原片人物、台词、情节、服装、音乐或具体镜头；技术参数和声音结论受证据边界限制。"
+    },
+    {
+      "id": "PRF-NPS-LGT",
+      "version": "v001",
+      "selectable": true,
+      "reason": "用户已确认正式入库；保持证据边界并按需选用",
+      "minimum_resources": [],
+      "resources": {
+        "大师／作品 Profile/灯光/《南京照相馆》光影风格 Profile@v001.md": "4b0a97112f92ef12161e9c4d253e2be6420037a2bcc0fc20d6c17f500c00bead",
+        "大师／作品 Profile/_配套资料/南京照相馆-v001/00-证据审计与适用边界.md": "ff4ad140337eed034eb69979cd45868e7d333a722b6f4abc72b234004d6e7cf3"
+      },
+      "independent_dependencies": [],
+      "boundary": "只复用可迁移方法，不复制原片人物、台词、情节、服装、音乐或具体镜头；技术参数和声音结论受证据边界限制。"
+    },
+    {
+      "id": "PRF-NPS-PERF",
+      "version": "v001",
+      "selectable": true,
+      "reason": "用户已确认正式入库；保持证据边界并按需选用",
+      "minimum_resources": [],
+      "resources": {
+        "大师／作品 Profile/表演/《南京照相馆》表演风格 Profile@v001.md": "c1c76e5935c4df4ba6342408361fdd691e68457b17129b0258a3288c15a64fef",
+        "大师／作品 Profile/_配套资料/南京照相馆-v001/00-证据审计与适用边界.md": "ff4ad140337eed034eb69979cd45868e7d333a722b6f4abc72b234004d6e7cf3"
+      },
+      "independent_dependencies": [],
+      "boundary": "只复用可迁移方法，不复制原片人物、台词、情节、服装、音乐或具体镜头；技术参数和声音结论受证据边界限制。"
+    },
+    {
+      "id": "nanjing-photo-studio-directing-style",
+      "version": "v001",
+      "selectable": true,
+      "reason": "用户已确认正式入库；结构验证通过并完成本机安装",
+      "minimum_resources": [
+        "专业 Skill/创作方法与风格应用/导演/nanjing-photo-studio-directing-style/v001/references/profile.md"
+      ],
+      "resources": {
+        "专业 Skill/创作方法与风格应用/导演/nanjing-photo-studio-directing-style/v001/agents/openai.yaml": "b8b791ca022fa324290603656f2cb9b7e22e41dc5fa773d3e0ad34facd7fd9e3",
+        "专业 Skill/创作方法与风格应用/导演/nanjing-photo-studio-directing-style/v001/references/evidence-boundaries.md": "9b355f054277031f6a250ab15377ab36e6eb6bcbb7d13bba3be14a6c6d6af225",
+        "专业 Skill/创作方法与风格应用/导演/nanjing-photo-studio-directing-style/v001/references/profile.md": "e50bd55726fe15384bd0110a11aadac0d3619b32a7b9aeb7462a6b7f7649714e",
+        "专业 Skill/创作方法与风格应用/导演/nanjing-photo-studio-directing-style/v001/SKILL.md": "2643229679960e6919721d967bccac550a2c93266413c72e01de5bf79474c4f1"
+      },
+      "independent_dependencies": [],
+      "boundary": "只复用可迁移方法，不复制原片表面元素；不虚构资料包不能证明的器材、焦段、灯位、曝光、速度或声音参数。"
+    },
+    {
+      "id": "nanjing-photo-studio-cinematography-style",
+      "version": "v001",
+      "selectable": true,
+      "reason": "用户已确认正式入库；结构验证通过并完成本机安装",
+      "minimum_resources": [
+        "专业 Skill/创作方法与风格应用/摄影/nanjing-photo-studio-cinematography-style/v001/references/profile.md"
+      ],
+      "resources": {
+        "专业 Skill/创作方法与风格应用/摄影/nanjing-photo-studio-cinematography-style/v001/agents/openai.yaml": "071ff03a805bfeabd8def268bbc3e665a18969bd4c1541f2f10c0fa41f1ff6ea",
+        "专业 Skill/创作方法与风格应用/摄影/nanjing-photo-studio-cinematography-style/v001/references/evidence-boundaries.md": "dc915731aa91e43f22023f2bb0188de3ac5629a52d59508aca7d55158f5bfde6",
+        "专业 Skill/创作方法与风格应用/摄影/nanjing-photo-studio-cinematography-style/v001/references/profile.md": "421e56b29cc08b4b54fee34b8665feec50ca43a8a896e18fcf90718ba69f108f",
+        "专业 Skill/创作方法与风格应用/摄影/nanjing-photo-studio-cinematography-style/v001/SKILL.md": "7c52ee2a7bbab10bc946f34eba82e11593d8432efb543c31a90c427d2b0f8fff"
+      },
+      "independent_dependencies": [],
+      "boundary": "只复用可迁移方法，不复制原片表面元素；不虚构资料包不能证明的器材、焦段、灯位、曝光、速度或声音参数。"
+    },
+    {
+      "id": "nanjing-photo-studio-lighting-style",
+      "version": "v001",
+      "selectable": true,
+      "reason": "用户已确认正式入库；结构验证通过并完成本机安装",
+      "minimum_resources": [
+        "专业 Skill/创作方法与风格应用/灯光/nanjing-photo-studio-lighting-style/v001/references/profile.md"
+      ],
+      "resources": {
+        "专业 Skill/创作方法与风格应用/灯光/nanjing-photo-studio-lighting-style/v001/agents/openai.yaml": "306ce696c5eca9a8bbe1468b67fc69f71734bcdc12b0b7d7fffaad734e07e726",
+        "专业 Skill/创作方法与风格应用/灯光/nanjing-photo-studio-lighting-style/v001/references/evidence-boundaries.md": "31cae9eedc8d7a2182e2bb17d4d96317ec4fc35eb2714fab6cade17b159e00ad",
+        "专业 Skill/创作方法与风格应用/灯光/nanjing-photo-studio-lighting-style/v001/references/profile.md": "16bcd660ec48ab608ceecee4271c5dd95e66d3233262cae8cb03e72e641685f6",
+        "专业 Skill/创作方法与风格应用/灯光/nanjing-photo-studio-lighting-style/v001/SKILL.md": "cf3651611456df047fbb5e0cb75176c825f1f8cbfee0fe6a50e1ad684fa08995"
+      },
+      "independent_dependencies": [],
+      "boundary": "只复用可迁移方法，不复制原片表面元素；不虚构资料包不能证明的器材、焦段、灯位、曝光、速度或声音参数。"
+    },
+    {
+      "id": "nanjing-photo-studio-performance-style",
+      "version": "v001",
+      "selectable": true,
+      "reason": "用户已确认正式入库；结构验证通过并完成本机安装",
+      "minimum_resources": [
+        "专业 Skill/创作方法与风格应用/表演/nanjing-photo-studio-performance-style/v001/references/profile.md"
+      ],
+      "resources": {
+        "专业 Skill/创作方法与风格应用/表演/nanjing-photo-studio-performance-style/v001/agents/openai.yaml": "8b0aae64873ea88c8ecf03813e7fc133b4d9df3f010bbf2c63e9b4061065e617",
+        "专业 Skill/创作方法与风格应用/表演/nanjing-photo-studio-performance-style/v001/references/evidence-boundaries.md": "402703da34b03635df50ecf3e148f9aae155cd6cbb16087febc7f7011451ebde",
+        "专业 Skill/创作方法与风格应用/表演/nanjing-photo-studio-performance-style/v001/references/profile.md": "c4acd636cc01ec59e5c962b6eb70020db51487fc12a6813b4e06fa49efd7a7a2",
+        "专业 Skill/创作方法与风格应用/表演/nanjing-photo-studio-performance-style/v001/SKILL.md": "32bbbd0cdef2ab44c2fde55cc572a98793863e3e6e4259aaef030971f73dae1b"
+      },
+      "independent_dependencies": [],
+      "boundary": "只复用可迁移方法，不复制原片表面元素；不虚构资料包不能证明的器材、焦段、灯位、曝光、速度或声音参数。"
+    },
+    {
+      "id": "blender-previz",
+      "version": "0.1.1",
+      "selectable": true,
+      "reason": "依据用户登记资产名纠正与本轮维护要求形成的补丁；结构及候选归档一致性检查通过",
+      "minimum_resources": [
+        "专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/references/input-contract.md",
+        "专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/references/execution.md",
+        "专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/references/validation.md",
+        "专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/references/output-contract.md"
+      ],
+      "resources": {
+        "专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/agents/openai.yaml": "31d94329dc08463d53caac7809656046d14c6631f772e61a0f8c3df0205fdbce",
+        "专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/references/astra-blender-basis.md": "5eb6e91878bfacd9752c6473e3173dcc891dbd0312313517945b590d8f0ea171",
+        "专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/references/execution.md": "e5c661a5600c4502827f4bf796083093daa1c90608dd62fbabca580436c300b7",
+        "专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/references/input-contract.md": "79372f5fe9c3ddd80ac08465d97a87f7ddb0ba2e80d3a79bb3511ceddfe1275b",
+        "专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/references/output-contract.md": "77978d5ce83ff1aec220540612e44062a03d4e6b518cfe10f21131e96bb4decf",
+        "专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/references/validation.md": "0f58caf06958feacab7a2a5daa9a0de60677502d43814af034842eea38baa087",
+        "专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/runtime/engine-source/blender/scene_builder.py": "9dcb5d118f01d443bb83f66eb1aa74a8620d24ed2004996718690b657d839534",
+        "专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/runtime/engine-source/engine/blender_driver.py": "a64cdf4c97576042bf02f4160f928519c6b10492de6872331540b24713be326f",
+        "专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/runtime/engine-source/examples/selected-shot.json": "7661e43c0b6725a567a5d81294482b684ac587f3337bfef714fde890203f3bf8",
+        "专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/runtime/engine-source/README.md": "c444a1d8b6d8d6194e0552d99d3f90e01950201f0e2c3fdaa3a8a33d72407bad",
+        "专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/runtime/engine-source/run_previz.py": "e54d9c9529e44c3f9e2167ddd768996d1b2abc5e92a9eedd351a1738cbe37daa",
+        "专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/runtime/engine-source/schemas/previz-scene-v0.1.schema.json": "dea867928792b39b764fd24721cc8c0bc35d9e380808d5e0887d81257f5989a1",
+        "专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/scripts/check_runtime.py": "eca8ee137a02aae45576ec0b1a9f9be6beca99fd9f6eaf2631edf3baa05c0988",
+        "专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/SKILL.md": "8bc24397d18a3874bb3a6a2072b4fa6bcaf58091bd9d31a0c0625d0975889f64",
+        "专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/SOURCE.md": "c51e017a7ea33e49b768df6690cf4b690c9480af1558cd6e139edf1eab56054b"
+      },
+      "independent_dependencies": [],
+      "boundary": "在分镜设计完成后，对用户点名的疑难镜头或局部人物动线进行 Blender 空间预演与镜头验证；仅显式启动；本版只修正向视频装配交接登记资产名，原 0.1.0 专业能力与验证限制继续有效，不自动切换项目选版。"
     }
   ],
-  "catalog_sha256": "dc446b040987f0cc331e273da2b77620611b126d9bb830654ecd81eb410072f2"
+  "catalog_sha256": "51a48645880397dc6c479b89ef622a0c9ab3f39c8dd6a9552381d53c426e7748",
+  "updated_at": "2026-11-09"
 }

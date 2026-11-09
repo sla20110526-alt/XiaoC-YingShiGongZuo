@@ -1,0 +1,4 @@
+interface:
+  display_name: "《南京照相馆》导演风格"
+  short_description: "把受困空间、群体选择、证据任务与后果传播转成导演方案"
+  default_prompt: "使用 $nanjing-photo-studio-directing-style，以《南京照相馆》提炼出的导演语法设计这个原创场景。"
