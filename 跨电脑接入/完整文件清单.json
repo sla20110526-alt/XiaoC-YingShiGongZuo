@@ -1,12 +1,12 @@
 {
   "system": "小虫的影视生产流",
-  "release": "1.0.1",
+  "release": "1.0.2",
   "source_scope": "新系统完整 Skill 包、全部正式规范及其修订历史、完整共享能力库、工作区入口；不包含旧系统仓库",
   "source_files": 320,
   "source_files_preserved": 271,
   "source_files_adapted": 49,
   "missing_source_files": 0,
-  "release_files_excluding_this_manifest": 337,
+  "release_files_excluding_this_manifest": 446,
   "source_comparison": [
     {
       "path": "小虫的影视生产流-Skills/README.md",
@@ -1942,58 +1942,18 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 3105,
-      "sha256": "2ada9587bfcfcd88cab94362f3effdd0a0deb36689a8e1db1a4e44a355bbd265"
+      "bytes": 3541,
+      "sha256": "f276847a6884850686ce691eeb4153adef618472021d0b1ead2906c975e74262"
     },
     {
       "path": "README.md",
-      "bytes": 3763,
-      "sha256": "51c74e5cae14244a28aa36e50200592fcf27466334e704bdd8a9fbac2a1aff37"
-    },
-    {
-      "path": "启动工作流.md",
-      "bytes": 3177,
-      "sha256": "7239bd79c9f05dbd39f7313144dfb20d4056b8fb7aee78de89ebb455b5b3dd2d"
-    },
-    {
-      "path": "安装到这台电脑.ps1",
-      "bytes": 514,
-      "sha256": "11b3105de685f54289d30fed88def77cb13bb6832ee19377c909e413b610537d"
-    },
-    {
-      "path": "安装工作流.py",
-      "bytes": 9360,
-      "sha256": "d48107424e256dd555ceb991a55bbc7295aefd838ec787bd4f28fb8e10e85cdc"
+      "bytes": 4304,
+      "sha256": "5a2950998fb35617a885759197060891766404d3123aa4138049fd216b43b40d"
     },
     {
       "path": "共享能力库/catalog.json",
-      "bytes": 54451,
-      "sha256": "75fbeb5e87b4952522aab0d812dacb3597a21dc645324974be89109ff1f604e4"
-    },
-    {
-      "path": "共享能力库/入库来源.json",
-      "bytes": 21102,
-      "sha256": "81f3ea9e618de6186ba226384e2917c9edcf0dbaea6c343efabce985aaddb858"
-    },
-    {
-      "path": "共享能力库/入库校验.json",
-      "bytes": 2589,
-      "sha256": "a8906b6e59c18caa1d308d24cb04e1663fc0c0fa9fec1bac6af95a7595947e41"
-    },
-    {
-      "path": "共享能力库/接入回执.md",
-      "bytes": 2014,
-      "sha256": "217d791d195667b42b738ca926d0048700ca874dcdc8cad1787fd399eef322e2"
-    },
-    {
-      "path": "共享能力库/接入索引.json",
-      "bytes": 28379,
-      "sha256": "52406f1f08911af4b67f9cf335b4ac9818e9bacd905153076604409ef5a38d2a"
-    },
-    {
-      "path": "共享能力库/目录.md",
-      "bytes": 13111,
-      "sha256": "2918347097f2c67684867b52e7646e20691b3765d2c3907a568806344b219996"
+      "bytes": 81738,
+      "sha256": "51a48645880397dc6c479b89ef622a0c9ab3f39c8dd6a9552381d53c426e7748"
     },
     {
       "path": "共享能力库/专业 Skill/Prompt 装配与模型适配/MiniMax-H3/d21241f0a4b3/SOURCE.md",
@@ -2039,6 +1999,46 @@
       "path": "共享能力库/专业 Skill/创作方法与风格应用/导演/dune2-directing-style/v001/references/profile.md",
       "bytes": 5271,
       "sha256": "111a075023d2d667c0f89b45d35e72179677e3fce4a8dfcb936fa10f171ad364"
+    },
+    {
+      "path": "共享能力库/专业 Skill/创作方法与风格应用/导演/in-the-mood-for-love-directing-style/v001/SKILL.md",
+      "bytes": 3342,
+      "sha256": "24d7fb529ece24a9e6510b197b90a8dbad1a370f5d71cd77cf2aab3890d67bce"
+    },
+    {
+      "path": "共享能力库/专业 Skill/创作方法与风格应用/导演/in-the-mood-for-love-directing-style/v001/agents/openai.yaml",
+      "bytes": 302,
+      "sha256": "ed881db021d7d380c36f102d53cb1ad71012a4eaa99134b52439abe0eeeece07"
+    },
+    {
+      "path": "共享能力库/专业 Skill/创作方法与风格应用/导演/in-the-mood-for-love-directing-style/v001/references/evidence-boundaries.md",
+      "bytes": 1406,
+      "sha256": "7d399f885d8debae925e4f842c4e53eba55c2bc15c3d6ad8ed7386f524a0684b"
+    },
+    {
+      "path": "共享能力库/专业 Skill/创作方法与风格应用/导演/in-the-mood-for-love-directing-style/v001/references/profile.md",
+      "bytes": 2240,
+      "sha256": "06bc48a1d24fe6ecabca5b6daaf918c2a476c1d2bad361f5f408bae585a71c98"
+    },
+    {
+      "path": "共享能力库/专业 Skill/创作方法与风格应用/导演/nanjing-photo-studio-directing-style/v001/SKILL.md",
+      "bytes": 3300,
+      "sha256": "2643229679960e6919721d967bccac550a2c93266413c72e01de5bf79474c4f1"
+    },
+    {
+      "path": "共享能力库/专业 Skill/创作方法与风格应用/导演/nanjing-photo-studio-directing-style/v001/agents/openai.yaml",
+      "bytes": 308,
+      "sha256": "b8b791ca022fa324290603656f2cb9b7e22e41dc5fa773d3e0ad34facd7fd9e3"
+    },
+    {
+      "path": "共享能力库/专业 Skill/创作方法与风格应用/导演/nanjing-photo-studio-directing-style/v001/references/evidence-boundaries.md",
+      "bytes": 1518,
+      "sha256": "9b355f054277031f6a250ab15377ab36e6eb6bcbb7d13bba3be14a6c6d6af225"
+    },
+    {
+      "path": "共享能力库/专业 Skill/创作方法与风格应用/导演/nanjing-photo-studio-directing-style/v001/references/profile.md",
+      "bytes": 3951,
+      "sha256": "e50bd55726fe15384bd0110a11aadac0d3619b32a7b9aeb7462a6b7f7649714e"
     },
     {
       "path": "共享能力库/专业 Skill/创作方法与风格应用/导演/train-to-busan-film-profile/1.0/SKILL.md",
@@ -2096,6 +2096,66 @@
       "sha256": "c047547a917f6441386243b463a74b135e69f738270cb905485707c51e091e5a"
     },
     {
+      "path": "共享能力库/专业 Skill/创作方法与风格应用/摄影/in-the-mood-for-love-camera-movement/v001/SKILL.md",
+      "bytes": 3179,
+      "sha256": "10e01c491489cfe60df7db8b25180ebb7a9b2f0b75b366dfbe76bb4513ac325f"
+    },
+    {
+      "path": "共享能力库/专业 Skill/创作方法与风格应用/摄影/in-the-mood-for-love-camera-movement/v001/agents/openai.yaml",
+      "bytes": 305,
+      "sha256": "e616eccd46eae3c8efb12370cbdff608d0090f2b821856ee14e5c12bba77605c"
+    },
+    {
+      "path": "共享能力库/专业 Skill/创作方法与风格应用/摄影/in-the-mood-for-love-camera-movement/v001/references/evidence-boundaries.md",
+      "bytes": 1404,
+      "sha256": "9f9a6bce4cbfb8bc210d58d6d4ff1d247aa9b596415fd1bed4fe7d3b5dd84433"
+    },
+    {
+      "path": "共享能力库/专业 Skill/创作方法与风格应用/摄影/in-the-mood-for-love-camera-movement/v001/references/profile.md",
+      "bytes": 1874,
+      "sha256": "36ead4088f8075fec8257793950c8e636d113be48d12c7d6665c271dae59af88"
+    },
+    {
+      "path": "共享能力库/专业 Skill/创作方法与风格应用/摄影/in-the-mood-for-love-shot-design/v001/SKILL.md",
+      "bytes": 3107,
+      "sha256": "dcea096d9350c2c8739a7fa6d1de3fc45d0d42ac0d0e2670af8d3fb0e1752b27"
+    },
+    {
+      "path": "共享能力库/专业 Skill/创作方法与风格应用/摄影/in-the-mood-for-love-shot-design/v001/agents/openai.yaml",
+      "bytes": 304,
+      "sha256": "4ec6c4e3cfcc19ff1eeb03ea394fc28424b11a75dd7af0dcc9282ee7483c3ffb"
+    },
+    {
+      "path": "共享能力库/专业 Skill/创作方法与风格应用/摄影/in-the-mood-for-love-shot-design/v001/references/evidence-boundaries.md",
+      "bytes": 1123,
+      "sha256": "d31f7f8793191486c23285df1ba78c7ab3871be75c88fe8a4d2f1d7290d739b4"
+    },
+    {
+      "path": "共享能力库/专业 Skill/创作方法与风格应用/摄影/in-the-mood-for-love-shot-design/v001/references/profile.md",
+      "bytes": 2087,
+      "sha256": "cc3d817900a2431822b1ec62da7f594987a9cbf4d6929a7e1ff6d56de3cdadc6"
+    },
+    {
+      "path": "共享能力库/专业 Skill/创作方法与风格应用/摄影/nanjing-photo-studio-cinematography-style/v001/SKILL.md",
+      "bytes": 2884,
+      "sha256": "7c52ee2a7bbab10bc946f34eba82e11593d8432efb543c31a90c427d2b0f8fff"
+    },
+    {
+      "path": "共享能力库/专业 Skill/创作方法与风格应用/摄影/nanjing-photo-studio-cinematography-style/v001/agents/openai.yaml",
+      "bytes": 328,
+      "sha256": "071ff03a805bfeabd8def268bbc3e665a18969bd4c1541f2f10c0fa41f1ff6ea"
+    },
+    {
+      "path": "共享能力库/专业 Skill/创作方法与风格应用/摄影/nanjing-photo-studio-cinematography-style/v001/references/evidence-boundaries.md",
+      "bytes": 1229,
+      "sha256": "dc915731aa91e43f22023f2bb0188de3ac5629a52d59508aca7d55158f5bfde6"
+    },
+    {
+      "path": "共享能力库/专业 Skill/创作方法与风格应用/摄影/nanjing-photo-studio-cinematography-style/v001/references/profile.md",
+      "bytes": 3478,
+      "sha256": "421e56b29cc08b4b54fee34b8665feec50ca43a8a896e18fcf90718ba69f108f"
+    },
+    {
       "path": "共享能力库/专业 Skill/创作方法与风格应用/灯光/dune2-lighting-style/v001/SKILL.md",
       "bytes": 2684,
       "sha256": "c63abfb675c721ab598e4a1e9c470628399552567be9ed239e12a07f7d2ba3ba"
@@ -2114,6 +2174,46 @@
       "path": "共享能力库/专业 Skill/创作方法与风格应用/灯光/dune2-lighting-style/v001/references/profile.md",
       "bytes": 5119,
       "sha256": "e2c8168e2b3b758ca7125d691cabcbb18c09b590bcb2c159ddd11348bd767e34"
+    },
+    {
+      "path": "共享能力库/专业 Skill/创作方法与风格应用/灯光/in-the-mood-for-love-lighting-style/v001/SKILL.md",
+      "bytes": 3252,
+      "sha256": "717c67e778252a4ab3b7df602687263507e912f854adb6ea7fbd9748637f974c"
+    },
+    {
+      "path": "共享能力库/专业 Skill/创作方法与风格应用/灯光/in-the-mood-for-love-lighting-style/v001/agents/openai.yaml",
+      "bytes": 301,
+      "sha256": "976cfb5c4057d66619a336c0424f0d02ac83134531bc44c6d628b642d5bae82e"
+    },
+    {
+      "path": "共享能力库/专业 Skill/创作方法与风格应用/灯光/in-the-mood-for-love-lighting-style/v001/references/evidence-boundaries.md",
+      "bytes": 1168,
+      "sha256": "5267667807a26a75fe9848e14afea3f5ee1ac15a7845a4a44685b4efce528d16"
+    },
+    {
+      "path": "共享能力库/专业 Skill/创作方法与风格应用/灯光/in-the-mood-for-love-lighting-style/v001/references/profile.md",
+      "bytes": 2112,
+      "sha256": "654e966a25a1e2e0e23bd1c0b37e794660526c1e8657865ccad764afc9cb3236"
+    },
+    {
+      "path": "共享能力库/专业 Skill/创作方法与风格应用/灯光/nanjing-photo-studio-lighting-style/v001/SKILL.md",
+      "bytes": 2923,
+      "sha256": "cf3651611456df047fbb5e0cb75176c825f1f8cbfee0fe6a50e1ad684fa08995"
+    },
+    {
+      "path": "共享能力库/专业 Skill/创作方法与风格应用/灯光/nanjing-photo-studio-lighting-style/v001/agents/openai.yaml",
+      "bytes": 313,
+      "sha256": "306ce696c5eca9a8bbe1468b67fc69f71734bcdc12b0b7d7fffaad734e07e726"
+    },
+    {
+      "path": "共享能力库/专业 Skill/创作方法与风格应用/灯光/nanjing-photo-studio-lighting-style/v001/references/evidence-boundaries.md",
+      "bytes": 1226,
+      "sha256": "31cae9eedc8d7a2182e2bb17d4d96317ec4fc35eb2714fab6cade17b159e00ad"
+    },
+    {
+      "path": "共享能力库/专业 Skill/创作方法与风格应用/灯光/nanjing-photo-studio-lighting-style/v001/references/profile.md",
+      "bytes": 3623,
+      "sha256": "16bcd660ec48ab608ceecee4271c5dd95e66d3233262cae8cb03e72e641685f6"
     },
     {
       "path": "共享能力库/专业 Skill/创作方法与风格应用/表演/dune2-performance-style/v001/SKILL.md",
@@ -2136,6 +2236,211 @@
       "sha256": "c946515d40b20da9a3b8fb11049f61cf649397206a50868e918a1d8af868b3dd"
     },
     {
+      "path": "共享能力库/专业 Skill/创作方法与风格应用/表演/nanjing-photo-studio-performance-style/v001/SKILL.md",
+      "bytes": 3110,
+      "sha256": "32bbbd0cdef2ab44c2fde55cc572a98793863e3e6e4259aaef030971f73dae1b"
+    },
+    {
+      "path": "共享能力库/专业 Skill/创作方法与风格应用/表演/nanjing-photo-studio-performance-style/v001/agents/openai.yaml",
+      "bytes": 316,
+      "sha256": "8b0aae64873ea88c8ecf03813e7fc133b4d9df3f010bbf2c63e9b4061065e617"
+    },
+    {
+      "path": "共享能力库/专业 Skill/创作方法与风格应用/表演/nanjing-photo-studio-performance-style/v001/references/evidence-boundaries.md",
+      "bytes": 1403,
+      "sha256": "402703da34b03635df50ecf3e148f9aae155cd6cbb16087febc7f7011451ebde"
+    },
+    {
+      "path": "共享能力库/专业 Skill/创作方法与风格应用/表演/nanjing-photo-studio-performance-style/v001/references/profile.md",
+      "bytes": 4411,
+      "sha256": "c4acd636cc01ec59e5c962b6eb70020db51487fc12a6813b4e06fa49efd7a7a2"
+    },
+    {
+      "path": "共享能力库/专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.0/SKILL.md",
+      "bytes": 4285,
+      "sha256": "1347935d0f519a2637fecbf1054f32c6adb2ecf621cf7c7b0dde939d4d5bd017"
+    },
+    {
+      "path": "共享能力库/专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.0/SOURCE.md",
+      "bytes": 3436,
+      "sha256": "1be681d043125bf49d9e79d1f0047caa9ae12f17f8301a9eb8a51e80664dba03"
+    },
+    {
+      "path": "共享能力库/专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.0/agents/openai.yaml",
+      "bytes": 366,
+      "sha256": "31d94329dc08463d53caac7809656046d14c6631f772e61a0f8c3df0205fdbce"
+    },
+    {
+      "path": "共享能力库/专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.0/references/astra-blender-basis.md",
+      "bytes": 2590,
+      "sha256": "5eb6e91878bfacd9752c6473e3173dcc891dbd0312313517945b590d8f0ea171"
+    },
+    {
+      "path": "共享能力库/专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.0/references/execution.md",
+      "bytes": 2125,
+      "sha256": "e5c661a5600c4502827f4bf796083093daa1c90608dd62fbabca580436c300b7"
+    },
+    {
+      "path": "共享能力库/专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.0/references/input-contract.md",
+      "bytes": 2124,
+      "sha256": "79372f5fe9c3ddd80ac08465d97a87f7ddb0ba2e80d3a79bb3511ceddfe1275b"
+    },
+    {
+      "path": "共享能力库/专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.0/references/output-contract.md",
+      "bytes": 1745,
+      "sha256": "df810137eaeaee948da95d70dc41eae927ff619ec20a3f539bb58f4b53e0ba3d"
+    },
+    {
+      "path": "共享能力库/专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.0/references/validation.md",
+      "bytes": 1969,
+      "sha256": "0f58caf06958feacab7a2a5daa9a0de60677502d43814af034842eea38baa087"
+    },
+    {
+      "path": "共享能力库/专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.0/runtime/engine-source/README.md",
+      "bytes": 2100,
+      "sha256": "c444a1d8b6d8d6194e0552d99d3f90e01950201f0e2c3fdaa3a8a33d72407bad"
+    },
+    {
+      "path": "共享能力库/专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.0/runtime/engine-source/blender/scene_builder.py",
+      "bytes": 20847,
+      "sha256": "9dcb5d118f01d443bb83f66eb1aa74a8620d24ed2004996718690b657d839534"
+    },
+    {
+      "path": "共享能力库/专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.0/runtime/engine-source/engine/blender_driver.py",
+      "bytes": 6777,
+      "sha256": "a64cdf4c97576042bf02f4160f928519c6b10492de6872331540b24713be326f"
+    },
+    {
+      "path": "共享能力库/专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.0/runtime/engine-source/examples/selected-shot.json",
+      "bytes": 2193,
+      "sha256": "7661e43c0b6725a567a5d81294482b684ac587f3337bfef714fde890203f3bf8"
+    },
+    {
+      "path": "共享能力库/专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.0/runtime/engine-source/run_previz.py",
+      "bytes": 9661,
+      "sha256": "e54d9c9529e44c3f9e2167ddd768996d1b2abc5e92a9eedd351a1738cbe37daa"
+    },
+    {
+      "path": "共享能力库/专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.0/runtime/engine-source/schemas/previz-scene-v0.1.schema.json",
+      "bytes": 2557,
+      "sha256": "dea867928792b39b764fd24721cc8c0bc35d9e380808d5e0887d81257f5989a1"
+    },
+    {
+      "path": "共享能力库/专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.0/scripts/check_runtime.py",
+      "bytes": 3250,
+      "sha256": "eca8ee137a02aae45576ec0b1a9f9be6beca99fd9f6eaf2631edf3baa05c0988"
+    },
+    {
+      "path": "共享能力库/专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/SKILL.md",
+      "bytes": 4498,
+      "sha256": "8bc24397d18a3874bb3a6a2072b4fa6bcaf58091bd9d31a0c0625d0975889f64"
+    },
+    {
+      "path": "共享能力库/专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/SOURCE.md",
+      "bytes": 2005,
+      "sha256": "c51e017a7ea33e49b768df6690cf4b690c9480af1558cd6e139edf1eab56054b"
+    },
+    {
+      "path": "共享能力库/专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/agents/openai.yaml",
+      "bytes": 366,
+      "sha256": "31d94329dc08463d53caac7809656046d14c6631f772e61a0f8c3df0205fdbce"
+    },
+    {
+      "path": "共享能力库/专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/references/astra-blender-basis.md",
+      "bytes": 2590,
+      "sha256": "5eb6e91878bfacd9752c6473e3173dcc891dbd0312313517945b590d8f0ea171"
+    },
+    {
+      "path": "共享能力库/专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/references/execution.md",
+      "bytes": 2125,
+      "sha256": "e5c661a5600c4502827f4bf796083093daa1c90608dd62fbabca580436c300b7"
+    },
+    {
+      "path": "共享能力库/专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/references/input-contract.md",
+      "bytes": 2124,
+      "sha256": "79372f5fe9c3ddd80ac08465d97a87f7ddb0ba2e80d3a79bb3511ceddfe1275b"
+    },
+    {
+      "path": "共享能力库/专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/references/output-contract.md",
+      "bytes": 2367,
+      "sha256": "77978d5ce83ff1aec220540612e44062a03d4e6b518cfe10f21131e96bb4decf"
+    },
+    {
+      "path": "共享能力库/专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/references/validation.md",
+      "bytes": 1969,
+      "sha256": "0f58caf06958feacab7a2a5daa9a0de60677502d43814af034842eea38baa087"
+    },
+    {
+      "path": "共享能力库/专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/runtime/engine-source/README.md",
+      "bytes": 2100,
+      "sha256": "c444a1d8b6d8d6194e0552d99d3f90e01950201f0e2c3fdaa3a8a33d72407bad"
+    },
+    {
+      "path": "共享能力库/专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/runtime/engine-source/blender/scene_builder.py",
+      "bytes": 20847,
+      "sha256": "9dcb5d118f01d443bb83f66eb1aa74a8620d24ed2004996718690b657d839534"
+    },
+    {
+      "path": "共享能力库/专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/runtime/engine-source/engine/blender_driver.py",
+      "bytes": 6777,
+      "sha256": "a64cdf4c97576042bf02f4160f928519c6b10492de6872331540b24713be326f"
+    },
+    {
+      "path": "共享能力库/专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/runtime/engine-source/examples/selected-shot.json",
+      "bytes": 2193,
+      "sha256": "7661e43c0b6725a567a5d81294482b684ac587f3337bfef714fde890203f3bf8"
+    },
+    {
+      "path": "共享能力库/专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/runtime/engine-source/run_previz.py",
+      "bytes": 9661,
+      "sha256": "e54d9c9529e44c3f9e2167ddd768996d1b2abc5e92a9eedd351a1738cbe37daa"
+    },
+    {
+      "path": "共享能力库/专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/runtime/engine-source/schemas/previz-scene-v0.1.schema.json",
+      "bytes": 2557,
+      "sha256": "dea867928792b39b764fd24721cc8c0bc35d9e380808d5e0887d81257f5989a1"
+    },
+    {
+      "path": "共享能力库/专业 Skill/技术预演与空间验证/Blender/blender-previz/0.1.1/scripts/check_runtime.py",
+      "bytes": 3250,
+      "sha256": "eca8ee137a02aae45576ec0b1a9f9be6beca99fd9f6eaf2631edf3baa05c0988"
+    },
+    {
+      "path": "共享能力库/入库回执/blender-previz@0.1.0.md",
+      "bytes": 3083,
+      "sha256": "090939cd97748d739914781094e5b4317ba5659a9b563a82561b5114fb69642c"
+    },
+    {
+      "path": "共享能力库/入库回执/blender-previz@0.1.1.md",
+      "bytes": 2012,
+      "sha256": "fa14505764d44693bc3e46133aea328a19de5a2b29d4d8676c965884c8fd129d"
+    },
+    {
+      "path": "共享能力库/入库回执/南京照相馆@v001.md",
+      "bytes": 3212,
+      "sha256": "7edcc28d80bb9406280b40b4a38b154e17453b7b3a88c7575fd42686f4327070"
+    },
+    {
+      "path": "共享能力库/入库回执/花样年华@v001.md",
+      "bytes": 3276,
+      "sha256": "5d8b1fecc992f3b1d7d4b81243bad5ee81ccc599df0267b99449d814e42d6fcd"
+    },
+    {
+      "path": "共享能力库/入库来源.json",
+      "bytes": 57493,
+      "sha256": "c8f73d4bfab9f12f7468e958c32e55ad88d1280fde88ab8418b24ce150ad2952"
+    },
+    {
+      "path": "共享能力库/入库校验.json",
+      "bytes": 7794,
+      "sha256": "83e61eeac97e66324c6e1aee4ea6255ab7f79f1a00d6b1ecc48e08c33005ca7f"
+    },
+    {
+      "path": "共享能力库/大师／作品 Profile/_配套资料/南京照相馆-v001/00-证据审计与适用边界.md",
+      "bytes": 7508,
+      "sha256": "ff4ad140337eed034eb69979cd45868e7d333a722b6f4abc72b234004d6e7cf3"
+    },
+    {
       "path": "共享能力库/大师／作品 Profile/_配套资料/沙丘2-v001/00-证据审计与适用边界.md",
       "bytes": 5806,
       "sha256": "e5097e5683056b617318b717c9d5738e9f446a0b3a5699464cfe4f3d2deb0ad6"
@@ -2144,6 +2449,11 @@
       "path": "共享能力库/大师／作品 Profile/_配套资料/沙丘2-v001/NOTICE.md",
       "bytes": 533,
       "sha256": "fa409ba30621cd6234db836adbb27a658789e79d9c431e936813cae695e6f7b6"
+    },
+    {
+      "path": "共享能力库/大师／作品 Profile/_配套资料/花样年华-v001/00-证据审计与适用边界.md",
+      "bytes": 9890,
+      "sha256": "29563f34a670cb96a9bb9b3c3b306a7cc91b5acedaa718a87db00d00c1978c61"
     },
     {
       "path": "共享能力库/大师／作品 Profile/剪辑/Jennifer Lame@v1.1.md",
@@ -2181,9 +2491,19 @@
       "sha256": "dfa0170e7c0b7c9ff3eafa1dc872635a8e13ebedb259c65c3519a24b7adbc2ab"
     },
     {
+      "path": "共享能力库/大师／作品 Profile/导演/《南京照相馆》导演风格 Profile@v001.md",
+      "bytes": 8723,
+      "sha256": "fa43e61a90263bc8167746ba021718e07e09bf91e84e27d7a2ba18e710a04d89"
+    },
+    {
       "path": "共享能力库/大师／作品 Profile/导演/《沙丘2》导演风格 Profile@v001.md",
       "bytes": 6537,
       "sha256": "f985cfbfbde3963c12c53bda17d5a054cc3bf52392d864ebe30c80e1ec9d5188"
+    },
+    {
+      "path": "共享能力库/大师／作品 Profile/导演/《花样年华》导演风格 Profile@v001.md",
+      "bytes": 7600,
+      "sha256": "15804a20d102e6df1d303d0e4defa89277fed3efa2da99a8733ff77023b66b5b"
     },
     {
       "path": "共享能力库/大师／作品 Profile/导演/丹尼斯・维伦纽瓦@v1.1.md",
@@ -2211,9 +2531,24 @@
       "sha256": "972af00f63936af0d227556303c117695106d5c418e0937a89bc6ec1cf9c9727"
     },
     {
+      "path": "共享能力库/大师／作品 Profile/摄影/《南京照相馆》摄影风格 Profile@v001.md",
+      "bytes": 6496,
+      "sha256": "cd74975c9ec1876002e98243a156f3c8fe513d7053328453cdc44aa6e0b55884"
+    },
+    {
       "path": "共享能力库/大师／作品 Profile/摄影/《沙丘2》摄影风格 Profile@v001.md",
       "bytes": 6983,
       "sha256": "16e6d14c5a59236184ebe16ceb72133dcadd0c4fe19a4e1c94509b2038066da6"
+    },
+    {
+      "path": "共享能力库/大师／作品 Profile/摄影/《花样年华》运镜风格 Profile@v001.md",
+      "bytes": 7098,
+      "sha256": "b2b26c5effbb4555a830d3ac2027fd93b9a77cadee68056ab39f1ef2cf76459f"
+    },
+    {
+      "path": "共享能力库/大师／作品 Profile/摄影/《花样年华》镜头设计 Profile@v001.md",
+      "bytes": 7131,
+      "sha256": "18ba7de00d3417d4fc76fac99788e9a4234af4d84f0337ee81b0d0ccb71f4152"
     },
     {
       "path": "共享能力库/大师／作品 Profile/摄影/布拉德福德・杨@v1.1.md",
@@ -2241,9 +2576,19 @@
       "sha256": "cccd8691f6e633d4fc9d7a27d3e5e25acf25158849690deef80a3ff9e92848f4"
     },
     {
+      "path": "共享能力库/大师／作品 Profile/灯光/《南京照相馆》光影风格 Profile@v001.md",
+      "bytes": 6915,
+      "sha256": "4b0a97112f92ef12161e9c4d253e2be6420037a2bcc0fc20d6c17f500c00bead"
+    },
+    {
       "path": "共享能力库/大师／作品 Profile/灯光/《沙丘2》光影风格 Profile@v001.md",
       "bytes": 7203,
       "sha256": "5626fbcdcbc9cd05eedf96a998837e4769390a8c6957eca1b78d5f2ed823cc12"
+    },
+    {
+      "path": "共享能力库/大师／作品 Profile/灯光/《花样年华》光影风格 Profile@v001.md",
+      "bytes": 7239,
+      "sha256": "6dfbec8458e72dcae9ac436eb96820b0b16f252c8308d5079947b0f229f4a00c"
     },
     {
       "path": "共享能力库/大师／作品 Profile/编剧／剧作/Aaron Sorkin@v1.1.md",
@@ -2296,9 +2641,44 @@
       "sha256": "8c9600d732b32d51ca36d011ced22f1df72771002c0ca7fcb88d4ce65c56ce2c"
     },
     {
+      "path": "共享能力库/大师／作品 Profile/表演/《南京照相馆》表演风格 Profile@v001.md",
+      "bytes": 8643,
+      "sha256": "c1c76e5935c4df4ba6342408361fdd691e68457b17129b0258a3288c15a64fef"
+    },
+    {
       "path": "共享能力库/大师／作品 Profile/表演/《沙丘2》表演风格 Profile@v001.md",
       "bytes": 9101,
       "sha256": "90e0bf5181079529c3e54e50b6ac1d8ff4d6cad40726bb20341a426f7a52c7ab"
+    },
+    {
+      "path": "共享能力库/接入回执.md",
+      "bytes": 2386,
+      "sha256": "c176beee52c3284681cd73b0d4c558b01c2e9b45184a33f591a5fc7049317d13"
+    },
+    {
+      "path": "共享能力库/接入索引.json",
+      "bytes": 53441,
+      "sha256": "f665692a6a347660147337eb181456d78be2e5efc4bdeac3e94f623b28d17aaf"
+    },
+    {
+      "path": "共享能力库/目录.md",
+      "bytes": 18540,
+      "sha256": "338ee7f12c2c62538bb1a547aeefd7702e844c5b35b62bd816582f8794bda0f0"
+    },
+    {
+      "path": "启动工作流.md",
+      "bytes": 3375,
+      "sha256": "b72624efe4f4fb9151ebcdd3d32d3157b64bab509f1df46bd3322a49bb7f8bd3"
+    },
+    {
+      "path": "安装到这台电脑.ps1",
+      "bytes": 514,
+      "sha256": "11b3105de685f54289d30fed88def77cb13bb6832ee19377c909e413b610537d"
+    },
+    {
+      "path": "安装工作流.py",
+      "bytes": 9740,
+      "sha256": "aa2460718461e688f279e2b62c8d3c6a59fabc86d330f2e495d8adf412164c74"
     },
     {
       "path": "小虫的影视生产流-Skills/README.md",
@@ -2306,44 +2686,44 @@
       "sha256": "5039efa19fb91a340fd48a130e79fa2f80a02d4e901b5b2ae160f56b512837b7"
     },
     {
-      "path": "小虫的影视生产流-Skills/制作、接入与联调报告.md",
-      "bytes": 6068,
-      "sha256": "83670eddc2a4a8d898f4e771e2b1322db8e25e24cf1e8a917a3b479d09b31088"
-    },
-    {
       "path": "小虫的影视生产流-Skills/skills/xcflow-asset-control/SKILL.md",
-      "bytes": 2708,
-      "sha256": "2ec2864f7096edd8059a040f5dd26b5fa3b474d6d8a6ed35379034e184f42d3b"
+      "bytes": 2825,
+      "sha256": "02be590429d9ff1806dce873f909fe3af1e09ecc0c7d81b4d4100da1c36bb32a"
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-asset-priority/SKILL.md",
-      "bytes": 2760,
-      "sha256": "9f3c63e9a962638155549d9fe575e8b1e435982e604538febc1b031967b3064b"
+      "bytes": 2877,
+      "sha256": "bae338047d9122c44bc3a41f1edae7e4b0e9d1068057a8543a1ef820d53c98b6"
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-capability-builder/SKILL.md",
-      "bytes": 3026,
-      "sha256": "c45ac7fadc6d0f855a276560a017308e3b8d02f7e0568ee70c44a8e8eeb672eb"
+      "bytes": 3143,
+      "sha256": "9aa05e399e81f4e7d1c0b18a487f5a2a0f0fd8d490288989fadc061c97cab60b"
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-character-assets/SKILL.md",
-      "bytes": 2823,
-      "sha256": "d2c42476e0e7c9cc44843a45ad9a5433f75343b25e9ee6f878dbaddcd9c3aad8"
+      "bytes": 3851,
+      "sha256": "dfdfa47ec0cec0ecac4b8bf7fd98627fec397b1ea53dc02568c8ee7746ad3f39"
+    },
+    {
+      "path": "小虫的影视生产流-Skills/skills/xcflow-character-assets/references/material-quality.md",
+      "bytes": 9410,
+      "sha256": "8e90b31a59fef90281b36fd28cf7dde8b45db82353ecd5f7fdd832f74e966ec7"
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-consultant/SKILL.md",
-      "bytes": 2771,
-      "sha256": "f3c959f2a394f3caf6a762cadf779de3a51c93939462f9fb4d855ff55df95497"
+      "bytes": 2888,
+      "sha256": "50e6182169691bf8f0c9735b6b91e25038d938420321ebf78bd56efc0f569fb6"
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-control/SKILL.md",
-      "bytes": 2685,
-      "sha256": "5f09139ef1b41750f2b95457ef00865963eb213fde7ba8efbeba9417b1140086"
+      "bytes": 2802,
+      "sha256": "0dee94b79fc5e1bf9ae0f34832d7d14c40f3ef998bc4770505504ebfcf61618d"
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-control/references/bindings.json",
-      "bytes": 18828,
-      "sha256": "af3e9c80d73546ee1f2ee1516b88c14cc602c9824087adba495385f03b5ea216"
+      "bytes": 18899,
+      "sha256": "33c72826e8bac368fe48ed318fa248a8a4f184bedda8dcecd79e9c5da4d7f961"
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-control/references/roles.json",
@@ -2357,23 +2737,23 @@
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-control/references/runtime.md",
-      "bytes": 5082,
-      "sha256": "8460c1b111ef8e37dcd368d01118f83fa7d03c4ae116333ce152bf168755554e"
+      "bytes": 5259,
+      "sha256": "f4baa5b912029eccdadea5dc89125f6ece8ff1301f55ef1eef93cf29d0155dbc"
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-creature-assets/SKILL.md",
-      "bytes": 2889,
-      "sha256": "5814416aaafbbbe4cc6b9edc989773b2691a4ac8325d94f7e4b5db41f71931a0"
+      "bytes": 3006,
+      "sha256": "30253e5b6ccc3275e02cc4e8476c14d903716a265199ccaf285b7ec0d0b4bc32"
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-library/SKILL.md",
-      "bytes": 3133,
-      "sha256": "f924dabd3c9db8b398227bc8511cc96180533ccacff34a634bab5885daf61291"
+      "bytes": 3250,
+      "sha256": "da7d45ee3658cda8f600da9dc86bee64886fc4ecc28fc61b6d911b096f3498fa"
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-library/references/operations.md",
-      "bytes": 3857,
-      "sha256": "efc45385669325909286a69e31f958dfa1ebd2b8750540074bae9de6e9c6efa0"
+      "bytes": 4050,
+      "sha256": "51008a6b3f5e7474cee86939f9db84852ed5d05c484f5d5836209a0b5c64717c"
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-library/scripts/library.py",
@@ -2382,43 +2762,63 @@
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-preproduction-control/SKILL.md",
-      "bytes": 2686,
-      "sha256": "6faab3aab4aaae705bce3c71cbe424fd6a75714422afa1585f7cb4571d28b70d"
+      "bytes": 2803,
+      "sha256": "9360416eeda4209592be987ea46f7fc88f5b03d6c507ca4ec8f69c58578b325f"
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-production-control/SKILL.md",
-      "bytes": 2683,
-      "sha256": "f729322a73ce005cb6c9d15999a32cfd09cc822502bf65ec8fb210549dc4ad28"
+      "bytes": 2800,
+      "sha256": "b0f1af6335b3ad5abf96841fdb43acc2f08f5bf44d9a5371bd123602a908016c"
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-professional-control/SKILL.md",
-      "bytes": 3096,
-      "sha256": "91a11beeeb85a01f651beb7df636026bdc454256944b11a9ec4d9466778ab0d1"
+      "bytes": 3213,
+      "sha256": "7daa1c34b72f879468a7b5921790475e4d55314c2a3a0ceee29844fe593bd8b9"
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-project-style/SKILL.md",
-      "bytes": 2718,
-      "sha256": "a4790357b2faa8d1b75ff7bf68c1f5f6d573d9bfd6a7c52e63eedaf51191a0c0"
+      "bytes": 3753,
+      "sha256": "64f90ce4a24e9e2387d973c99bfebf0f83d769ae61adfc2d29eb2356672452d4"
+    },
+    {
+      "path": "小虫的影视生产流-Skills/skills/xcflow-project-style/references/style-quality.md",
+      "bytes": 7016,
+      "sha256": "be56a434662cfe4f2f1052af367dffcfa1d9a125d6424880a60f17f347bfd427"
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-prop-assets/SKILL.md",
-      "bytes": 2799,
-      "sha256": "9a3dc3e50babfebd42ad9798ae50e1e8488d4a327e82d0ba51e7a9aa31040277"
+      "bytes": 3868,
+      "sha256": "a4d460170bca4c4f6cad165676a919ab70283885e4d2e0047261fca86fe4f6fe"
+    },
+    {
+      "path": "小虫的影视生产流-Skills/skills/xcflow-prop-assets/references/material-quality.md",
+      "bytes": 9625,
+      "sha256": "5b81bb68aff1d23aec66f437357d262b3af643dd1c94696622eaafb6db50ac3e"
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-registry/SKILL.md",
-      "bytes": 2750,
-      "sha256": "7d9b8be61e2cac90f776e09fde8f75cd7eeb67177c6d7d534a633a72b5705fa4"
+      "bytes": 3117,
+      "sha256": "a129f7b56e4607ec763a9a9cbb9c88bc16bdbd1548752a0123569e3c17f410db"
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-scene-assets/SKILL.md",
-      "bytes": 2759,
-      "sha256": "8a31b4c11904ade137a3630c3738c2eb30475ce9d3f4f7c845c25d8e62cae87b"
+      "bytes": 4008,
+      "sha256": "e1086b00fe7df171e13c9619bdc68f838e639f1578dd7da085574b9033d031e6"
+    },
+    {
+      "path": "小虫的影视生产流-Skills/skills/xcflow-scene-assets/references/environment-material-quality.md",
+      "bytes": 12551,
+      "sha256": "de118e2650895ce266538be637813b75efea86fd03511a11818ce496af45ed65"
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-scene-design/SKILL.md",
       "bytes": 4132,
       "sha256": "a8245f0311f0fd99b9f4f7aa2aa72d0f521f5bb8d4ec70ee7ae71979c44ad0f5"
+    },
+    {
+      "path": "小虫的影视生产流-Skills/skills/xcflow-scene-design/references/environment-continuity-handoff.md",
+      "bytes": 7526,
+      "sha256": "17badcb402c20ea8b0293c1fdc2ab8b8d8a7cc7609af69eeb09df7715902096c"
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-scene-design/references/snapshots.md",
@@ -2432,8 +2832,8 @@
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-script-breakdown/SKILL.md",
-      "bytes": 2747,
-      "sha256": "5f7adcb228e7e3ab243923b35974fb41b8e8ab1c1eea8f0f62ffc948ccadabd9"
+      "bytes": 2993,
+      "sha256": "848e400a655e0e0813b99109330549baeea2ca6ec76d36a7ef1d3cbce7039762"
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-shot-control/SKILL.md",
@@ -2441,29 +2841,64 @@
       "sha256": "1a9acb690aaf9a7d2f9ea5b63d53ace560e76e87635e8f17c35a49e7dc70f24d"
     },
     {
+      "path": "小虫的影视生产流-Skills/skills/xcflow-shot-control/references/seedance-2.5.md",
+      "bytes": 5215,
+      "sha256": "3a56d9b1d7c56f3e006a5938cde0ca7f0b3380d07316e2d6f09002aac7bcadd2"
+    },
+    {
       "path": "小虫的影视生产流-Skills/skills/xcflow-shot-design/SKILL.md",
-      "bytes": 5310,
-      "sha256": "c88d587e0d85d7baefb43089309b00fdeee2472c0106a7faf4f083cdfed4e0c5"
+      "bytes": 6199,
+      "sha256": "b2969f73fead2143f2ee9ba48b5b7f7014d94242bfc769f55525692ac1991d60"
+    },
+    {
+      "path": "小虫的影视生产流-Skills/skills/xcflow-shot-design/references/asset-state-handoff.md",
+      "bytes": 10617,
+      "sha256": "196743b499a99f9a69af323f03d5dce112d4288c95614e39da47a372f18f6e0b"
+    },
+    {
+      "path": "小虫的影视生产流-Skills/skills/xcflow-shot-design/references/cinematic-translation.md",
+      "bytes": 12497,
+      "sha256": "f590448d41fceeee3a93d6d11e087671a60db6f8469951be61581e7e48493cca"
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-vfx-assets/SKILL.md",
-      "bytes": 2768,
-      "sha256": "03e48700e931ab64995345cee68268a2c158c6f6de977eba2d6d3a118a4b4129"
+      "bytes": 2885,
+      "sha256": "40100c658c0a20171fe641c95d4156f3d6723285a488be5915c4017439e71dec"
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-video-prompt/SKILL.md",
-      "bytes": 5611,
-      "sha256": "c6bef0c66d66aa5894eb70a10bd2848a4755c56fc14e342a076d6704abb1dad4"
+      "bytes": 6655,
+      "sha256": "de49e496ae375a8a320dc69a7c76feee403a027317eea6468995c5fe483c533a"
+    },
+    {
+      "path": "小虫的影视生产流-Skills/skills/xcflow-video-prompt/references/asset-reference-and-state.md",
+      "bytes": 12784,
+      "sha256": "c49757bb8a93650c53d2057817b19427338a2113218058f693e79a45b109bf76"
+    },
+    {
+      "path": "小虫的影视生产流-Skills/skills/xcflow-video-prompt/references/model-evidence.md",
+      "bytes": 8329,
+      "sha256": "1e77662cd721ad6de36abe37325edd89bb711883c9696c7bf91b99051181afcb"
+    },
+    {
+      "path": "小虫的影视生产流-Skills/skills/xcflow-video-prompt/references/prompt-control.md",
+      "bytes": 11492,
+      "sha256": "9c46cb2346d271d90f2e196eb5f72f72bf01eb118d6f328623d388a904142187"
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-voice-assets/SKILL.md",
-      "bytes": 2773,
-      "sha256": "b4e80844d31b95e4c5335e8c2eae2ba4ca92a6a73fdfaa1f74138ae89aac7a3d"
+      "bytes": 2890,
+      "sha256": "0ca0fa1536beff09609e912d9f68f81ddfc5bfd166bc24661f1276ec88b688ad"
+    },
+    {
+      "path": "小虫的影视生产流-Skills/制作、接入与联调报告.md",
+      "bytes": 6068,
+      "sha256": "83670eddc2a4a8d898f4e771e2b1322db8e25e24cf1e8a917a3b479d09b31088"
     },
     {
       "path": "小虫的影视生产流-Skills/制作与检查/build.py",
-      "bytes": 18756,
-      "sha256": "0aeb20e2fa9898d02be411a9186474c040e8b3a79f7ebbee265bc97d4605de39"
+      "bytes": 33077,
+      "sha256": "d9965e3cd6ac06afcf84420d07539ad81d11085ac881e19dc5648c34d239c2fa"
     },
     {
       "path": "小虫的影视生产流-Skills/制作与检查/deploy.py",
@@ -2536,6 +2971,11 @@
       "sha256": "eb52a6aa2dff5d66d076e37445d2fdc61930d60aa41deccaff6b62523bead28f"
     },
     {
+      "path": "小虫的影视生产流-Skills/实际情境联调/能力建设候选/xcflow-test-visible-expression/SKILL.md",
+      "bytes": 1511,
+      "sha256": "5cd922cdfaeffd9df4931063abf0ee798c00a3ac9efee2176b609af24a9d56e7"
+    },
+    {
       "path": "小虫的影视生产流-Skills/实际情境联调/资产优先级表.md",
       "bytes": 423,
       "sha256": "9795d9f853d15f18876f1c0c9f1aa2b44cdf2b6aba8a437663aefe259300ba36"
@@ -2566,14 +3006,14 @@
       "sha256": "dc2dcf0abbd4f56db1a1146efac9d80d60bf1a294e6c4a0c17ea66293c58459a"
     },
     {
-      "path": "小虫的影视生产流-Skills/实际情境联调/能力建设候选/xcflow-test-visible-expression/SKILL.md",
-      "bytes": 1511,
-      "sha256": "5cd922cdfaeffd9df4931063abf0ee798c00a3ac9efee2176b609af24a9d56e7"
-    },
-    {
       "path": "小虫的影视生产流-Skills/实际情境联调/隔离测试库/catalog.json",
       "bytes": 666,
       "sha256": "80babbb505aa4dd57ec6275323e114387e58344ce5433f4d4d2db0bbb1fc6445"
+    },
+    {
+      "path": "小虫的影视生产流-Skills/实际情境联调/隔离测试库/专业 Skill/Prompt 装配与模型适配/xcflow-test-visible-expression/0.1-test/SKILL.md",
+      "bytes": 1511,
+      "sha256": "5cd922cdfaeffd9df4931063abf0ee798c00a3ac9efee2176b609af24a9d56e7"
     },
     {
       "path": "小虫的影视生产流-Skills/实际情境联调/隔离测试库/入库来源.json",
@@ -2586,14 +3026,34 @@
       "sha256": "56815a8f15c29473bda38ce70044465ce22bcca5d1032fd7107a57f9837c2842"
     },
     {
-      "path": "小虫的影视生产流-Skills/实际情境联调/隔离测试库/专业 Skill/Prompt 装配与模型适配/xcflow-test-visible-expression/0.1-test/SKILL.md",
-      "bytes": 1511,
-      "sha256": "5cd922cdfaeffd9df4931063abf0ee798c00a3ac9efee2176b609af24a9d56e7"
+      "path": "小虫的影视生产流-Skills/检查与联调记录/blender-previz-0.1.0-选择记录.json",
+      "bytes": 605,
+      "sha256": "66f40be0ce1741d4ba152519af8c9e01f35a3be5e29ed908202b2faa72df99cb"
+    },
+    {
+      "path": "小虫的影视生产流-Skills/检查与联调记录/人物资产Skill-v1.1.0-修订与接入-2026-11-07.md",
+      "bytes": 3375,
+      "sha256": "3337d75803dd704b399d3fb75f878ec2c32049dbfe35e0c4bf2410f0cc7fbc03"
     },
     {
       "path": "小虫的影视生产流-Skills/检查与联调记录/制作文件检查.json",
       "bytes": 3663,
       "sha256": "1f4164f9959e059940e2d61fffaa69095ad5e059dde40c065991f622961a6f33"
+    },
+    {
+      "path": "小虫的影视生产流-Skills/检查与联调记录/场戏分镜视频Prompt-v1.1.0-传递与引用命名-2026-11-08.md",
+      "bytes": 6406,
+      "sha256": "041ec5ef961b06aed73fc2fd37902f5c4e3d2fb607cd6682743946192ed01489"
+    },
+    {
+      "path": "小虫的影视生产流-Skills/检查与联调记录/场戏分镜视频Prompt-v1.1.1-登记资产名纠正-2026-11-08.md",
+      "bytes": 2578,
+      "sha256": "ca9b41c294bbac741743553f152652164546817f8e249e902fab224840739bc8"
+    },
+    {
+      "path": "小虫的影视生产流-Skills/检查与联调记录/场景资产Skill-v1.1.0-修订与接入-2026-11-08.md",
+      "bytes": 3619,
+      "sha256": "ef971801ab84303aa52878d95790aae4f0abc57c2082ef44bf4b1e7eebf81e21"
     },
     {
       "path": "小虫的影视生产流-Skills/检查与联调记录/安装后文件检查.json",
@@ -2644,6 +3104,96 @@
       "path": "小虫的影视生产流-Skills/检查与联调记录/最终交付核验.json",
       "bytes": 420,
       "sha256": "610452453c7278cd856552917c71eb531ff8de7d1a853fc57d0763725c143451"
+    },
+    {
+      "path": "小虫的影视生产流-Skills/检查与联调记录/跨岗位复查与命名补齐-2026-11-09.md",
+      "bytes": 3428,
+      "sha256": "2a91f09446563a2ba4ff185e2fa27a6c82bb30c7bc910ecb2f176bcd4da4ea58"
+    },
+    {
+      "path": "小虫的影视生产流-Skills/检查与联调记录/项目风格与道具载具Skill-v1.1.0-修订与接入-2026-11-08.md",
+      "bytes": 4750,
+      "sha256": "40f14e0a3242d5ad73279381d2a6b30756e157420c52f52016d95b24cbba0b68"
+    },
+    {
+      "path": "小虫的影视生产流-Skills/能力建设候选/blender-previz/SKILL.md",
+      "bytes": 4285,
+      "sha256": "1347935d0f519a2637fecbf1054f32c6adb2ecf621cf7c7b0dde939d4d5bd017"
+    },
+    {
+      "path": "小虫的影视生产流-Skills/能力建设候选/blender-previz/agents/openai.yaml",
+      "bytes": 366,
+      "sha256": "31d94329dc08463d53caac7809656046d14c6631f772e61a0f8c3df0205fdbce"
+    },
+    {
+      "path": "小虫的影视生产流-Skills/能力建设候选/blender-previz/references/astra-blender-basis.md",
+      "bytes": 2590,
+      "sha256": "5eb6e91878bfacd9752c6473e3173dcc891dbd0312313517945b590d8f0ea171"
+    },
+    {
+      "path": "小虫的影视生产流-Skills/能力建设候选/blender-previz/references/execution.md",
+      "bytes": 2125,
+      "sha256": "e5c661a5600c4502827f4bf796083093daa1c90608dd62fbabca580436c300b7"
+    },
+    {
+      "path": "小虫的影视生产流-Skills/能力建设候选/blender-previz/references/input-contract.md",
+      "bytes": 2124,
+      "sha256": "79372f5fe9c3ddd80ac08465d97a87f7ddb0ba2e80d3a79bb3511ceddfe1275b"
+    },
+    {
+      "path": "小虫的影视生产流-Skills/能力建设候选/blender-previz/references/output-contract.md",
+      "bytes": 1745,
+      "sha256": "df810137eaeaee948da95d70dc41eae927ff619ec20a3f539bb58f4b53e0ba3d"
+    },
+    {
+      "path": "小虫的影视生产流-Skills/能力建设候选/blender-previz/references/validation.md",
+      "bytes": 1969,
+      "sha256": "0f58caf06958feacab7a2a5daa9a0de60677502d43814af034842eea38baa087"
+    },
+    {
+      "path": "小虫的影视生产流-Skills/能力建设候选/blender-previz/scripts/check_runtime.py",
+      "bytes": 3250,
+      "sha256": "eca8ee137a02aae45576ec0b1a9f9be6beca99fd9f6eaf2631edf3baa05c0988"
+    },
+    {
+      "path": "小虫的影视生产流-Skills/能力建设候选/修订_2026-11-09/blender-previz/SKILL.md",
+      "bytes": 4498,
+      "sha256": "8bc24397d18a3874bb3a6a2072b4fa6bcaf58091bd9d31a0c0625d0975889f64"
+    },
+    {
+      "path": "小虫的影视生产流-Skills/能力建设候选/修订_2026-11-09/blender-previz/agents/openai.yaml",
+      "bytes": 366,
+      "sha256": "31d94329dc08463d53caac7809656046d14c6631f772e61a0f8c3df0205fdbce"
+    },
+    {
+      "path": "小虫的影视生产流-Skills/能力建设候选/修订_2026-11-09/blender-previz/references/astra-blender-basis.md",
+      "bytes": 2590,
+      "sha256": "5eb6e91878bfacd9752c6473e3173dcc891dbd0312313517945b590d8f0ea171"
+    },
+    {
+      "path": "小虫的影视生产流-Skills/能力建设候选/修订_2026-11-09/blender-previz/references/execution.md",
+      "bytes": 2125,
+      "sha256": "e5c661a5600c4502827f4bf796083093daa1c90608dd62fbabca580436c300b7"
+    },
+    {
+      "path": "小虫的影视生产流-Skills/能力建设候选/修订_2026-11-09/blender-previz/references/input-contract.md",
+      "bytes": 2124,
+      "sha256": "79372f5fe9c3ddd80ac08465d97a87f7ddb0ba2e80d3a79bb3511ceddfe1275b"
+    },
+    {
+      "path": "小虫的影视生产流-Skills/能力建设候选/修订_2026-11-09/blender-previz/references/output-contract.md",
+      "bytes": 2367,
+      "sha256": "77978d5ce83ff1aec220540612e44062a03d4e6b518cfe10f21131e96bb4decf"
+    },
+    {
+      "path": "小虫的影视生产流-Skills/能力建设候选/修订_2026-11-09/blender-previz/references/validation.md",
+      "bytes": 1969,
+      "sha256": "0f58caf06958feacab7a2a5daa9a0de60677502d43814af034842eea38baa087"
+    },
+    {
+      "path": "小虫的影视生产流-Skills/能力建设候选/修订_2026-11-09/blender-previz/scripts/check_runtime.py",
+      "bytes": 3250,
+      "sha256": "eca8ee137a02aae45576ec0b1a9f9be6beca99fd9f6eaf2631edf3baa05c0988"
     },
     {
       "path": "影视生产系统规范/README.md",
@@ -2719,16 +3269,6 @@
       "path": "影视生产系统规范/横向拉通检查_2026-09-04/全文检查索引.md",
       "bytes": 15735,
       "sha256": "a72d1a8d8a4e743ab47ac4ddcb4209eb8be00421fc6ef6878bc8dc0d570ac40f"
-    },
-    {
-      "path": "影视生产系统规范/横向拉通检查_2026-09-04/已确认补充条款.md",
-      "bytes": 22110,
-      "sha256": "6a003c8e17de50e6978d7a2515bf6c46c085946bd766d49f13f2bee8421feead"
-    },
-    {
-      "path": "影视生产系统规范/横向拉通检查_2026-09-04/横向拉通检查报告.md",
-      "bytes": 22872,
-      "sha256": "63e1eb53b61dc50ffde406b4a968aae5c5599de4e661750e8b4a051b1f707efc"
     },
     {
       "path": "影视生产系统规范/横向拉通检查_2026-09-04/冻结稿审查副本/VFX资产制作执行单元/岗位职责.md",
@@ -3116,29 +3656,19 @@
       "sha256": "102533d12614fc52984f07c12ee4fe4e7640bd3b78e34fd644b9d8c47a7fd9f8"
     },
     {
+      "path": "影视生产系统规范/横向拉通检查_2026-09-04/已确认补充条款.md",
+      "bytes": 22110,
+      "sha256": "6a003c8e17de50e6978d7a2515bf6c46c085946bd766d49f13f2bee8421feead"
+    },
+    {
+      "path": "影视生产系统规范/横向拉通检查_2026-09-04/横向拉通检查报告.md",
+      "bytes": 22872,
+      "sha256": "63e1eb53b61dc50ffde406b4a968aae5c5599de4e661750e8b4a051b1f707efc"
+    },
+    {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/README.md",
       "bytes": 7476,
       "sha256": "084b4c693bb4402fabb121c16c25add0bc418005658feae8d7803ee2994e4084"
-    },
-    {
-      "path": "影视生产系统规范/规范整合稿_2026-09-05/修订依据索引.md",
-      "bytes": 16568,
-      "sha256": "3e63b0c05dd57f31454f2000e70368a32c5b6147bba23e5dd11a8a5182d6a744"
-    },
-    {
-      "path": "影视生产系统规范/规范整合稿_2026-09-05/变更清单.md",
-      "bytes": 13371,
-      "sha256": "0f68a1453abf25be5d0c9b03339a1b52595d83dcac24e6d4e5e39a96a744b1ff"
-    },
-    {
-      "path": "影视生产系统规范/规范整合稿_2026-09-05/横向复查结果.md",
-      "bytes": 5561,
-      "sha256": "6f73fb65c88d1130b5b5facd95e664fba2ef6a08b5dd34d2f46d58cbd35bdd24"
-    },
-    {
-      "path": "影视生产系统规范/规范整合稿_2026-09-05/正式冻结记录.md",
-      "bytes": 2279,
-      "sha256": "032c8e8fd1dc58a65d94dabb1ec026431341b5990d32f9c8e6cf7a289507e325"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/VFX资产制作执行单元/岗位职责.md",
@@ -3257,8 +3787,8 @@
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/修订依据/正式冻结记录.json",
-      "bytes": 23853,
-      "sha256": "3d74c402b354ecff574148a7c7f6a528df92c185df61413dbe74e0f1f2476c43"
+      "bytes": 26097,
+      "sha256": "b5907afbeb3d1307ce6bdab2903cc589c1c9fb5d997e9a91ff3ac216141116bf"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/修订依据/登记重新冻结.py",
@@ -3267,8 +3797,8 @@
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/修订依据/规范文件索引.json",
-      "bytes": 99927,
-      "sha256": "5aeb63036ecdb452888ea1484153f90940c7da42dca611c668cbdec0e695fcc7"
+      "bytes": 102225,
+      "sha256": "b7442ee712d0c9d1373b801ca885cd3746a2b30bf686ae339c273e1d236247c8"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/修订依据/逐条修改记录.json",
@@ -3279,6 +3809,21 @@
       "path": "影视生产系统规范/规范整合稿_2026-09-05/修订依据/重新冻结前状态备份.json",
       "bytes": 885432,
       "sha256": "e13cd0b3705ed9c702961679e3cedd25b39ef6f184fe75c3e7579487b0dd058f"
+    },
+    {
+      "path": "影视生产系统规范/规范整合稿_2026-09-05/修订依据/镜头方法与模型装配合并升级_2026-12-05.md",
+      "bytes": 2569,
+      "sha256": "074da48fba384204e0b31b3b4faae8dbf58bbcf19f31a27f5ae681d52688dc7d"
+    },
+    {
+      "path": "影视生产系统规范/规范整合稿_2026-09-05/修订依据/镜头生产规则修订_2026-12-05.md",
+      "bytes": 2576,
+      "sha256": "7e7d8cb811c633b76fa579fdd38f8e2ff9c8e04ec91934ba58ba6b7142c9d8e6"
+    },
+    {
+      "path": "影视生产系统规范/规范整合稿_2026-09-05/修订依据索引.md",
+      "bytes": 16787,
+      "sha256": "0f6ba9d9b665d5defc72f6db8d3587efb91e8e46d50f7d8842564253d1e5c8ea"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/共享能力库/岗位职责.md",
@@ -3297,18 +3842,18 @@
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/分镜与镜头设计综合执行/岗位职责.md",
-      "bytes": 9594,
-      "sha256": "08e60afbc7128cc39bf4481d16f3e7d3c63a6dbaf80aaadc8f4c5cfa5da8e78f"
+      "bytes": 10452,
+      "sha256": "bb1921ea4e74fe7bdb2a9ca56149fc6a6f83cc17611ede3c31da1137053da60b"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/分镜与镜头设计综合执行/执行流程.md",
-      "bytes": 31206,
-      "sha256": "451562e6389e9b8e0d7512213811356ea6ab9b68d4caedb8abcdcedea430af1f"
+      "bytes": 32393,
+      "sha256": "2dde2406474bd08a2f3f7da2de7babd6089ee5301cedc14148368a1977c75dfd"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/分镜与镜头设计综合执行/输出约定.md",
-      "bytes": 21341,
-      "sha256": "f79d784a3e7bd57eb82f59d3fbb1a2edc9d26714af93e16b0c44970d4f6a3524"
+      "bytes": 22238,
+      "sha256": "92e891f0352f95e29f43aca68736a802b299f056b64d753c02b30d678f5493fd"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/前期准备分控/岗位职责.md",
@@ -3339,6 +3884,11 @@
       "path": "影视生产系统规范/规范整合稿_2026-09-05/剧本与资产拆解/输出约定.md",
       "bytes": 10413,
       "sha256": "7cc5ba9ff71b68e5cc1da16ed33692d914361fc0ae1a6b0a3c6a8501d6c76fec"
+    },
+    {
+      "path": "影视生产系统规范/规范整合稿_2026-09-05/变更清单.md",
+      "bytes": 13590,
+      "sha256": "8402ef61cbe58801c1a2acfa18f910399f80c896154226a62690f83868bf6242"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/场戏设计综合执行/岗位职责.md",
@@ -3402,8 +3952,18 @@
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/模板/正式镜头Prompt模板_v1.0.md",
-      "bytes": 10303,
-      "sha256": "182c14483c3028824bd0dab8c664ba73a227227d08efeec9016a5ac5d12b9024"
+      "bytes": 11397,
+      "sha256": "ce336d98f425d2b82ea0c6910328866595e6f937a2126ba00638aa9e497b5a3c"
+    },
+    {
+      "path": "影视生产系统规范/规范整合稿_2026-09-05/横向复查结果.md",
+      "bytes": 5561,
+      "sha256": "6f73fb65c88d1130b5b5facd95e664fba2ef6a08b5dd34d2f46d58cbd35bdd24"
+    },
+    {
+      "path": "影视生产系统规范/规范整合稿_2026-09-05/正式冻结记录.md",
+      "bytes": 2498,
+      "sha256": "a33bedac2f767507d55d2725732a846214b142e3e50dd807f8985924c88e6df9"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/生产控制部/岗位职责.md",
@@ -3437,18 +3997,18 @@
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/视频生成综合执行/岗位职责.md",
-      "bytes": 7995,
-      "sha256": "0d2951c677ad761d8a8b7a3eff7bd47d1516ac44a7f5d1a8483a438463d4e7b8"
+      "bytes": 9451,
+      "sha256": "51a550a1701ed20b34ca7d76874a9b039bf5b2379b411a7c49c87ce0dd7c6684"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/视频生成综合执行/执行流程.md",
-      "bytes": 18008,
-      "sha256": "851f920932dbb10ddf1120d56d83767774dd92f07d1ccc08a7d72d2197a2fe23"
+      "bytes": 19644,
+      "sha256": "bf97ebb9e8afb905df3958cbe0bb844e2bd202d8e3535ed8c854e1c9686410d9"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/视频生成综合执行/输出约定.md",
-      "bytes": 11658,
-      "sha256": "f7f5ea3b1d3ed2145bb621357b7524676a628cc6e97c7b41ccc0159050c96881"
+      "bytes": 13117,
+      "sha256": "49fafe01b5004eea9e6d8d22e4f33f808d6471e4a7d6f8c42bb57e9bc4f577f9"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/角色声音资产制作执行单元/岗位职责.md",
@@ -3556,19 +4116,9 @@
       "sha256": "ef08a6b72e712dda3d4de52bdf68b3c980d48be3787d560c39e85533e6292f04"
     },
     {
-      "path": "跨电脑接入/说明.md",
-      "bytes": 1732,
-      "sha256": "e4da09eb5e105027c45c140de7cbddeca6c8be1cb26c0e4277dfc564cb265cd1"
-    },
-    {
-      "path": "跨电脑接入/跨目录安装验证.json",
-      "bytes": 1764,
-      "sha256": "7fc5d64c070f2df2304909d485bac41269d5e783f328e1ec0e3c48c79ae14e21"
-    },
-    {
-      "path": "跨电脑接入/验证跨电脑.py",
-      "bytes": 5657,
-      "sha256": "f21344b910b36697bd5c10110570819574e312d4ecb4a31065049dbd77e219ed"
+      "path": "跨电脑接入/release_manifest.py",
+      "bytes": 5045,
+      "sha256": "b5f540c4d4040e95a4e257192bb1af828e08f3cc77ea466c64008f9e6424d879"
     },
     {
       "path": "跨电脑接入/原本机实现/build.py",
@@ -3591,40 +4141,32 @@
       "sha256": "ed70c0d3e5b6ef731fec9aa7d96cb2ae3440d179bcad89ba519fb40e6d3cf371"
     },
     {
-      "path": "小虫的影视生产流-Skills/skills/xcflow-shot-control/references/seedance-2.5.md",
-      "bytes": 4164,
-      "sha256": "df66da7f3d6c10554093c0a60b723acbf341f8cd1c0454abccb39c6c9685bb97"
+      "path": "跨电脑接入/合并升级说明_2026-12-05.md",
+      "bytes": 3451,
+      "sha256": "eb091cfba063dbc8f75c6e1d4cf3e4d80c2f02f4c36f9921ce3ad2326e955c96"
     },
     {
-      "path": "小虫的影视生产流-Skills/skills/xcflow-scene-design/references/environment-continuity-handoff.md",
-      "bytes": 7526,
-      "sha256": "17badcb402c20ea8b0293c1fdc2ab8b8d8a7cc7609af69eeb09df7715902096c"
+      "path": "跨电脑接入/说明.md",
+      "bytes": 2390,
+      "sha256": "859be1095683a769872209282efc2dd0ba7c6d567caa2203cc569e0ce97a3dd8"
     },
     {
-      "path": "小虫的影视生产流-Skills/skills/xcflow-shot-design/references/asset-state-handoff.md",
-      "bytes": 10516,
-      "sha256": "2592ed0504d944efa75ac1705627e8702cb7fac1ad1c3fdc0ef9d5432a950aee"
+      "path": "跨电脑接入/跨目录安装验证.json",
+      "bytes": 1764,
+      "sha256": "7fc5d64c070f2df2304909d485bac41269d5e783f328e1ec0e3c48c79ae14e21"
     },
     {
-      "path": "小虫的影视生产流-Skills/skills/xcflow-video-prompt/references/asset-reference-and-state.md",
-      "bytes": 12507,
-      "sha256": "88aa4dc9b977345ea542a7c4948c92b7b124926e8fcefd1d11694459e8ee9b6f"
-    },
-    {
-      "path": "影视生产系统规范/规范整合稿_2026-09-05/修订依据/镜头生产规则修订_2026-12-05.md",
-      "bytes": 2576,
-      "sha256": "7e7d8cb811c633b76fa579fdd38f8e2ff9c8e04ec91934ba58ba6b7142c9d8e6"
+      "path": "跨电脑接入/验证跨电脑.py",
+      "bytes": 7870,
+      "sha256": "e12ca288d67c7bc259b135a850211426e1494cdb6d7be4fa5441e274bb134ef7"
     }
   ],
   "latest_authorized_revision": {
     "date": "2026-12-05",
-    "base_release": "1.0.1",
-    "skill_versions": {
-      "xcflow-shot-control": "1.1.0",
-      "xcflow-scene-design": "1.2.0",
-      "xcflow-shot-design": "1.2.0",
-      "xcflow-video-prompt": "1.2.0"
-    },
-    "report": "影视生产系统规范/规范整合稿_2026-09-05/修订依据/镜头生产规则修订_2026-12-05.md"
-  }
+    "id": "2026-12-05-merged-methods-v1.3.0",
+    "report": "跨电脑接入/合并升级说明_2026-12-05.md"
+  },
+  "schema_version": 2,
+  "inventory_scope": "仓库完整发布文件，排除本清单自身、.git、.xcflow-local、__pycache__、*.pyc、.DS_Store、Thumbs.db、.env、.env.* 和 *.xcflow-writing；不跟随符号链接。",
+  "source_comparison_note": "source_comparison 及其计数保留接入和既往修订的来源对照；当前发布内容以 files 的实际字节与校验值为准。"
 }

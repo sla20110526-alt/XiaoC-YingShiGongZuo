@@ -3,6 +3,7 @@ from pathlib import Path
 from datetime import datetime, timezone
 import argparse
 import hashlib
+import importlib.util
 import json
 import os
 import re
@@ -15,7 +16,7 @@ PACKAGE=ROOT/'小虫的影视生产流-Skills'
 SKILLS=PACKAGE/'skills'
 NORMS=ROOT/'影视生产系统规范/规范整合稿_2026-09-05'
 LIBRARY=ROOT/'共享能力库'
-VERSION='1.0.1'
+VERSION='1.0.2'
 LINK=re.compile(r'\[([^\]]*)\]\((<[^>]+>|[^)]+)\)')
 
 def sha(data):return hashlib.sha256(data).hexdigest()
@@ -39,6 +40,10 @@ def source_files():
 
 def check_package():
     errors=[]
+    spec=importlib.util.spec_from_file_location('xcflow_release_manifest',ROOT/'跨电脑接入/release_manifest.py')
+    manifest_module=importlib.util.module_from_spec(spec);spec.loader.exec_module(manifest_module)
+    release_check=manifest_module.check(ROOT)
+    errors.extend(release_check['errors'])
     frozen=read_json(NORMS/'修订依据/正式冻结记录.json')
     for f in frozen['files']:
         p=NORMS/f['path']
@@ -73,7 +78,8 @@ def check_package():
     for key,wanted in [('workspace',ROOT),('normative_root',NORMS),('library_root',LIBRARY)]:
         if local_path(bindings_file.parent,bindings[key])!=wanted:errors.append('可移植绑定错误：'+key)
     result={'version':VERSION,'skills':len(roles),'frozen_files':len(frozen['files']),'shared_entries':len(catalog['entries']),
-            'selectable_entries':sum(e['selectable'] for e in index['entries']),'runtime_links':links,'verified_resources':len(resources),'errors':errors}
+            'selectable_entries':sum(e['selectable'] for e in index['entries']),'runtime_links':links,'verified_resources':len(resources),
+            'release_files':release_check['files'],'errors':errors}
     if errors:raise ValueError(json.dumps(result,ensure_ascii=False,indent=2))
     return result
 

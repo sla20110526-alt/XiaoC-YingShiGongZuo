@@ -1,6 +1,6 @@
 {
   "system": "小虫的影视生产流",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "workspace": "../../../..",
   "normative_root": "../../../../影视生产系统规范/规范整合稿_2026-09-05",
   "library_root": "../../../../共享能力库",
@@ -375,42 +375,42 @@
       "path": "分镜与镜头设计综合执行/岗位职责.md",
       "status": "正式冻结",
       "basis": "本轮修订重新冻结；其余沿用既有冻结",
-      "sha256": "08e60afbc7128cc39bf4481d16f3e7d3c63a6dbaf80aaadc8f4c5cfa5da8e78f",
+      "sha256": "bb1921ea4e74fe7bdb2a9ca56149fc6a6f83cc17611ede3c31da1137053da60b",
       "latest_authorized_revision": "2026-12-05"
     },
     {
       "path": "分镜与镜头设计综合执行/执行流程.md",
       "status": "正式冻结",
       "basis": "本轮修订重新冻结；其余沿用既有冻结",
-      "sha256": "451562e6389e9b8e0d7512213811356ea6ab9b68d4caedb8abcdcedea430af1f",
+      "sha256": "2dde2406474bd08a2f3f7da2de7babd6089ee5301cedc14148368a1977c75dfd",
       "latest_authorized_revision": "2026-12-05"
     },
     {
       "path": "分镜与镜头设计综合执行/输出约定.md",
       "status": "正式冻结",
       "basis": "本轮修订重新冻结；其余沿用既有冻结",
-      "sha256": "f79d784a3e7bd57eb82f59d3fbb1a2edc9d26714af93e16b0c44970d4f6a3524",
+      "sha256": "92e891f0352f95e29f43aca68736a802b299f056b64d753c02b30d678f5493fd",
       "latest_authorized_revision": "2026-12-05"
     },
     {
       "path": "视频生成综合执行/岗位职责.md",
       "status": "正式冻结",
       "basis": "本轮修订重新冻结；其余沿用既有冻结",
-      "sha256": "0d2951c677ad761d8a8b7a3eff7bd47d1516ac44a7f5d1a8483a438463d4e7b8",
+      "sha256": "51a550a1701ed20b34ca7d76874a9b039bf5b2379b411a7c49c87ce0dd7c6684",
       "latest_authorized_revision": "2026-12-05"
     },
     {
       "path": "视频生成综合执行/执行流程.md",
       "status": "正式冻结",
       "basis": "本轮修订重新冻结；其余沿用既有冻结",
-      "sha256": "851f920932dbb10ddf1120d56d83767774dd92f07d1ccc08a7d72d2197a2fe23",
+      "sha256": "bf97ebb9e8afb905df3958cbe0bb844e2bd202d8e3535ed8c854e1c9686410d9",
       "latest_authorized_revision": "2026-12-05"
     },
     {
       "path": "视频生成综合执行/输出约定.md",
       "status": "正式冻结",
       "basis": "本轮修订重新冻结；其余沿用既有冻结",
-      "sha256": "f7f5ea3b1d3ed2145bb621357b7524676a628cc6e97c7b41ccc0159050c96881",
+      "sha256": "49fafe01b5004eea9e6d8d22e4f33f808d6471e4a7d6f8c42bb57e9bc4f577f9",
       "latest_authorized_revision": "2026-12-05"
     },
     {
@@ -435,9 +435,10 @@
       "path": "模板/正式镜头Prompt模板_v1.0.md",
       "status": "正式冻结",
       "basis": "用户确认本轮重新冻结",
-      "sha256": "182c14483c3028824bd0dab8c664ba73a227227d08efeec9016a5ac5d12b9024",
+      "sha256": "ce336d98f425d2b82ea0c6910328866595e6f937a2126ba00638aa9e497b5a3c",
       "latest_authorized_revision": "2026-12-05"
     }
   ],
-  "latest_authorized_revision": "2026-12-05"
+  "latest_authorized_revision": "2026-12-05",
+  "latest_authorized_revision_id": "2026-12-05-merged-methods-v1.3.0"
 }

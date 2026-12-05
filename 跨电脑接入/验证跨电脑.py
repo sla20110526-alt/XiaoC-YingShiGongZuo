@@ -18,6 +18,9 @@ def run(repo,args,env=None):
 def main():
     local=ROOT/'.xcflow-local';local.mkdir(exist_ok=True)
     observations=[]
+    index=json.loads((ROOT/'共享能力库/接入索引.json').read_text(encoding='utf-8-sig'))
+    expected_candidates=sum(bool(e['selectable']) for e in index['entries'])
+    expected_reserves=sum(not e['selectable'] for e in index['entries'])
     with tempfile.TemporaryDirectory(prefix='portable-',dir=local,ignore_cleanup_errors=True) as temporary:
         temp=Path(temporary).resolve();assert temp.is_relative_to(local.resolve())
         repo_a=temp/'工作电脑 A'/'影视 工作流'
@@ -37,7 +40,7 @@ def main():
         script=destination/'xcflow-library/scripts/library.py'
         p=subprocess.run([sys.executable,str(script),'query'],cwd=temp,capture_output=True,text=True,encoding='utf-8',env=env,timeout=15)
         data=json.loads(p.stdout)
-        observations.append({'case':'从任意当前目录读取本机绑定的共享库','passed':p.returncode==0 and len(data.get('candidates',[]))==36 and len(data.get('reserves',[]))==1})
+        observations.append({'case':'从任意当前目录读取本机绑定的共享库','passed':p.returncode==0 and len(data.get('candidates',[]))==expected_candidates and len(data.get('reserves',[]))==expected_reserves})
         # Source skills can also locate the adjacent repository before a global install.
         p=subprocess.run([sys.executable,str(repo_a/'小虫的影视生产流-Skills/skills/xcflow-library/scripts/library.py'),'query','--model','MiniMax H3'],cwd=temp,capture_output=True,text=True,encoding='utf-8',timeout=15)
         data=json.loads(p.stdout)
@@ -55,6 +58,24 @@ def main():
         blocked=subprocess.run([sys.executable,str(repo_b/'安装工作流.py'),'check'],capture_output=True,text=True,encoding='utf-8',timeout=15)
         observations.append({'case':'冻结正文校验不符时停止安装准备','passed':blocked.returncode!=0})
         frozen.write_bytes(original)
+        readme=repo_b/'README.md';original=readme.read_bytes();readme.write_bytes(original+b'\nchanged inventory test\n')
+        blocked=subprocess.run([sys.executable,str(repo_b/'安装工作流.py'),'check'],capture_output=True,text=True,encoding='utf-8',timeout=15)
+        observations.append({'case':'未纳入冻结表的发布文件改动也被清单发现','passed':blocked.returncode!=0 and '清单校验值不符' in blocked.stdout})
+        readme.write_bytes(original)
+        extra=repo_b/'小虫的影视生产流-Skills/skills/xcflow-shot-design/references/unlisted-test.md'
+        assert extra.resolve().is_relative_to(temp)
+        extra.write_text('Unlisted release file',encoding='utf-8')
+        blocked=subprocess.run([sys.executable,str(repo_b/'安装工作流.py'),'check'],capture_output=True,text=True,encoding='utf-8',timeout=15)
+        observations.append({'case':'发布文件漏列时拒绝清单通过','passed':blocked.returncode!=0 and '发布文件未列入清单' in blocked.stdout})
+        extra.unlink()
+        manifest=repo_b/'跨电脑接入/完整文件清单.json';original=manifest.read_bytes();bad=json.loads(original)
+        bad['files'].append(dict(bad['files'][0]));bad['release_files_excluding_this_manifest']+=1
+        manifest.write_text(json.dumps(bad,ensure_ascii=False),encoding='utf-8')
+        blocked=subprocess.run([sys.executable,str(repo_b/'安装工作流.py'),'check'],capture_output=True,text=True,encoding='utf-8',timeout=15)
+        observations.append({'case':'发布清单重复路径被发现','passed':blocked.returncode!=0 and '清单路径重复' in blocked.stdout})
+        manifest.write_bytes(original)
+        ignored=repo_b/'.xcflow-local/test-note.md';ignored.parent.mkdir(exist_ok=True);ignored.write_text('Local evidence',encoding='utf-8')
+        observations.append({'case':'本机检查记录不污染发布清单','passed':not run(repo_b,['check'])['errors']})
         discover=repo_b/'小虫的影视生产流-Skills/制作与检查/discover.py'
         p=subprocess.run([sys.executable,str(discover)],capture_output=True,text=True,encoding='utf-8',env=env,timeout=55)
         if p.returncode:
@@ -62,8 +83,8 @@ def main():
         else:
             metadata=json.loads((repo_b/'.xcflow-local/宿主发现检查.json').read_text(encoding='utf-8'))
             observations.append({'case':'Codex 宿主发现隔离安装','passed':metadata['all_enabled'] and metadata['new_skill_count']==22,'observed':{'skills':metadata['new_skill_count'],'all_enabled':metadata['all_enabled'],'agent_turns_created':metadata['agent_turns_created']}})
-    result={'version':'1.0.1','scope':'当前电脑的隔离目录和隔离用户环境；不是对真实工作电脑的远程验证','cases':observations,'passed':sum(x['passed'] for x in observations),'failed':sum(not x['passed'] for x in observations)}
-    out=ROOT/'跨电脑接入/跨目录安装验证.json';out.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    result={'version':'1.0.2','scope':'当前电脑的隔离目录和隔离用户环境；不是对真实工作电脑的远程验证','cases':observations,'passed':sum(x['passed'] for x in observations),'failed':sum(not x['passed'] for x in observations)}
+    out=local/'跨目录安装验证.json';out.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     print(json.dumps(result,ensure_ascii=False,indent=2))
     if result['failed']:raise SystemExit(1)
 
