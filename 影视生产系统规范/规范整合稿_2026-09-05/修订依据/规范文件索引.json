@@ -1474,11 +1474,20 @@
     "original_body_sha256": "6093187ae90827abc0a03a1711a0c73a4e72f81533da9f5091f4ca28280ab358",
     "merged_frozen_body_sha256": "38f3787a46212c3b1f141348ffe51e32e713c85a16ba831c9926503a33deb5ee",
     "revised_body_sha256": "017a95528a40255c2f809f9b65addd986e601127001414060111f59e23bf8896",
-    "output_sha256": "632e06866ef349443cf1c780f858451366e13dafb929e412044e590ae7fa6a21",
+    "output_sha256": "6cfacfebd68e3aa1642477c49260e78d6edfdea294c86e18f65a8ffc841d2e4d",
     "refrozen_date": "2026-09-05",
     "freeze_confirmation": "确认重新冻结",
     "freeze_basis": "本轮修订重新冻结；其余沿用既有冻结",
-    "pre_refreeze_output_sha256": "8648a3985a8a492ed9a18acdc2ff18347523a54dd6be51955cf9eb282371963e"
+    "pre_refreeze_output_sha256": "8648a3985a8a492ed9a18acdc2ff18347523a54dd6be51955cf9eb282371963e",
+    "authorized_revisions": [
+      {
+        "date": "2026-12-05",
+        "before_output_sha256": "632e06866ef349443cf1c780f858451366e13dafb929e412044e590ae7fa6a21",
+        "output_sha256": "6cfacfebd68e3aa1642477c49260e78d6edfdea294c86e18f65a8ffc841d2e4d",
+        "basis": "修订依据/镜头生产规则修订_2026-12-05.md"
+      }
+    ],
+    "current_state_note": "原body字段和来源审查副本保留历史含义；当前正文校验以output_sha256为准。"
   },
   {
     "unit": "影视镜头生产分控",
@@ -1502,11 +1511,20 @@
     "original_body_sha256": "0474b11f022a13f40ef7ceef57f4d0ee4ae0f2d5cecba5887234e7f381f0906a",
     "merged_frozen_body_sha256": "d63dc18b70b34522c14f1827bf8f6a83e8686ef9739a525ebd8ced479ea04ea7",
     "revised_body_sha256": "a452f0a2d6e55c2749d4b75db3fa9d37f20c5157e2326e00335b190bf609c3ca",
-    "output_sha256": "a297b0c10e1c9d941a140be06cfaa701ebd3018f8e8b54ba6b65e2aa700c400a",
+    "output_sha256": "40cef1391b27a7032e46c8d72aeb49f074dec4e57cad2af2a8badeb3139c7a05",
     "refrozen_date": "2026-09-05",
     "freeze_confirmation": "确认重新冻结",
     "freeze_basis": "本轮修订重新冻结；其余沿用既有冻结",
-    "pre_refreeze_output_sha256": "f6148fbfea729a675a2dd22b3e45c388919cdb99d671ca033b83b594587cc353"
+    "pre_refreeze_output_sha256": "f6148fbfea729a675a2dd22b3e45c388919cdb99d671ca033b83b594587cc353",
+    "authorized_revisions": [
+      {
+        "date": "2026-12-05",
+        "before_output_sha256": "a297b0c10e1c9d941a140be06cfaa701ebd3018f8e8b54ba6b65e2aa700c400a",
+        "output_sha256": "40cef1391b27a7032e46c8d72aeb49f074dec4e57cad2af2a8badeb3139c7a05",
+        "basis": "修订依据/镜头生产规则修订_2026-12-05.md"
+      }
+    ],
+    "current_state_note": "原body字段和来源审查副本保留历史含义；当前正文校验以output_sha256为准。"
   },
   {
     "unit": "影视镜头生产分控",
@@ -1530,11 +1548,20 @@
     "original_body_sha256": "d4cfa3818eeae9dc3cb7dabaf76bd6731ed5d54d6647a1831df437c1621b5582",
     "merged_frozen_body_sha256": "66817721e4a4dfd40cef4ab4c43cf732d459fb786386af6ecbc775afb9182974",
     "revised_body_sha256": "7bc44f9e67f08ac7b9922848c8216f35b5534b85ada671aa438b7f2cb1609122",
-    "output_sha256": "36d04238dc30ae7a151eeb8958e950a7bc2c344db9420f551e254b550933f97e",
+    "output_sha256": "f59dee830f094bd86189083e686bdfacf5cc040345ca13701d396232a3321010",
     "refrozen_date": "2026-09-05",
     "freeze_confirmation": "确认重新冻结",
     "freeze_basis": "本轮修订重新冻结；其余沿用既有冻结",
-    "pre_refreeze_output_sha256": "a2c9583ab318c818d3c280fb272593ad843a7a0e9a8b1a3f3861a984c3c178c2"
+    "pre_refreeze_output_sha256": "a2c9583ab318c818d3c280fb272593ad843a7a0e9a8b1a3f3861a984c3c178c2",
+    "authorized_revisions": [
+      {
+        "date": "2026-12-05",
+        "before_output_sha256": "36d04238dc30ae7a151eeb8958e950a7bc2c344db9420f551e254b550933f97e",
+        "output_sha256": "f59dee830f094bd86189083e686bdfacf5cc040345ca13701d396232a3321010",
+        "basis": "修订依据/镜头生产规则修订_2026-12-05.md"
+      }
+    ],
+    "current_state_note": "原body字段和来源审查副本保留历史含义；当前正文校验以output_sha256为准。"
   },
   {
     "unit": "场戏设计综合执行",
@@ -1558,11 +1585,20 @@
     "original_body_sha256": "742d13a2de77c58a93018b2e81008051e0f1eefe40205630ca8035a19f1cc9a6",
     "merged_frozen_body_sha256": "742d13a2de77c58a93018b2e81008051e0f1eefe40205630ca8035a19f1cc9a6",
     "revised_body_sha256": "b392b9f677de44882c8627e1ac044cc0523c5f5218007076c6a53d9eca3f0047",
-    "output_sha256": "f9ca29f5118fa0d9e23143dfd72fc898d898caa3f3782fece0c84542712364e2",
+    "output_sha256": "9a26832fb835f4c7585c9e2a51d5e97871c44474efc43c5709c89952a14cfaa6",
     "refrozen_date": "2026-09-05",
     "freeze_confirmation": "确认重新冻结",
     "freeze_basis": "本轮修订重新冻结；其余沿用既有冻结",
-    "pre_refreeze_output_sha256": "059ac92d63bdf22fe334660f4da3272cc5d22d47a1d6061237b3d855de7c7bcc"
+    "pre_refreeze_output_sha256": "059ac92d63bdf22fe334660f4da3272cc5d22d47a1d6061237b3d855de7c7bcc",
+    "authorized_revisions": [
+      {
+        "date": "2026-12-05",
+        "before_output_sha256": "f9ca29f5118fa0d9e23143dfd72fc898d898caa3f3782fece0c84542712364e2",
+        "output_sha256": "9a26832fb835f4c7585c9e2a51d5e97871c44474efc43c5709c89952a14cfaa6",
+        "basis": "修订依据/镜头生产规则修订_2026-12-05.md"
+      }
+    ],
+    "current_state_note": "原body字段和来源审查副本保留历史含义；当前正文校验以output_sha256为准。"
   },
   {
     "unit": "场戏设计综合执行",
@@ -1586,11 +1622,20 @@
     "original_body_sha256": "9775fe714aa63c51f3b1f6ff408f7074c928b0f9ac820466ebdafee6818f39ee",
     "merged_frozen_body_sha256": "9775fe714aa63c51f3b1f6ff408f7074c928b0f9ac820466ebdafee6818f39ee",
     "revised_body_sha256": "0d7254438b1af8b8bdd3c856e3c1c3498ecb43d3bc85e5d2f437a0e7cb3bae16",
-    "output_sha256": "f9ccc942ddf5a5eed309ebf522375025ff9c9f4387a165e8d48ad838d1e57813",
+    "output_sha256": "d91f2cd982de30b39f0c2f6a2a1e80982d5bb8c2ee6981cec409baa280383626",
     "refrozen_date": "2026-09-05",
     "freeze_confirmation": "确认重新冻结",
     "freeze_basis": "本轮修订重新冻结；其余沿用既有冻结",
-    "pre_refreeze_output_sha256": "5752868998a7d1cdb748da9853b20cf96c491aca6191a7b8c5b5b0f88adcbf14"
+    "pre_refreeze_output_sha256": "5752868998a7d1cdb748da9853b20cf96c491aca6191a7b8c5b5b0f88adcbf14",
+    "authorized_revisions": [
+      {
+        "date": "2026-12-05",
+        "before_output_sha256": "f9ccc942ddf5a5eed309ebf522375025ff9c9f4387a165e8d48ad838d1e57813",
+        "output_sha256": "d91f2cd982de30b39f0c2f6a2a1e80982d5bb8c2ee6981cec409baa280383626",
+        "basis": "修订依据/镜头生产规则修订_2026-12-05.md"
+      }
+    ],
+    "current_state_note": "原body字段和来源审查副本保留历史含义；当前正文校验以output_sha256为准。"
   },
   {
     "unit": "场戏设计综合执行",
@@ -1614,11 +1659,20 @@
     "original_body_sha256": "c73955864c631b49566b00f387decfa2a835f1a0aadc5f120603601bb82b73d1",
     "merged_frozen_body_sha256": "c73955864c631b49566b00f387decfa2a835f1a0aadc5f120603601bb82b73d1",
     "revised_body_sha256": "54a71b5201a845554ea53446d2f139a336ca551f71f2d604d0fe086069af0bd3",
-    "output_sha256": "8ad48536b71f5eb0712e752d667a77070644506ed5f010e1e2a193ca4259ca0f",
+    "output_sha256": "7453f726873bdc06f916d42616f7e2435422aba8fc397e4d69a58c02960134a9",
     "refrozen_date": "2026-09-05",
     "freeze_confirmation": "确认重新冻结",
     "freeze_basis": "本轮修订重新冻结；其余沿用既有冻结",
-    "pre_refreeze_output_sha256": "372c81afb18098049da32db55952328019990e0089169e928b95d4398dbe1545"
+    "pre_refreeze_output_sha256": "372c81afb18098049da32db55952328019990e0089169e928b95d4398dbe1545",
+    "authorized_revisions": [
+      {
+        "date": "2026-12-05",
+        "before_output_sha256": "8ad48536b71f5eb0712e752d667a77070644506ed5f010e1e2a193ca4259ca0f",
+        "output_sha256": "7453f726873bdc06f916d42616f7e2435422aba8fc397e4d69a58c02960134a9",
+        "basis": "修订依据/镜头生产规则修订_2026-12-05.md"
+      }
+    ],
+    "current_state_note": "原body字段和来源审查副本保留历史含义；当前正文校验以output_sha256为准。"
   },
   {
     "unit": "分镜与镜头设计综合执行",
@@ -1644,11 +1698,20 @@
     "original_body_sha256": "3e8823c757e74d751a93d502e8843d4b5ef5a3b19b7467c8fea2d0594f3000ed",
     "merged_frozen_body_sha256": "3e8823c757e74d751a93d502e8843d4b5ef5a3b19b7467c8fea2d0594f3000ed",
     "revised_body_sha256": "367e438f7d791a6760bd581f175d3f8f5e1827faf69045e0e43cceb8fd61d5ba",
-    "output_sha256": "ca81f109c22eef395766ea011dbbd27b9ca9ee232c4db1eaa7e9e459c69a94c1",
+    "output_sha256": "08e60afbc7128cc39bf4481d16f3e7d3c63a6dbaf80aaadc8f4c5cfa5da8e78f",
     "refrozen_date": "2026-09-05",
     "freeze_confirmation": "确认重新冻结",
     "freeze_basis": "本轮修订重新冻结；其余沿用既有冻结",
-    "pre_refreeze_output_sha256": "527e87bae77fa9568935f59e6335a93d647cb61256d97c16ec2a7a3ddfa3d9d8"
+    "pre_refreeze_output_sha256": "527e87bae77fa9568935f59e6335a93d647cb61256d97c16ec2a7a3ddfa3d9d8",
+    "authorized_revisions": [
+      {
+        "date": "2026-12-05",
+        "before_output_sha256": "ca81f109c22eef395766ea011dbbd27b9ca9ee232c4db1eaa7e9e459c69a94c1",
+        "output_sha256": "08e60afbc7128cc39bf4481d16f3e7d3c63a6dbaf80aaadc8f4c5cfa5da8e78f",
+        "basis": "修订依据/镜头生产规则修订_2026-12-05.md"
+      }
+    ],
+    "current_state_note": "原body字段和来源审查副本保留历史含义；当前正文校验以output_sha256为准。"
   },
   {
     "unit": "分镜与镜头设计综合执行",
@@ -1674,11 +1737,20 @@
     "original_body_sha256": "344b6d5dcaf03417affd85e0c168397d5651c8af2a8d5caada0f1e596b00bdfe",
     "merged_frozen_body_sha256": "344b6d5dcaf03417affd85e0c168397d5651c8af2a8d5caada0f1e596b00bdfe",
     "revised_body_sha256": "f10fb3b43f8c6202acbac75a9f3ed2959633211d28bfa0419e910dcbd9cf2dbf",
-    "output_sha256": "d3ca57bf2d552b1f103ac6fe52af91a76514ac9fc1e95c64f1acafec1b873907",
+    "output_sha256": "451562e6389e9b8e0d7512213811356ea6ab9b68d4caedb8abcdcedea430af1f",
     "refrozen_date": "2026-09-05",
     "freeze_confirmation": "确认重新冻结",
     "freeze_basis": "本轮修订重新冻结；其余沿用既有冻结",
-    "pre_refreeze_output_sha256": "a97ae923cb8dde16f2f6a58d89d3d38299577ad41af230fcdfc4907b5353f4e0"
+    "pre_refreeze_output_sha256": "a97ae923cb8dde16f2f6a58d89d3d38299577ad41af230fcdfc4907b5353f4e0",
+    "authorized_revisions": [
+      {
+        "date": "2026-12-05",
+        "before_output_sha256": "d3ca57bf2d552b1f103ac6fe52af91a76514ac9fc1e95c64f1acafec1b873907",
+        "output_sha256": "451562e6389e9b8e0d7512213811356ea6ab9b68d4caedb8abcdcedea430af1f",
+        "basis": "修订依据/镜头生产规则修订_2026-12-05.md"
+      }
+    ],
+    "current_state_note": "原body字段和来源审查副本保留历史含义；当前正文校验以output_sha256为准。"
   },
   {
     "unit": "分镜与镜头设计综合执行",
@@ -1704,11 +1776,20 @@
     "original_body_sha256": "c14c3c5c3447dfce1304dd9f703f96faf6893dfc879a9f293d43d3b4ed6deb77",
     "merged_frozen_body_sha256": "c14c3c5c3447dfce1304dd9f703f96faf6893dfc879a9f293d43d3b4ed6deb77",
     "revised_body_sha256": "d994770519edc64f64a4e346660ebfa5de61dd5a2d7757283ac98941de8d2489",
-    "output_sha256": "c554af06cdd30e9c3042dc92407b9a6cf841a0af5e4a3093bf807ab64da56ff4",
+    "output_sha256": "f79d784a3e7bd57eb82f59d3fbb1a2edc9d26714af93e16b0c44970d4f6a3524",
     "refrozen_date": "2026-09-05",
     "freeze_confirmation": "确认重新冻结",
     "freeze_basis": "本轮修订重新冻结；其余沿用既有冻结",
-    "pre_refreeze_output_sha256": "e65b96035424acd0390cc44b00b359b4de5055aa8a68ca951efd8d9c3c8db0ef"
+    "pre_refreeze_output_sha256": "e65b96035424acd0390cc44b00b359b4de5055aa8a68ca951efd8d9c3c8db0ef",
+    "authorized_revisions": [
+      {
+        "date": "2026-12-05",
+        "before_output_sha256": "c554af06cdd30e9c3042dc92407b9a6cf841a0af5e4a3093bf807ab64da56ff4",
+        "output_sha256": "f79d784a3e7bd57eb82f59d3fbb1a2edc9d26714af93e16b0c44970d4f6a3524",
+        "basis": "修订依据/镜头生产规则修订_2026-12-05.md"
+      }
+    ],
+    "current_state_note": "原body字段和来源审查副本保留历史含义；当前正文校验以output_sha256为准。"
   },
   {
     "unit": "视频生成综合执行",
@@ -1735,11 +1816,20 @@
     "original_body_sha256": "714b6cef91504d760f4fb30d14886c79905d344684a191723af235baef6618d7",
     "merged_frozen_body_sha256": "714b6cef91504d760f4fb30d14886c79905d344684a191723af235baef6618d7",
     "revised_body_sha256": "c21c5741e6080a6a35298f911173ba4fcc9a00e943ace2b0606265cac5813ced",
-    "output_sha256": "5e2269953f3a324274cb09ad9aa6e7435c86e804c1124b2bcac80f1363b390ab",
+    "output_sha256": "0d2951c677ad761d8a8b7a3eff7bd47d1516ac44a7f5d1a8483a438463d4e7b8",
     "refrozen_date": "2026-09-05",
     "freeze_confirmation": "确认重新冻结",
     "freeze_basis": "本轮修订重新冻结；其余沿用既有冻结",
-    "pre_refreeze_output_sha256": "4fe653ba0d8f0fa2125eec325e5fd1a1958a1b907968bbf76da42d9d4cc3d0cf"
+    "pre_refreeze_output_sha256": "4fe653ba0d8f0fa2125eec325e5fd1a1958a1b907968bbf76da42d9d4cc3d0cf",
+    "authorized_revisions": [
+      {
+        "date": "2026-12-05",
+        "before_output_sha256": "5e2269953f3a324274cb09ad9aa6e7435c86e804c1124b2bcac80f1363b390ab",
+        "output_sha256": "0d2951c677ad761d8a8b7a3eff7bd47d1516ac44a7f5d1a8483a438463d4e7b8",
+        "basis": "修订依据/镜头生产规则修订_2026-12-05.md"
+      }
+    ],
+    "current_state_note": "原body字段和来源审查副本保留历史含义；当前正文校验以output_sha256为准。"
   },
   {
     "unit": "视频生成综合执行",
@@ -1766,11 +1856,20 @@
     "original_body_sha256": "67a81e0ccb89f90c26d1e00804325a01e1cea67caf8712cee4907798af9c7d6d",
     "merged_frozen_body_sha256": "67a81e0ccb89f90c26d1e00804325a01e1cea67caf8712cee4907798af9c7d6d",
     "revised_body_sha256": "edeb761bf119779190ca8bd0d652ea18f6a57608d8434168e7ef57c7ab214837",
-    "output_sha256": "ae0da515b5d0736fa22abbcb63b3a4339334e78acfb9b49dc3af7a41361e3053",
+    "output_sha256": "851f920932dbb10ddf1120d56d83767774dd92f07d1ccc08a7d72d2197a2fe23",
     "refrozen_date": "2026-09-05",
     "freeze_confirmation": "确认重新冻结",
     "freeze_basis": "本轮修订重新冻结；其余沿用既有冻结",
-    "pre_refreeze_output_sha256": "be22d8ebd473bbfa42e3b5b5f8a018c2f5ed349443e3f0f4316b29c2032d35fb"
+    "pre_refreeze_output_sha256": "be22d8ebd473bbfa42e3b5b5f8a018c2f5ed349443e3f0f4316b29c2032d35fb",
+    "authorized_revisions": [
+      {
+        "date": "2026-12-05",
+        "before_output_sha256": "ae0da515b5d0736fa22abbcb63b3a4339334e78acfb9b49dc3af7a41361e3053",
+        "output_sha256": "851f920932dbb10ddf1120d56d83767774dd92f07d1ccc08a7d72d2197a2fe23",
+        "basis": "修订依据/镜头生产规则修订_2026-12-05.md"
+      }
+    ],
+    "current_state_note": "原body字段和来源审查副本保留历史含义；当前正文校验以output_sha256为准。"
   },
   {
     "unit": "视频生成综合执行",
@@ -1797,10 +1896,19 @@
     "original_body_sha256": "836f0a34a78aee359888605308c476575fa6e03b4b52e7b04021cc72f8de266d",
     "merged_frozen_body_sha256": "836f0a34a78aee359888605308c476575fa6e03b4b52e7b04021cc72f8de266d",
     "revised_body_sha256": "5695209ceb01848a2e5be6c0dc9344a8ab4124e4f79d8e07ae5f45ed94a5e382",
-    "output_sha256": "91262f871d8569e076ca777a15a0e9e792c6e3811658a29bb6882877a17bbb6e",
+    "output_sha256": "f7f5ea3b1d3ed2145bb621357b7524676a628cc6e97c7b41ccc0159050c96881",
     "refrozen_date": "2026-09-05",
     "freeze_confirmation": "确认重新冻结",
     "freeze_basis": "本轮修订重新冻结；其余沿用既有冻结",
-    "pre_refreeze_output_sha256": "4223dc5b8f9a00aba0137cf26cb4a9ef79c592100ad68a287e46b1dffdd3dfd0"
+    "pre_refreeze_output_sha256": "4223dc5b8f9a00aba0137cf26cb4a9ef79c592100ad68a287e46b1dffdd3dfd0",
+    "authorized_revisions": [
+      {
+        "date": "2026-12-05",
+        "before_output_sha256": "91262f871d8569e076ca777a15a0e9e792c6e3811658a29bb6882877a17bbb6e",
+        "output_sha256": "f7f5ea3b1d3ed2145bb621357b7524676a628cc6e97c7b41ccc0159050c96881",
+        "basis": "修订依据/镜头生产规则修订_2026-12-05.md"
+      }
+    ],
+    "current_state_note": "原body字段和来源审查副本保留历史含义；当前正文校验以output_sha256为准。"
   }
 ]

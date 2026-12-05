@@ -3,10 +3,10 @@
   "release": "1.0.1",
   "source_scope": "新系统完整 Skill 包、全部正式规范及其修订历史、完整共享能力库、工作区入口；不包含旧系统仓库",
   "source_files": 320,
-  "source_files_preserved": 289,
-  "source_files_adapted": 31,
+  "source_files_preserved": 271,
+  "source_files_adapted": 49,
   "missing_source_files": 0,
-  "release_files_excluding_this_manifest": 332,
+  "release_files_excluding_this_manifest": 337,
   "source_comparison": [
     {
       "path": "小虫的影视生产流-Skills/README.md",
@@ -59,8 +59,8 @@
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-control/references/bindings.json",
       "source_sha256": "b7fe40bcd560ba94c503fbd58ca287a49ff4f7befdc1978ef916c4914e0a02cd",
-      "published_sha256": "46953c57791457ddcaa179922d00181e0e5899314cb4bff26cfafd21334bd93f",
-      "status": "跨电脑接入适配"
+      "published_sha256": "af3e9c80d73546ee1f2ee1516b88c14cc602c9824087adba495385f03b5ea216",
+      "status": "后续用户授权修订（2026-12-05）；source_sha256保留原交付比较依据"
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-control/references/roles.json",
@@ -77,8 +77,8 @@
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-control/references/runtime.md",
       "source_sha256": "01e1c8810276263c5f650795eb4fdcc91b34f7466671064c212ee17bab7e977a",
-      "published_sha256": "4a91633b526f61fb25f32520295bb2058ea40efe87488538923280a906a2acf5",
-      "status": "跨电脑接入适配"
+      "published_sha256": "8460c1b111ef8e37dcd368d01118f83fa7d03c4ae116333ce152bf168755554e",
+      "status": "后续用户授权修订（2026-12-05）；source_sha256保留原交付比较依据"
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-creature-assets/SKILL.md",
@@ -149,8 +149,8 @@
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-scene-design/SKILL.md",
       "source_sha256": "fe70f82540358ea840573330460eeb17bd8e6cde0a5534bf6586d70d2a718730",
-      "published_sha256": "fe1b752f05e9d5c0312c6633605e1e2a3b218ee2e6a098f5380ca2e959e669df",
-      "status": "跨电脑接入适配"
+      "published_sha256": "a8245f0311f0fd99b9f4f7aa2aa72d0f521f5bb8d4ec70ee7ae71979c44ad0f5",
+      "status": "后续用户授权修订（2026-12-05）；source_sha256保留原交付比较依据"
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-scene-design/references/snapshots.md",
@@ -173,14 +173,14 @@
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-shot-control/SKILL.md",
       "source_sha256": "484098963b8a8c9e9c9a7db73dfaa868d472d52a61ebd23a691e0487ac099695",
-      "published_sha256": "786f4927d7ea717e7abfb60a7b07fe3dd9f4a0f17c486db9b8b3f92c9f5b76aa",
-      "status": "跨电脑接入适配"
+      "published_sha256": "1a9acb690aaf9a7d2f9ea5b63d53ace560e76e87635e8f17c35a49e7dc70f24d",
+      "status": "后续用户授权修订（2026-12-05）；source_sha256保留原交付比较依据"
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-shot-design/SKILL.md",
       "source_sha256": "b6fc636cd168154a389126d1f0e74fa69311e188c9370103ae4db9b854448a04",
-      "published_sha256": "56382c71f09151dce93237f69c093087f2eaad633863bf2f8c01fb6ad193362f",
-      "status": "跨电脑接入适配"
+      "published_sha256": "c88d587e0d85d7baefb43089309b00fdeee2472c0106a7faf4f083cdfed4e0c5",
+      "status": "后续用户授权修订（2026-12-05）；source_sha256保留原交付比较依据"
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-vfx-assets/SKILL.md",
@@ -191,8 +191,8 @@
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-video-prompt/SKILL.md",
       "source_sha256": "5f5c0a273b2804ace6d29e2a4053683d36c78e03f611f662fc4968387c78bb5f",
-      "published_sha256": "24f67c8937e359283db59d26ff90cf57b2cab6ee35757603297165dc2ad9e8b8",
-      "status": "跨电脑接入适配"
+      "published_sha256": "c6bef0c66d66aa5894eb70a10bd2848a4755c56fc14e342a076d6704abb1dad4",
+      "status": "后续用户授权修订（2026-12-05）；source_sha256保留原交付比较依据"
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-voice-assets/SKILL.md",
@@ -995,14 +995,14 @@
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/修订依据索引.md",
       "source_sha256": "bb34bdd1aee24008a31052d6cc89d5dcbb2f4e048fc8ea81f43401e9ba76ba2e",
-      "published_sha256": "bb34bdd1aee24008a31052d6cc89d5dcbb2f4e048fc8ea81f43401e9ba76ba2e",
-      "status": "原字节保留"
+      "published_sha256": "3e63b0c05dd57f31454f2000e70368a32c5b6147bba23e5dd11a8a5182d6a744",
+      "status": "后续用户授权修订（2026-12-05）；source_sha256保留原交付比较依据"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/变更清单.md",
       "source_sha256": "2c644c5db76e4dd963635dc3594346c0c1b3ff279b6400d280449de88fc7dbf6",
-      "published_sha256": "2c644c5db76e4dd963635dc3594346c0c1b3ff279b6400d280449de88fc7dbf6",
-      "status": "原字节保留"
+      "published_sha256": "0f68a1453abf25be5d0c9b03339a1b52595d83dcac24e6d4e5e39a96a744b1ff",
+      "status": "后续用户授权修订（2026-12-05）；source_sha256保留原交付比较依据"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/横向复查结果.md",
@@ -1013,8 +1013,8 @@
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/正式冻结记录.md",
       "source_sha256": "e0b69a46e1e69e096aa74c8eeb60abaf6e3d616be88e81b32bfd9192ff2236bf",
-      "published_sha256": "e0b69a46e1e69e096aa74c8eeb60abaf6e3d616be88e81b32bfd9192ff2236bf",
-      "status": "原字节保留"
+      "published_sha256": "032c8e8fd1dc58a65d94dabb1ec026431341b5990d32f9c8e6cf7a289507e325",
+      "status": "后续用户授权修订（2026-12-05）；source_sha256保留原交付比较依据"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/VFX资产制作执行单元/岗位职责.md",
@@ -1157,8 +1157,8 @@
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/修订依据/正式冻结记录.json",
       "source_sha256": "e4f4dc97fab10e5da7fff308a5ced4ce3dd6c74efbae7c0e77d2b724c4834e83",
-      "published_sha256": "e4f4dc97fab10e5da7fff308a5ced4ce3dd6c74efbae7c0e77d2b724c4834e83",
-      "status": "原字节保留"
+      "published_sha256": "3d74c402b354ecff574148a7c7f6a528df92c185df61413dbe74e0f1f2476c43",
+      "status": "后续用户授权修订（2026-12-05）；source_sha256保留原交付比较依据"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/修订依据/登记重新冻结.py",
@@ -1169,8 +1169,8 @@
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/修订依据/规范文件索引.json",
       "source_sha256": "96d048feea830dc6d2cf7f468b1298adc391fffe514f7124f83a4d77f85c3129",
-      "published_sha256": "96d048feea830dc6d2cf7f468b1298adc391fffe514f7124f83a4d77f85c3129",
-      "status": "原字节保留"
+      "published_sha256": "5aeb63036ecdb452888ea1484153f90940c7da42dca611c668cbdec0e695fcc7",
+      "status": "后续用户授权修订（2026-12-05）；source_sha256保留原交付比较依据"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/修订依据/逐条修改记录.json",
@@ -1205,20 +1205,20 @@
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/分镜与镜头设计综合执行/岗位职责.md",
       "source_sha256": "ca81f109c22eef395766ea011dbbd27b9ca9ee232c4db1eaa7e9e459c69a94c1",
-      "published_sha256": "ca81f109c22eef395766ea011dbbd27b9ca9ee232c4db1eaa7e9e459c69a94c1",
-      "status": "原字节保留"
+      "published_sha256": "08e60afbc7128cc39bf4481d16f3e7d3c63a6dbaf80aaadc8f4c5cfa5da8e78f",
+      "status": "后续用户授权修订（2026-12-05）；source_sha256保留原交付比较依据"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/分镜与镜头设计综合执行/执行流程.md",
       "source_sha256": "d3ca57bf2d552b1f103ac6fe52af91a76514ac9fc1e95c64f1acafec1b873907",
-      "published_sha256": "d3ca57bf2d552b1f103ac6fe52af91a76514ac9fc1e95c64f1acafec1b873907",
-      "status": "原字节保留"
+      "published_sha256": "451562e6389e9b8e0d7512213811356ea6ab9b68d4caedb8abcdcedea430af1f",
+      "status": "后续用户授权修订（2026-12-05）；source_sha256保留原交付比较依据"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/分镜与镜头设计综合执行/输出约定.md",
       "source_sha256": "c554af06cdd30e9c3042dc92407b9a6cf841a0af5e4a3093bf807ab64da56ff4",
-      "published_sha256": "c554af06cdd30e9c3042dc92407b9a6cf841a0af5e4a3093bf807ab64da56ff4",
-      "status": "原字节保留"
+      "published_sha256": "f79d784a3e7bd57eb82f59d3fbb1a2edc9d26714af93e16b0c44970d4f6a3524",
+      "status": "后续用户授权修订（2026-12-05）；source_sha256保留原交付比较依据"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/前期准备分控/岗位职责.md",
@@ -1259,20 +1259,20 @@
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/场戏设计综合执行/岗位职责.md",
       "source_sha256": "f9ca29f5118fa0d9e23143dfd72fc898d898caa3f3782fece0c84542712364e2",
-      "published_sha256": "f9ca29f5118fa0d9e23143dfd72fc898d898caa3f3782fece0c84542712364e2",
-      "status": "原字节保留"
+      "published_sha256": "9a26832fb835f4c7585c9e2a51d5e97871c44474efc43c5709c89952a14cfaa6",
+      "status": "后续用户授权修订（2026-12-05）；source_sha256保留原交付比较依据"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/场戏设计综合执行/执行流程.md",
       "source_sha256": "f9ccc942ddf5a5eed309ebf522375025ff9c9f4387a165e8d48ad838d1e57813",
-      "published_sha256": "f9ccc942ddf5a5eed309ebf522375025ff9c9f4387a165e8d48ad838d1e57813",
-      "status": "原字节保留"
+      "published_sha256": "d91f2cd982de30b39f0c2f6a2a1e80982d5bb8c2ee6981cec409baa280383626",
+      "status": "后续用户授权修订（2026-12-05）；source_sha256保留原交付比较依据"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/场戏设计综合执行/输出约定.md",
       "source_sha256": "8ad48536b71f5eb0712e752d667a77070644506ed5f010e1e2a193ca4259ca0f",
-      "published_sha256": "8ad48536b71f5eb0712e752d667a77070644506ed5f010e1e2a193ca4259ca0f",
-      "status": "原字节保留"
+      "published_sha256": "7453f726873bdc06f916d42616f7e2435422aba8fc397e4d69a58c02960134a9",
+      "status": "后续用户授权修订（2026-12-05）；source_sha256保留原交付比较依据"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/场景资产制作执行单元/岗位职责.md",
@@ -1295,20 +1295,20 @@
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/影视镜头生产分控/岗位职责.md",
       "source_sha256": "632e06866ef349443cf1c780f858451366e13dafb929e412044e590ae7fa6a21",
-      "published_sha256": "632e06866ef349443cf1c780f858451366e13dafb929e412044e590ae7fa6a21",
-      "status": "原字节保留"
+      "published_sha256": "6cfacfebd68e3aa1642477c49260e78d6edfdea294c86e18f65a8ffc841d2e4d",
+      "status": "后续用户授权修订（2026-12-05）；source_sha256保留原交付比较依据"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/影视镜头生产分控/执行流程.md",
       "source_sha256": "a297b0c10e1c9d941a140be06cfaa701ebd3018f8e8b54ba6b65e2aa700c400a",
-      "published_sha256": "a297b0c10e1c9d941a140be06cfaa701ebd3018f8e8b54ba6b65e2aa700c400a",
-      "status": "原字节保留"
+      "published_sha256": "40cef1391b27a7032e46c8d72aeb49f074dec4e57cad2af2a8badeb3139c7a05",
+      "status": "后续用户授权修订（2026-12-05）；source_sha256保留原交付比较依据"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/影视镜头生产分控/输出约定.md",
       "source_sha256": "36d04238dc30ae7a151eeb8958e950a7bc2c344db9420f551e254b550933f97e",
-      "published_sha256": "36d04238dc30ae7a151eeb8958e950a7bc2c344db9420f551e254b550933f97e",
-      "status": "原字节保留"
+      "published_sha256": "f59dee830f094bd86189083e686bdfacf5cc040345ca13701d396232a3321010",
+      "status": "后续用户授权修订（2026-12-05）；source_sha256保留原交付比较依据"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/总控/岗位职责.md",
@@ -1331,8 +1331,8 @@
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/模板/正式镜头Prompt模板_v1.0.md",
       "source_sha256": "b633e700d6d2c9344fdd30fa5e011425ce143f6d9ab796e1c2106ba39e4155cc",
-      "published_sha256": "b633e700d6d2c9344fdd30fa5e011425ce143f6d9ab796e1c2106ba39e4155cc",
-      "status": "原字节保留"
+      "published_sha256": "182c14483c3028824bd0dab8c664ba73a227227d08efeec9016a5ac5d12b9024",
+      "status": "后续用户授权修订（2026-12-05）；source_sha256保留原交付比较依据"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/生产控制部/岗位职责.md",
@@ -1373,20 +1373,20 @@
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/视频生成综合执行/岗位职责.md",
       "source_sha256": "5e2269953f3a324274cb09ad9aa6e7435c86e804c1124b2bcac80f1363b390ab",
-      "published_sha256": "5e2269953f3a324274cb09ad9aa6e7435c86e804c1124b2bcac80f1363b390ab",
-      "status": "原字节保留"
+      "published_sha256": "0d2951c677ad761d8a8b7a3eff7bd47d1516ac44a7f5d1a8483a438463d4e7b8",
+      "status": "后续用户授权修订（2026-12-05）；source_sha256保留原交付比较依据"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/视频生成综合执行/执行流程.md",
       "source_sha256": "ae0da515b5d0736fa22abbcb63b3a4339334e78acfb9b49dc3af7a41361e3053",
-      "published_sha256": "ae0da515b5d0736fa22abbcb63b3a4339334e78acfb9b49dc3af7a41361e3053",
-      "status": "原字节保留"
+      "published_sha256": "851f920932dbb10ddf1120d56d83767774dd92f07d1ccc08a7d72d2197a2fe23",
+      "status": "后续用户授权修订（2026-12-05）；source_sha256保留原交付比较依据"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/视频生成综合执行/输出约定.md",
       "source_sha256": "91262f871d8569e076ca777a15a0e9e792c6e3811658a29bb6882877a17bbb6e",
-      "published_sha256": "91262f871d8569e076ca777a15a0e9e792c6e3811658a29bb6882877a17bbb6e",
-      "status": "原字节保留"
+      "published_sha256": "f7f5ea3b1d3ed2145bb621357b7524676a628cc6e97c7b41ccc0159050c96881",
+      "status": "后续用户授权修订（2026-12-05）；source_sha256保留原交付比较依据"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/角色声音资产制作执行单元/岗位职责.md",
@@ -2342,8 +2342,8 @@
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-control/references/bindings.json",
-      "bytes": 18132,
-      "sha256": "46953c57791457ddcaa179922d00181e0e5899314cb4bff26cfafd21334bd93f"
+      "bytes": 18828,
+      "sha256": "af3e9c80d73546ee1f2ee1516b88c14cc602c9824087adba495385f03b5ea216"
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-control/references/roles.json",
@@ -2357,8 +2357,8 @@
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-control/references/runtime.md",
-      "bytes": 2980,
-      "sha256": "4a91633b526f61fb25f32520295bb2058ea40efe87488538923280a906a2acf5"
+      "bytes": 5082,
+      "sha256": "8460c1b111ef8e37dcd368d01118f83fa7d03c4ae116333ce152bf168755554e"
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-creature-assets/SKILL.md",
@@ -2417,8 +2417,8 @@
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-scene-design/SKILL.md",
-      "bytes": 3030,
-      "sha256": "fe1b752f05e9d5c0312c6633605e1e2a3b218ee2e6a098f5380ca2e959e669df"
+      "bytes": 4132,
+      "sha256": "a8245f0311f0fd99b9f4f7aa2aa72d0f521f5bb8d4ec70ee7ae71979c44ad0f5"
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-scene-design/references/snapshots.md",
@@ -2437,13 +2437,13 @@
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-shot-control/SKILL.md",
-      "bytes": 2754,
-      "sha256": "786f4927d7ea717e7abfb60a7b07fe3dd9f4a0f17c486db9b8b3f92c9f5b76aa"
+      "bytes": 3904,
+      "sha256": "1a9acb690aaf9a7d2f9ea5b63d53ace560e76e87635e8f17c35a49e7dc70f24d"
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-shot-design/SKILL.md",
-      "bytes": 3136,
-      "sha256": "56382c71f09151dce93237f69c093087f2eaad633863bf2f8c01fb6ad193362f"
+      "bytes": 5310,
+      "sha256": "c88d587e0d85d7baefb43089309b00fdeee2472c0106a7faf4f083cdfed4e0c5"
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-vfx-assets/SKILL.md",
@@ -2452,8 +2452,8 @@
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-video-prompt/SKILL.md",
-      "bytes": 3444,
-      "sha256": "24f67c8937e359283db59d26ff90cf57b2cab6ee35757603297165dc2ad9e8b8"
+      "bytes": 5611,
+      "sha256": "c6bef0c66d66aa5894eb70a10bd2848a4755c56fc14e342a076d6704abb1dad4"
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-voice-assets/SKILL.md",
@@ -3122,13 +3122,13 @@
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/修订依据索引.md",
-      "bytes": 16299,
-      "sha256": "bb34bdd1aee24008a31052d6cc89d5dcbb2f4e048fc8ea81f43401e9ba76ba2e"
+      "bytes": 16568,
+      "sha256": "3e63b0c05dd57f31454f2000e70368a32c5b6147bba23e5dd11a8a5182d6a744"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/变更清单.md",
-      "bytes": 13102,
-      "sha256": "2c644c5db76e4dd963635dc3594346c0c1b3ff279b6400d280449de88fc7dbf6"
+      "bytes": 13371,
+      "sha256": "0f68a1453abf25be5d0c9b03339a1b52595d83dcac24e6d4e5e39a96a744b1ff"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/横向复查结果.md",
@@ -3137,8 +3137,8 @@
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/正式冻结记录.md",
-      "bytes": 2010,
-      "sha256": "e0b69a46e1e69e096aa74c8eeb60abaf6e3d616be88e81b32bfd9192ff2236bf"
+      "bytes": 2279,
+      "sha256": "032c8e8fd1dc58a65d94dabb1ec026431341b5990d32f9c8e6cf7a289507e325"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/VFX资产制作执行单元/岗位职责.md",
@@ -3257,8 +3257,8 @@
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/修订依据/正式冻结记录.json",
-      "bytes": 19090,
-      "sha256": "e4f4dc97fab10e5da7fff308a5ced4ce3dd6c74efbae7c0e77d2b724c4834e83"
+      "bytes": 23853,
+      "sha256": "3d74c402b354ecff574148a7c7f6a528df92c185df61413dbe74e0f1f2476c43"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/修订依据/登记重新冻结.py",
@@ -3267,8 +3267,8 @@
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/修订依据/规范文件索引.json",
-      "bytes": 94119,
-      "sha256": "96d048feea830dc6d2cf7f468b1298adc391fffe514f7124f83a4d77f85c3129"
+      "bytes": 99927,
+      "sha256": "5aeb63036ecdb452888ea1484153f90940c7da42dca611c668cbdec0e695fcc7"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/修订依据/逐条修改记录.json",
@@ -3297,18 +3297,18 @@
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/分镜与镜头设计综合执行/岗位职责.md",
-      "bytes": 7699,
-      "sha256": "ca81f109c22eef395766ea011dbbd27b9ca9ee232c4db1eaa7e9e459c69a94c1"
+      "bytes": 9594,
+      "sha256": "08e60afbc7128cc39bf4481d16f3e7d3c63a6dbaf80aaadc8f4c5cfa5da8e78f"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/分镜与镜头设计综合执行/执行流程.md",
-      "bytes": 28380,
-      "sha256": "d3ca57bf2d552b1f103ac6fe52af91a76514ac9fc1e95c64f1acafec1b873907"
+      "bytes": 31206,
+      "sha256": "451562e6389e9b8e0d7512213811356ea6ab9b68d4caedb8abcdcedea430af1f"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/分镜与镜头设计综合执行/输出约定.md",
-      "bytes": 20106,
-      "sha256": "c554af06cdd30e9c3042dc92407b9a6cf841a0af5e4a3093bf807ab64da56ff4"
+      "bytes": 21341,
+      "sha256": "f79d784a3e7bd57eb82f59d3fbb1a2edc9d26714af93e16b0c44970d4f6a3524"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/前期准备分控/岗位职责.md",
@@ -3342,18 +3342,18 @@
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/场戏设计综合执行/岗位职责.md",
-      "bytes": 6284,
-      "sha256": "f9ca29f5118fa0d9e23143dfd72fc898d898caa3f3782fece0c84542712364e2"
+      "bytes": 7395,
+      "sha256": "9a26832fb835f4c7585c9e2a51d5e97871c44474efc43c5709c89952a14cfaa6"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/场戏设计综合执行/执行流程.md",
-      "bytes": 13877,
-      "sha256": "f9ccc942ddf5a5eed309ebf522375025ff9c9f4387a165e8d48ad838d1e57813"
+      "bytes": 14961,
+      "sha256": "d91f2cd982de30b39f0c2f6a2a1e80982d5bb8c2ee6981cec409baa280383626"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/场戏设计综合执行/输出约定.md",
-      "bytes": 11977,
-      "sha256": "8ad48536b71f5eb0712e752d667a77070644506ed5f010e1e2a193ca4259ca0f"
+      "bytes": 12766,
+      "sha256": "7453f726873bdc06f916d42616f7e2435422aba8fc397e4d69a58c02960134a9"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/场景资产制作执行单元/岗位职责.md",
@@ -3372,18 +3372,18 @@
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/影视镜头生产分控/岗位职责.md",
-      "bytes": 4386,
-      "sha256": "632e06866ef349443cf1c780f858451366e13dafb929e412044e590ae7fa6a21"
+      "bytes": 5341,
+      "sha256": "6cfacfebd68e3aa1642477c49260e78d6edfdea294c86e18f65a8ffc841d2e4d"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/影视镜头生产分控/执行流程.md",
-      "bytes": 7501,
-      "sha256": "a297b0c10e1c9d941a140be06cfaa701ebd3018f8e8b54ba6b65e2aa700c400a"
+      "bytes": 8319,
+      "sha256": "40cef1391b27a7032e46c8d72aeb49f074dec4e57cad2af2a8badeb3139c7a05"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/影视镜头生产分控/输出约定.md",
-      "bytes": 7762,
-      "sha256": "36d04238dc30ae7a151eeb8958e950a7bc2c344db9420f551e254b550933f97e"
+      "bytes": 8346,
+      "sha256": "f59dee830f094bd86189083e686bdfacf5cc040345ca13701d396232a3321010"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/总控/岗位职责.md",
@@ -3402,8 +3402,8 @@
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/模板/正式镜头Prompt模板_v1.0.md",
-      "bytes": 8806,
-      "sha256": "b633e700d6d2c9344fdd30fa5e011425ce143f6d9ab796e1c2106ba39e4155cc"
+      "bytes": 10303,
+      "sha256": "182c14483c3028824bd0dab8c664ba73a227227d08efeec9016a5ac5d12b9024"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/生产控制部/岗位职责.md",
@@ -3437,18 +3437,18 @@
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/视频生成综合执行/岗位职责.md",
-      "bytes": 6684,
-      "sha256": "5e2269953f3a324274cb09ad9aa6e7435c86e804c1124b2bcac80f1363b390ab"
+      "bytes": 7995,
+      "sha256": "0d2951c677ad761d8a8b7a3eff7bd47d1516ac44a7f5d1a8483a438463d4e7b8"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/视频生成综合执行/执行流程.md",
-      "bytes": 15480,
-      "sha256": "ae0da515b5d0736fa22abbcb63b3a4339334e78acfb9b49dc3af7a41361e3053"
+      "bytes": 18008,
+      "sha256": "851f920932dbb10ddf1120d56d83767774dd92f07d1ccc08a7d72d2197a2fe23"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/视频生成综合执行/输出约定.md",
-      "bytes": 10287,
-      "sha256": "91262f871d8569e076ca777a15a0e9e792c6e3811658a29bb6882877a17bbb6e"
+      "bytes": 11658,
+      "sha256": "f7f5ea3b1d3ed2145bb621357b7524676a628cc6e97c7b41ccc0159050c96881"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/角色声音资产制作执行单元/岗位职责.md",
@@ -3589,6 +3589,42 @@
       "path": "跨电脑接入/原本机实现/integration_check.py",
       "bytes": 9266,
       "sha256": "ed70c0d3e5b6ef731fec9aa7d96cb2ae3440d179bcad89ba519fb40e6d3cf371"
+    },
+    {
+      "path": "小虫的影视生产流-Skills/skills/xcflow-shot-control/references/seedance-2.5.md",
+      "bytes": 4164,
+      "sha256": "df66da7f3d6c10554093c0a60b723acbf341f8cd1c0454abccb39c6c9685bb97"
+    },
+    {
+      "path": "小虫的影视生产流-Skills/skills/xcflow-scene-design/references/environment-continuity-handoff.md",
+      "bytes": 7526,
+      "sha256": "17badcb402c20ea8b0293c1fdc2ab8b8d8a7cc7609af69eeb09df7715902096c"
+    },
+    {
+      "path": "小虫的影视生产流-Skills/skills/xcflow-shot-design/references/asset-state-handoff.md",
+      "bytes": 10516,
+      "sha256": "2592ed0504d944efa75ac1705627e8702cb7fac1ad1c3fdc0ef9d5432a950aee"
+    },
+    {
+      "path": "小虫的影视生产流-Skills/skills/xcflow-video-prompt/references/asset-reference-and-state.md",
+      "bytes": 12507,
+      "sha256": "88aa4dc9b977345ea542a7c4948c92b7b124926e8fcefd1d11694459e8ee9b6f"
+    },
+    {
+      "path": "影视生产系统规范/规范整合稿_2026-09-05/修订依据/镜头生产规则修订_2026-12-05.md",
+      "bytes": 2576,
+      "sha256": "7e7d8cb811c633b76fa579fdd38f8e2ff9c8e04ec91934ba58ba6b7142c9d8e6"
     }
-  ]
+  ],
+  "latest_authorized_revision": {
+    "date": "2026-12-05",
+    "base_release": "1.0.1",
+    "skill_versions": {
+      "xcflow-shot-control": "1.1.0",
+      "xcflow-scene-design": "1.2.0",
+      "xcflow-shot-design": "1.2.0",
+      "xcflow-video-prompt": "1.2.0"
+    },
+    "report": "影视生产系统规范/规范整合稿_2026-09-05/修订依据/镜头生产规则修订_2026-12-05.md"
+  }
 }

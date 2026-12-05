@@ -340,73 +340,85 @@
       "path": "影视镜头生产分控/岗位职责.md",
       "status": "正式冻结",
       "basis": "本轮修订重新冻结；其余沿用既有冻结",
-      "sha256": "632e06866ef349443cf1c780f858451366e13dafb929e412044e590ae7fa6a21"
+      "sha256": "6cfacfebd68e3aa1642477c49260e78d6edfdea294c86e18f65a8ffc841d2e4d",
+      "latest_authorized_revision": "2026-12-05"
     },
     {
       "path": "影视镜头生产分控/执行流程.md",
       "status": "正式冻结",
       "basis": "本轮修订重新冻结；其余沿用既有冻结",
-      "sha256": "a297b0c10e1c9d941a140be06cfaa701ebd3018f8e8b54ba6b65e2aa700c400a"
+      "sha256": "40cef1391b27a7032e46c8d72aeb49f074dec4e57cad2af2a8badeb3139c7a05",
+      "latest_authorized_revision": "2026-12-05"
     },
     {
       "path": "影视镜头生产分控/输出约定.md",
       "status": "正式冻结",
       "basis": "本轮修订重新冻结；其余沿用既有冻结",
-      "sha256": "36d04238dc30ae7a151eeb8958e950a7bc2c344db9420f551e254b550933f97e"
+      "sha256": "f59dee830f094bd86189083e686bdfacf5cc040345ca13701d396232a3321010",
+      "latest_authorized_revision": "2026-12-05"
     },
     {
       "path": "场戏设计综合执行/岗位职责.md",
       "status": "正式冻结",
       "basis": "本轮修订重新冻结；其余沿用既有冻结",
-      "sha256": "f9ca29f5118fa0d9e23143dfd72fc898d898caa3f3782fece0c84542712364e2"
+      "sha256": "9a26832fb835f4c7585c9e2a51d5e97871c44474efc43c5709c89952a14cfaa6",
+      "latest_authorized_revision": "2026-12-05"
     },
     {
       "path": "场戏设计综合执行/执行流程.md",
       "status": "正式冻结",
       "basis": "本轮修订重新冻结；其余沿用既有冻结",
-      "sha256": "f9ccc942ddf5a5eed309ebf522375025ff9c9f4387a165e8d48ad838d1e57813"
+      "sha256": "d91f2cd982de30b39f0c2f6a2a1e80982d5bb8c2ee6981cec409baa280383626",
+      "latest_authorized_revision": "2026-12-05"
     },
     {
       "path": "场戏设计综合执行/输出约定.md",
       "status": "正式冻结",
       "basis": "本轮修订重新冻结；其余沿用既有冻结",
-      "sha256": "8ad48536b71f5eb0712e752d667a77070644506ed5f010e1e2a193ca4259ca0f"
+      "sha256": "7453f726873bdc06f916d42616f7e2435422aba8fc397e4d69a58c02960134a9",
+      "latest_authorized_revision": "2026-12-05"
     },
     {
       "path": "分镜与镜头设计综合执行/岗位职责.md",
       "status": "正式冻结",
       "basis": "本轮修订重新冻结；其余沿用既有冻结",
-      "sha256": "ca81f109c22eef395766ea011dbbd27b9ca9ee232c4db1eaa7e9e459c69a94c1"
+      "sha256": "08e60afbc7128cc39bf4481d16f3e7d3c63a6dbaf80aaadc8f4c5cfa5da8e78f",
+      "latest_authorized_revision": "2026-12-05"
     },
     {
       "path": "分镜与镜头设计综合执行/执行流程.md",
       "status": "正式冻结",
       "basis": "本轮修订重新冻结；其余沿用既有冻结",
-      "sha256": "d3ca57bf2d552b1f103ac6fe52af91a76514ac9fc1e95c64f1acafec1b873907"
+      "sha256": "451562e6389e9b8e0d7512213811356ea6ab9b68d4caedb8abcdcedea430af1f",
+      "latest_authorized_revision": "2026-12-05"
     },
     {
       "path": "分镜与镜头设计综合执行/输出约定.md",
       "status": "正式冻结",
       "basis": "本轮修订重新冻结；其余沿用既有冻结",
-      "sha256": "c554af06cdd30e9c3042dc92407b9a6cf841a0af5e4a3093bf807ab64da56ff4"
+      "sha256": "f79d784a3e7bd57eb82f59d3fbb1a2edc9d26714af93e16b0c44970d4f6a3524",
+      "latest_authorized_revision": "2026-12-05"
     },
     {
       "path": "视频生成综合执行/岗位职责.md",
       "status": "正式冻结",
       "basis": "本轮修订重新冻结；其余沿用既有冻结",
-      "sha256": "5e2269953f3a324274cb09ad9aa6e7435c86e804c1124b2bcac80f1363b390ab"
+      "sha256": "0d2951c677ad761d8a8b7a3eff7bd47d1516ac44a7f5d1a8483a438463d4e7b8",
+      "latest_authorized_revision": "2026-12-05"
     },
     {
       "path": "视频生成综合执行/执行流程.md",
       "status": "正式冻结",
       "basis": "本轮修订重新冻结；其余沿用既有冻结",
-      "sha256": "ae0da515b5d0736fa22abbcb63b3a4339334e78acfb9b49dc3af7a41361e3053"
+      "sha256": "851f920932dbb10ddf1120d56d83767774dd92f07d1ccc08a7d72d2197a2fe23",
+      "latest_authorized_revision": "2026-12-05"
     },
     {
       "path": "视频生成综合执行/输出约定.md",
       "status": "正式冻结",
       "basis": "本轮修订重新冻结；其余沿用既有冻结",
-      "sha256": "91262f871d8569e076ca777a15a0e9e792c6e3811658a29bb6882877a17bbb6e"
+      "sha256": "f7f5ea3b1d3ed2145bb621357b7524676a628cc6e97c7b41ccc0159050c96881",
+      "latest_authorized_revision": "2026-12-05"
     },
     {
       "path": "通用约定/任务启动与交接.md",
@@ -430,7 +442,8 @@
       "path": "模板/正式镜头Prompt模板_v1.0.md",
       "status": "正式冻结",
       "basis": "用户确认本轮重新冻结",
-      "sha256": "b633e700d6d2c9344fdd30fa5e011425ce143f6d9ab796e1c2106ba39e4155cc"
+      "sha256": "182c14483c3028824bd0dab8c664ba73a227227d08efeec9016a5ac5d12b9024",
+      "latest_authorized_revision": "2026-12-05"
     }
   ],
   "skills_installed_this_turn": false,
@@ -442,5 +455,80 @@
     "checked_local_links": 632,
     "protected_files_unchanged": 1033,
     "errors": []
-  }
+  },
+  "authorized_revisions": [
+    {
+      "date": "2026-12-05",
+      "basis": "用户审阅修订草案后明确要求修正四岗位 Skill 及原条款，并同步本地与 GitHub",
+      "report": "修订依据/镜头生产规则修订_2026-12-05.md",
+      "files": [
+        {
+          "path": "影视镜头生产分控/岗位职责.md",
+          "before_sha256": "632e06866ef349443cf1c780f858451366e13dafb929e412044e590ae7fa6a21",
+          "after_sha256": "6cfacfebd68e3aa1642477c49260e78d6edfdea294c86e18f65a8ffc841d2e4d"
+        },
+        {
+          "path": "影视镜头生产分控/执行流程.md",
+          "before_sha256": "a297b0c10e1c9d941a140be06cfaa701ebd3018f8e8b54ba6b65e2aa700c400a",
+          "after_sha256": "40cef1391b27a7032e46c8d72aeb49f074dec4e57cad2af2a8badeb3139c7a05"
+        },
+        {
+          "path": "影视镜头生产分控/输出约定.md",
+          "before_sha256": "36d04238dc30ae7a151eeb8958e950a7bc2c344db9420f551e254b550933f97e",
+          "after_sha256": "f59dee830f094bd86189083e686bdfacf5cc040345ca13701d396232a3321010"
+        },
+        {
+          "path": "场戏设计综合执行/岗位职责.md",
+          "before_sha256": "f9ca29f5118fa0d9e23143dfd72fc898d898caa3f3782fece0c84542712364e2",
+          "after_sha256": "9a26832fb835f4c7585c9e2a51d5e97871c44474efc43c5709c89952a14cfaa6"
+        },
+        {
+          "path": "场戏设计综合执行/执行流程.md",
+          "before_sha256": "f9ccc942ddf5a5eed309ebf522375025ff9c9f4387a165e8d48ad838d1e57813",
+          "after_sha256": "d91f2cd982de30b39f0c2f6a2a1e80982d5bb8c2ee6981cec409baa280383626"
+        },
+        {
+          "path": "场戏设计综合执行/输出约定.md",
+          "before_sha256": "8ad48536b71f5eb0712e752d667a77070644506ed5f010e1e2a193ca4259ca0f",
+          "after_sha256": "7453f726873bdc06f916d42616f7e2435422aba8fc397e4d69a58c02960134a9"
+        },
+        {
+          "path": "分镜与镜头设计综合执行/岗位职责.md",
+          "before_sha256": "ca81f109c22eef395766ea011dbbd27b9ca9ee232c4db1eaa7e9e459c69a94c1",
+          "after_sha256": "08e60afbc7128cc39bf4481d16f3e7d3c63a6dbaf80aaadc8f4c5cfa5da8e78f"
+        },
+        {
+          "path": "分镜与镜头设计综合执行/执行流程.md",
+          "before_sha256": "d3ca57bf2d552b1f103ac6fe52af91a76514ac9fc1e95c64f1acafec1b873907",
+          "after_sha256": "451562e6389e9b8e0d7512213811356ea6ab9b68d4caedb8abcdcedea430af1f"
+        },
+        {
+          "path": "分镜与镜头设计综合执行/输出约定.md",
+          "before_sha256": "c554af06cdd30e9c3042dc92407b9a6cf841a0af5e4a3093bf807ab64da56ff4",
+          "after_sha256": "f79d784a3e7bd57eb82f59d3fbb1a2edc9d26714af93e16b0c44970d4f6a3524"
+        },
+        {
+          "path": "视频生成综合执行/岗位职责.md",
+          "before_sha256": "5e2269953f3a324274cb09ad9aa6e7435c86e804c1124b2bcac80f1363b390ab",
+          "after_sha256": "0d2951c677ad761d8a8b7a3eff7bd47d1516ac44a7f5d1a8483a438463d4e7b8"
+        },
+        {
+          "path": "视频生成综合执行/执行流程.md",
+          "before_sha256": "ae0da515b5d0736fa22abbcb63b3a4339334e78acfb9b49dc3af7a41361e3053",
+          "after_sha256": "851f920932dbb10ddf1120d56d83767774dd92f07d1ccc08a7d72d2197a2fe23"
+        },
+        {
+          "path": "视频生成综合执行/输出约定.md",
+          "before_sha256": "91262f871d8569e076ca777a15a0e9e792c6e3811658a29bb6882877a17bbb6e",
+          "after_sha256": "f7f5ea3b1d3ed2145bb621357b7524676a628cc6e97c7b41ccc0159050c96881"
+        },
+        {
+          "path": "模板/正式镜头Prompt模板_v1.0.md",
+          "before_sha256": "b633e700d6d2c9344fdd30fa5e011425ce143f6d9ab796e1c2106ba39e4155cc",
+          "after_sha256": "182c14483c3028824bd0dab8c664ba73a227227d08efeec9016a5ac5d12b9024"
+        }
+      ]
+    }
+  ],
+  "current_state_note": "原日期、确认原文及 verification 描述2026-09-05冻结事件；files为合入后续授权修订的当前校验值，前后值见authorized_revisions。"
 }
