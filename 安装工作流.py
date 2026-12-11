@@ -16,7 +16,7 @@ PACKAGE=ROOT/'小虫的影视生产流-Skills'
 SKILLS=PACKAGE/'skills'
 NORMS=ROOT/'影视生产系统规范/规范整合稿_2026-09-05'
 LIBRARY=ROOT/'共享能力库'
-VERSION='1.0.2'
+VERSION='1.0.3'
 LINK=re.compile(r'\[([^\]]*)\]\((<[^>]+>|[^)]+)\)')
 
 def sha(data):return hashlib.sha256(data).hexdigest()
@@ -59,6 +59,19 @@ def check_package():
         if sha(p.read_bytes())!=expected:errors.append('共享能力校验失败：'+relative)
     roles=read_json(PACKAGE/'制作与检查/岗位清单.json')
     if len(roles)!=22 or len({e['name'] for e in roles})!=22:errors.append('岗位数量或唯一性不符')
+    role_names = {role['name'] for role in roles}
+    for index_file in (PACKAGE/'制作与检查/岗位清单.json', SKILLS/'xcflow-control/references/roles.json'):
+        entries=read_json(index_file)
+        if len(entries) != len(roles) or {entry['name'] for entry in entries} != role_names:
+            errors.append('岗位索引与岗位集合不一致：'+index_file.name)
+        for entry in entries:
+            skill_file=SKILLS/entry['name']/'SKILL.md'
+            if (index_file.parent/entry['path']).resolve()!=skill_file.resolve() or not skill_file.is_file():
+                errors.append('岗位清单路径失效：'+index_file.name+' / '+entry['name'])
+                continue
+            header=re.search(r'^description: (.+)$',skill_file.read_text(encoding='utf-8-sig'),re.M)
+            if not header or json.loads(header.group(1))!=entry.get('description'):
+                errors.append('岗位清单描述与入口不符：'+entry['name'])
     links=0
     for role in roles:
         p=repo_file('小虫的影视生产流-Skills/skills/'+role['name']+'/SKILL.md')
@@ -75,6 +88,8 @@ def check_package():
             if not target.is_relative_to(ROOT) or not target.exists():errors.append('运行引用不可用：'+str(p.relative_to(ROOT))+' → '+raw)
     bindings_file=SKILLS/'xcflow-control/references/bindings.json'
     bindings=read_json(bindings_file)
+    if release_check['release'] != VERSION or bindings.get('version') != VERSION:
+        errors.append('接入版本与发布清单或岗位绑定不一致')
     for key,wanted in [('workspace',ROOT),('normative_root',NORMS),('library_root',LIBRARY)]:
         if local_path(bindings_file.parent,bindings[key])!=wanted:errors.append('可移植绑定错误：'+key)
     result={'version':VERSION,'skills':len(roles),'frozen_files':len(frozen['files']),'shared_entries':len(catalog['entries']),

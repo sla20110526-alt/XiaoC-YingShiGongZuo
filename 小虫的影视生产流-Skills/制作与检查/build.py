@@ -1,7 +1,6 @@
-"""Create local skill entrypoints; frozen manuscripts are read-only dependencies."""
+"""Refresh indexes from maintained skill sources; never regenerate role rules."""
 from pathlib import Path
 import hashlib
-import os
 import json
 
 PACKAGE = Path(__file__).resolve().parents[1]
@@ -9,50 +8,28 @@ WORKSPACE = PACKAGE.parent
 BASE = WORKSPACE / '影视生产系统规范/规范整合稿_2026-09-05'
 
 ROLES = [
- ('control','总控','统筹小虫的影视生产流，处理用户指定的部门启动、职责归属、跨部门协调和回传的 Skill 优化信息。',
-  '依据用户当前提交或明确指定并实际读取的资料协调；启动指定岗位，汇总各分部回传的优化问题。组织关系不产生跨任务感知。总控不代替部门做具体创作、专业选版或正式登记。'),
- ('production-control','生产控制部','分配小虫影视生产流的前期准备、资产生产、影视镜头生产任务，处理跨分支依赖和职责冲突。',
-  '只划分生产职责、协调三个生产分支和已有生产前提。按已确认范围启动目标分控；不替代执行单元制作内容，不把跨分支依赖交给资产优先级单元。'),
- ('professional-control','专业控制部','承接影视执行单元的共享能力需求，查询 Profile 和专业 Skill 候选、准确选版、读取并回接原执行单元。',
-  '在原执行单元既有入口承接，不另开选择窗口。先继承任务、问题、有效依据及已有选择，再查询共享库；由用户选择准确版本、范围及必要独立依赖。真实读取后回接原执行单元。协调顾问支持、能力建设和确认后的入库；共享库负责实际正式写入。'),
- ('registry','资料与资产登记部','按明确登记请求维护影视资料、资产身份、系统调用名、实际文件与版本的对应关系。',
-  '只有明确登记请求才进入正式登记。沿用已有 ID、命名和来源绑定，原样记录用户回传给 Codex 登记的资产名字及其实际文件、版本、状态／视图。查询与交接返回该登记资产名，正式视频 Prompt 的 @ 后直接使用它，不另取平台名字或核验上传。正文使用名由视频装配时取名，不反向修改登记。只对影响本次任务的缺名、重名或对应歧义确认；实际写入并回读后才报告登记完成。'),
- ('consultant','专业顾问单元','按具体影视项目问题提供历史、礼仪、建筑等专业核查和顾问建议，区分事实、推断及待核验事项。',
-  '围绕当前具体问题确定领域与深度，按证据回答；不预建包罗全部行业和年代的知识库，不虚构已存在的专业 Skill。需要外部事实时查可核验来源，记录适用年代、地区、置信度和冲突，交回原执行单元应用。'),
- ('capability-builder','专业能力建设单元','将用户提交的优秀镜头、方法和验证材料提炼为可复用影视 Profile 或专业 Skill 候选及指定版本。',
-  '先确认可复用目标、素材和使用范围；区分项目事实、方法、来源与效果证据。完成候选正文、必要资料、版本、依赖及验证说明。经专业控制部组织确认后交共享库实际归档；收到重新读取核验的回执才报告入库完成。'),
- ('library','共享能力库','查询影视共享能力目录、提供用户选定的 Profile 或专业 Skill 准确版本，按确认范围归档并校验入库。',
-  '维护共享能力目录与正式版本，是正式归档的唯一实际写入方。查询阶段只读目录，交付阶段按用户准确选版读取正文和必要配套。综合 Skill 只计一项；待适配源文件单列储备。正式归档保持旧版，同版本同内容核验沿用，同版本不同内容返回冲突。'),
- ('preproduction-control','前期准备分控','分配影视剧本与资产拆解、资产优先级判断、项目风格锁定任务并维护前期准备职责边界。',
-  '只分配三个前期单元的工作，不亲自拆剧本、提取资产、排优先级或设计风格。优先级只判断各资产优先级，不包括依赖、批次或同级内部排序。'),
- ('script-breakdown','剧本与资产拆解','从影视剧本拆解统一资产表，建立人物与对象身份对应，消除影响资产引用的指代歧义。',
-  '保留剧本原文和原台词；在拆解结果中按上下文明确对象身份与剧本称呼。拆解 ID 或对象称呼不自动成为用户回传登记的资产名，也不预先固定视频 Prompt 的正文使用名。代词不能唯一对应时列原句、场次及歧义，不机械全局替换。交付统一资产表，不增设旧系统阶段门禁与管理档案。'),
- ('asset-priority','资产生产优先级编排','依据影视剧本和资产表独立判断各资产的生产优先级，按用户选定格式呈现。',
-  '先核对剧本与资产表，再独立判断各资产优先级。用户决定呈现方式并可检查纠正结果；不将优先级判断转交用户。不推导依赖、批次、生产顺序或同级内部排序；单个资产也按自身条件判断。'),
- ('project-style','项目风格锁定','根据影视项目资料建立并检验项目视觉风格，制作当前要求的风格测试 Prompt 和锁定结果。',
-  '只建立项目整体风格及当前需要的测试表达，不制作具体正式资产。通用方法足够时不提出 Profile；确需专业参考时在既有风格范围内选配。用户决定测试结果采用与风格锁定。'),
- ('asset-control','资产生产分控','按已确认资产类别分派六类影视资产制作任务，处理新增范围、跨资产单元需求及回传问题。',
-  '依据已确认类别、上游结果与生产前提分派。原资产任务内返修留在原执行单元；新增资产、新交付、新范围或跨单元需求回到分控。汇总问题不等于获准修订 Skill。'),
- ('character-assets','人物资产制作执行单元','制作影视人物视觉资产、当前指定视图与生图 Prompt，依据用户回传结果完成当前人物任务内修订。',
-  '最高身份依据是用户选定的人物母图。按当前任务与真实依赖处理母图、三视面部、正面全身服装及五视人物卡，不强制全部制作。无正式调用名仍可凭真实文件设计；更换母图不改写旧结果的原始来源绑定。'),
- ('scene-assets','场景资产制作执行单元','制作影视场景空间资产、按需多视图和生图 Prompt，保持母图空间结构及实际光源。',
-  '围绕本次指定场景和真实母图处理空间及所需视图，视图数量按任务需要，不把多视图变成视频运动。不补建空间圣经或未要求的附属交付；维护实际参考关系并由用户决定采用。'),
- ('prop-assets','道具与载具资产制作执行单元','制作影视道具、器具、机械装置和载具视觉资产及当前指定的生图 Prompt 与局部修订。',
-  '仅处理已明确的道具与载具任务、所需主体和视图。保持真实参考、结构与修改关系；专业设计汇总由本执行单元完成最终 Prompt。不得扩大资产类别或默认建立正式登记与版本链。'),
- ('creature-assets','生物、怪物与形态变体资产制作执行单元','制作非人物生物、怪物及可独立稳定复用的身体形态资产，处理来源绑定和当前指定视觉交付。',
-  '制作稳定形态，不自动制作变身过程。基础形态可标无来源资产；变体需保持真实母体来源。用可唯一定位的真实文件继续制作，不虚构系统调用名，不默认保存 Prompt 历史或增加附属文件。'),
- ('vfx-assets','VFX资产制作执行单元','制作已确认需要独立稳定复用的影视 VFX 资产，承接用户提交的 VFX 缺口清单与生图 Prompt。',
-  '只制作当前任务已确认资产化的独立 VFX，不重新判定或扩大资产化范围。一次性镜头烟尘火花、动态反应不自动建资产。只写目标画面可见内容，不把画面外因果与未来变化混入生图正文。'),
- ('voice-assets','角色声音资产制作执行单元','制作跨镜头复用的角色音色参考与声音生成 Prompt，按角色绑定和回传样本处理音色修订。',
-  '只制作可复用声音身份及明确要求的附属交付，不承担场戏声音、台词表演、环境声、音乐或混音。声音 Prompt 只写可听音色特征，试听文本不是新的声音资产身份。'),
- ('shot-control','影视镜头生产分控','分派场戏设计、分镜与镜头设计、视频 Prompt 装配任务，处理影视镜头生产的职责和新增范围。',
-  '将场戏、分镜和视频装配分给对应三个执行单元，保持设计与装配边界。只推荐归属不等于启动全部单元，原任务返修留在原执行单元。继承目标模型和各单元自己的能力询问条件。'),
- ('scene-design','场戏设计综合执行','完成影视场戏结构、节拍、表演、调度和连续性设计，持续更新可重新读取的完整场戏锚点。',
-  '按本次完整或局部范围连续执行有关模块；每次更新完整锚点并实际读取后续用，不能以变化摘要或隐含记忆代替。意图、潜台词与象征留在解释栏目，可观察动作独立表达；原台词不改写。'),
- ('shot-design','分镜与镜头设计综合执行','完成影视逐镜设计、生成单元组织和连续性检查，交付焦段、声音、受光及真实资产引用齐备的分镜。',
-  '继承已确认场戏与用户决定，镜头编号稳定；逐镜交接焦段或确认表达、原台词与说话者、声音发生位置、实际光源与受光、真实视觉及声音参考。时长采用 0.5 秒单位并核对生成单元求和与已确认模型上限；持续保存并读取完整锚点。'),
- ('video-prompt','视频生成综合执行','把已确认影视分镜装配为 Seedance 或 MiniMax H3 正式视频 Prompt，处理准确引用、时长核对和表达污染修订。',
-  '实际读取本系统模板，继承目标模型及模式。只装配当前有效设计，缺失焦段、动作、光源、声音或登记资产名及其对应关系不得自行创造。正文使用名由本单元在写 Prompt 时确定。画面与动作只写可见，声音只写可听；保留资产引用、摄影指令和固定光线、字幕、音乐限制。原台词逐字保留，按上下文解析叙述代词；净化象征和文学描写不能改变剧情事实、生理程度或已确认动作。Seedance 2.0/2.5 不追加大师询问；H3 仅提供已适配可读的装配 Skill，空清单时基础依据齐备则继续。'),
+    ('control', '总控'),
+    ('production-control', '生产控制部'),
+    ('professional-control', '专业控制部'),
+    ('registry', '资料与资产登记部'),
+    ('consultant', '专业顾问单元'),
+    ('capability-builder', '专业能力建设单元'),
+    ('library', '共享能力库'),
+    ('preproduction-control', '前期准备分控'),
+    ('script-breakdown', '剧本与资产拆解'),
+    ('asset-priority', '资产生产优先级编排'),
+    ('project-style', '项目风格锁定'),
+    ('asset-control', '资产生产分控'),
+    ('character-assets', '人物资产制作执行单元'),
+    ('scene-assets', '场景资产制作执行单元'),
+    ('prop-assets', '道具与载具资产制作执行单元'),
+    ('creature-assets', '生物、怪物与形态变体资产制作执行单元'),
+    ('vfx-assets', 'VFX资产制作执行单元'),
+    ('voice-assets', '角色声音资产制作执行单元'),
+    ('shot-control', '影视镜头生产分控'),
+    ('scene-design', '场戏设计综合执行'),
+    ('shot-design', '分镜与镜头设计综合执行'),
+    ('video-prompt', '视频生成综合执行'),
 ]
 
 def write(path, text):
@@ -62,181 +39,50 @@ def write(path, text):
 def dump(path, obj):
     write(path, json.dumps(obj, ensure_ascii=False, indent=2)+'\n')
 
-def mdlink(label, p):
-    relative = Path(os.path.relpath(p, PACKAGE/'skills'/'_entry')).as_posix()
-    return f'[{label}](<{relative}>)'
-
 def main():
-    frozen=json.loads((BASE/'修订依据/正式冻结记录.json').read_text(encoding='utf-8-sig'))
-    for f in frozen['files']:
-        if hashlib.sha256((BASE/f['path']).read_bytes()).hexdigest()!=f['sha256']:
-            raise RuntimeError('冻结正文校验不符：'+f['path'])
-    skills=PACKAGE/'skills'
-    role_index=[]
-    for suffix,role,description,core in ROLES:
-        name='xcflow-'+suffix
-        target=skills/name
-        refs='\n'.join('- '+mdlink(kind,BASE/role/(kind+'.md')) for kind in ['岗位职责','执行流程','输出约定'])
-        body=f'''---
-name: {name}
-description: {json.dumps(description,ensure_ascii=False)}
-metadata:
-  version: "1.0.1"
----
-
-# 小虫的影视生产流｜{role}
-
-这是新系统的本地接入入口。按当前任务使用以下冻结规范；本入口摘要不替代正文。规范页头的“尚未安装”记录的是冻结当时状态，当前安装状态见本包接入回执。
-
-## 读取与执行
-
-首次进入本系统或跨岗位承接时读取[运行与衔接说明](../xcflow-control/references/runtime.md)。先按岗位职责界定本次范围；实际执行前读取执行流程的适用部分和输出约定，交付前按该约定核对。长文可分段读取，不能把截断内容当作读完；局部任务不启动无关模块。
-
-{refs}
-
-{core}
-
-用户只要求启动本岗位时，默认在当前任务承接；目标和必要资料明确就继续。要求激活文本时给完整可复制指令；明确要求创建新任务时才使用可用创建工具。缺口只暂停受影响部分，已有决定直接继承。所说“读取”“创建”“保存”必须有相应实际操作。
-
-## 条件引用
-
-- 涉及启动或交接时，读取{mdlink('任务启动与交接',BASE/'通用约定/任务启动与交接.md')}；其他岗位真实入口见[岗位清单](../xcflow-control/references/roles.md)。
-- 涉及共享能力时，按本岗位已有入口条件读取{mdlink('共享能力调用',BASE/'通用约定/共享能力调用.md')}，进入[专业控制部](../xcflow-professional-control/SKILL.md)。用户选定准确版本和范围后才读取能力；已有选择仅在原有效范围沿用。最终成果由原执行单元整合。
-- 涉及资产身份、参考或登记资产名映射时，读取{mdlink('资产身份与引用',BASE/'通用约定/资产身份与引用.md')}。未有正式命名不阻止凭真实文件制作；正式 Prompt 的 @ 引用采用用户回传登记的资产名；只核对登记名及其对象、文件或状态对应，不要求另取平台名字或核验上传。
-'''
-        if suffix in ['professional-control','library','capability-builder']:
-            body+='\n目录查询、选版读取与正式归档时，读取[共享库接入操作](../xcflow-library/references/operations.md)。专业判断由当前职责方完成，辅助程序不替用户选版或批准入库。\n'
-        if suffix=='professional-control':
-            body=body.replace('，进入[专业控制部](../xcflow-professional-control/SKILL.md)。','，实际读取[共享能力库](../xcflow-library/SKILL.md)进行查询或指定版本交付，不重复进入本岗位。')
-        if suffix=='library':
-            body=body.replace('，进入[专业控制部](../xcflow-professional-control/SKILL.md)。','，按专业控制部已转交的任务查询或交付；结果返回[专业控制部](../xcflow-professional-control/SKILL.md)衔接原执行单元，不重启询问或选版。')
-        if suffix in ['scene-design','shot-design']:
-            body+='\n锚点写入与恢复时，可用[完整快照工具](../xcflow-scene-design/scripts/snapshot.py)，操作说明见[快照读写](../xcflow-scene-design/references/snapshots.md)。工具只核验实际保存与回读，完整性由本单元按输出约定检查。\n'
-        if suffix=='video-prompt':
-            body+='\n每次正式装配读取'+mdlink('正式镜头 Prompt 模板 v1.0',BASE/'模板/正式镜头Prompt模板_v1.0.md')+'。每个生成单元输出独立完整代码块，镜头结束状态写入正文，不用“同上”。时长或引用不符只报告对应缺口，不擅自删镜、拆镜、压缩或换模型。\n'
-        if suffix=='character-assets':
-            body=body.replace('version: "1.0.1"','version: "1.1.1"',1)
-            body=body.replace('这是新系统的本地接入入口。按当前任务使用以下冻结规范；本入口摘要不替代正文。规范页头的“尚未安装”记录的是冻结当时状态，当前安装状态见本包接入回执。',
-                '这是新系统的本地接入入口。以以下冻结规范为基础，叠加本岗 v1.1.1 的用户授权修订：人物材质设计、参考瑕疵处理、制作自检与局部返修。适用优先关系见[人物材质与交付自检](references/material-quality.md)。冻结原文保留，未涉及条款继续生效；规范页头的“尚未安装”记录的是冻结当时状态，当前安装状态以本机检查为准。')
-            body=body.replace('## 条件引用','''## 材质与交付自检
-
-制作人物方案、编写或修改生图 Prompt、直接生图、接收回传图片及局部返修时，先完整读取[人物材质与交付自检](references/material-quality.md)。将皮肤、衣料和纹饰的具体决定写入当前四部分 Prompt，按画面尺度控制细节；区分身份特征、剧情状态和生成瑕疵。
-
-实际取得本轮图片后执行制作自检，检查材质问题与身份、比例、妆造的附带变化；只交付 Prompt 时明确尚未检验生成结果。用户只要求检查或讨论时，交付判断，不据此开始生图或改图。技术自检不替代用户采用决定，不自动登记或进入下一项交付。
-
-## 条件引用''',1)
-        if suffix=='scene-assets':
-            body=body.replace('version: "1.0.1"','version: "1.1.1"',1)
-            body=body.replace('这是新系统的本地接入入口。按当前任务使用以下冻结规范；本入口摘要不替代正文。规范页头的“尚未安装”记录的是冻结当时状态，当前安装状态见本包接入回执。',
-                '这是新系统的本地接入入口。以以下冻结规范为基础，叠加本岗 v1.1.1 的用户授权修订：剧情与环境状态、分类材质、纹理尺度、植被受光、制作自检与局部返修。适用优先关系见[场景环境、材质与交付自检](references/environment-material-quality.md)。冻结原文保留，未涉及条款继续生效；规范页头的“尚未安装”记录的是冻结当时状态，当前安装状态以本机检查为准。')
-            body=body.replace('## 条件引用','''## 环境、材质与交付自检
-
-制作场景方案、编写或修改生图 Prompt、直接生图、接收回传图片及局部返修时，先完整读取[场景环境、材质与交付自检](references/environment-material-quality.md)。读取本场戏有关事实，确定天气、地表干湿与实际光源，分别明确建筑、地形、植被、家具及其他可见物料；将设计决定写入当前四部分 Prompt，不默认加入雨后反光、统一做旧或无来源光点。
-
-实际取得本轮图片后执行制作自检，同时检查空间结构、环境状态、材料和返修副作用。用户只要求 Prompt、检查或讨论时，交付相应内容，不据此开始生图或改图。改变母图已经确立的材质、天气或光线时按母图修正处理；用户保留采用权，不自动替换母图、改绑旧视图或登记资产。
-
-## 条件引用''',1)
-        if suffix=='project-style':
-            body=body.replace('version: "1.0.1"','version: "1.1.1"',1)
-            body=body.replace("这是新系统的本地接入入口。按当前任务使用以下冻结规范；本入口摘要不替代正文。规范页头的“尚未安装”记录的是冻结当时状态，当前安装状态见本包接入回执。",
-                "这是新系统的本地接入入口。以以下冻结规范为基础，叠加本岗 v1.1.1 的用户授权修订：风格与材料细节区分、测试样本质量检查及下游继承边界。适用范围见[风格样本质量与继承边界](references/style-quality.md)。冻结原文保留，未涉及条款继续生效；规范页头的“尚未安装”记录的是冻结当时状态，当前安装状态以本机检查为准。")
-            body=body.replace('## 条件引用','''## 风格样本质量与继承边界
-
-提炼风格、编写或修改测试 Prompt、讨论回传图片及整理视觉确认样本时，先完整读取[风格样本质量与继承边界](references/style-quality.md)。区分项目级风格、材料本身的细节、画面颗粒和剧情环境状态；依据实际图片识别不应继承的网格、脏斑、异常光点或偶然湿地，将必要约束写进完整测试 Prompt。
-
-样本检查服务于风格讨论，不替代正式资产设计或用户选定。只传递用户已允许的风格属性及实际样本的继承边界，保留有依据的纹样、颗粒和反光；不因本修订自动生成图片、扩展测试或改写下游资产。
-
-## 条件引用''',1)
-        if suffix=='prop-assets':
-            body=body.replace('version: "1.0.1"','version: "1.1.1"',1)
-            body=body.replace("这是新系统的本地接入入口。按当前任务使用以下冻结规范；本入口摘要不替代正文。规范页头的“尚未安装”记录的是冻结当时状态，当前安装状态见本包接入回执。",
-                "这是新系统的本地接入入口。以以下冻结规范为基础，叠加本岗 v1.1.1 的用户授权修订：分类材质设计、纹理尺度、参考瑕疵处理、制作自检与局部返修。适用优先关系见[道具与载具材质及交付自检](references/material-quality.md)。冻结原文保留，未涉及条款继续生效；规范页头的“尚未安装”记录的是冻结当时状态，当前安装状态以本机检查为准。")
-            body=body.replace('## 条件引用','''## 材质与交付自检
-
-制作道具或载具方案、编写或修改生图 Prompt、直接生图、接收回传图片及局部返修时，先完整读取[道具与载具材质及交付自检](references/material-quality.md)。按实际部件明确基材、表面处理、纹理尺度及使用状态，并落实到当前四部分 Prompt；区分接缝、雕刻、文字、磨损与生成伪影。
-
-实际取得本轮图片后检查材质、主体结构、部件数量、图案文字及各视图一致性。用户只要求 Prompt、检查或讨论时交付相应内容，不据此开始生图或改图；技术自检不代替用户采用决定，也不自动更换主体图、改绑旧文件或增加状态变体。
-
-## 条件引用''',1)
-        if suffix=='scene-design':
-            body=body.replace('version: "1.0.1"','version: "1.1.1"',1)
-            body=body.replace("这是新系统的本地接入入口。按当前任务使用以下冻结规范；本入口摘要不替代正文。规范页头的“尚未安装”记录的是冻结当时状态，当前安装状态见本包接入回执。",
-                "这是新系统的本地接入入口。以以下冻结规范为基础，叠加本岗 v1.1.1 的用户授权修订：环境与资产状态连续性、有效来源及跨岗位交接。适用范围见[场戏环境与资产状态传递](references/environment-continuity-handoff.md)。冻结原文保留，未涉及条款继续生效；规范页头的“尚未安装”记录的是冻结当时状态，当前安装状态以本机检查为准。")
-            body=body.replace('## 条件引用','''## 环境与资产状态传递
-
-建立、修改、检查或交接场戏设计时，先完整读取[场戏环境与资产状态传递](references/environment-continuity-handoff.md)。在现有锚点及连续性内容中写清本场有关的天气、干湿、光源、人物与服装状态、有效资产材质和变化依据，区分已确认事实、当前设计与待解决问题，不把情绪或参考图瑕疵当成环境事实。
-
-向分镜交接当前有效状态、必要来源和获准变化范围，沿用完整锚点的保存与回读规则。场戏仍使用准确人物或对象名称；@ 后的名字保留用户回传给 Codex 登记的资产名，正式 Prompt 的正文使用名由视频装配时确定，不要求用户在本阶段另起名字。
-
-## 条件引用''',1)
-        if suffix=='shot-design':
-            body=body.replace('version: "1.0.1"','version: "1.1.1"',1)
-            body=body.replace("这是新系统的本地接入入口。按当前任务使用以下冻结规范；本入口摘要不替代正文。规范页头的“尚未安装”记录的是冻结当时状态，当前安装状态见本包接入回执。",
-                "这是新系统的本地接入入口。以以下冻结规范为基础，叠加本岗 v1.1.1 的用户授权修订：逐镜环境与材质继承、参考帧检查及视频 Prompt 交接。适用范围见[分镜资产状态与装配交接](references/asset-state-handoff.md)。冻结原文保留，未涉及条款继续生效；规范页头的“尚未安装”记录的是冻结当时状态，当前安装状态以本机检查为准。")
-            body=body.replace('## 条件引用','''## 逐镜资产状态与装配交接
-
-接收场戏、设计或修订镜头、编写或检查参考帧及向视频单元交接时，先完整读取[分镜资产状态与装配交接](references/asset-state-handoff.md)。把本镜相关的天气、地表干湿、人物与服装状态、材料和实际光源落实到既有逐镜内容，明确持续状态与有依据的变化，允许景别、视角和受光造成的正常视觉差异。
-
-交接有效资产、视图或状态、真实来源、参考用途及关键保持项。用户回传登记的资产名已有则原样带入；只有登记名或其资产对应关系缺失时，才标明受影响的缺口，不以平台名字或上传状态为条件；正文使用名由视频装配时取名，不要求用户提前提供，也不把分镜中的对象名称直接冒充登记资产名。
-
-## 条件引用''',1)
-        if suffix=='video-prompt':
-            body=body.replace('version: "1.0.1"','version: "1.1.1"',1)
-            body=body.replace("这是新系统的本地接入入口。按当前任务使用以下冻结规范；本入口摘要不替代正文。规范页头的“尚未安装”记录的是冻结当时状态，当前安装状态见本包接入回执。",
-                "这是新系统的本地接入入口。以以下冻结规范为基础，叠加本岗 v1.1.1 的用户授权修订：登记资产名与正文使用名分工、环境材质状态继承及装配核对。适用优先关系见[资产引用命名与状态装配](references/asset-reference-and-state.md)。冻结原文保留，未涉及条款继续生效；规范页头的“尚未安装”记录的是冻结当时状态，当前安装状态以本机检查为准。")
-            body=body.replace('## 条件引用','''## 资产命名与状态装配
-
-装配、检查或修订正式视频 Prompt 时，先完整读取[资产引用命名与状态装配](references/asset-reference-and-state.md)。资产参考采用“正文使用名=@用户回传登记的资产名”：右侧使用用户回传给 Codex 登记时采用的资产名字，左侧由本单元在写 Prompt 时取名并保持明确对应。正文使用名不是用户必须补交的资料，也不改写登记资产名或项目文件。
-
-把有效分镜中的天气、干湿、材料、人物与服装状态及变化范围落实进当前生成单元的完整 Prompt；不以画面质感为由新增湿地、脏斑、网格或异常光点。每个代码块独立包含实际使用的映射和必要状态约束，保留原台词及模板固定限制；对真实设计、登记资产名或资产对应缺口只说明受影响部分，不编造可执行映射。
-
-## 条件引用''',1)
-        body=body.replace('version: "1.0.1"','version: "1.0.2"',1)
-        write(target/'SKILL.md',body)
-        role_index.append({'name':name,'role':role,'path':f'../../{name}/SKILL.md','description':description})
-    runtime='''# 运行与衔接说明
-
-本包为“小虫的影视生产流”22 岗位本地接入版 1.0.1。实际工作由当前 Codex 读取岗位 Skill 和所需文件后完成；没有额外后台服务或自动跨任务管理进程。
-
-## 入口与范围
-
-按用户请求选最小必要岗位，可从任意岗位开始，不要求先跑完整生产链。只有分配或推荐任务时不推定已经授权其具体执行；用户已明确要求启动或完成的范围持续执行，不重复请求许可。要转入已获授权岗位，实际读取[岗位清单](roles.md)中的目标 SKILL.md 及适用规范，然后承接任务。
-
-原任务内返修留在原执行单元；新资产、新交付、新范围或跨单元需求回对应分控，跨分支由生产控制部协调。共享专业支持始终回原执行单元最终整合。普通交付可附引用，不自动登记、建版本或存项目历史。
-
-只依据当前任务、用户回传以及用户明确指定并实际读取的任务或文件工作。用户要求查某任务时，按范围使用当前可用的任务读取工具；要求创建新任务时才调用创建工具；排队、已创建、资料已写入和已执行分别报告。工具不可用或路径不可读时给出可用交接文本及具体缺口，不假装已经传递。
-
-## 冻结规范与本地绑定
-
-70 份冻结文件保持原位原字节，22 份入口按需引用。文件准确路径与冻结校验值见 [bindings.json](bindings.json)。本包依赖当前电脑中这份规范和共享库；移动目录或换电脑后运行仓库根目录的安装工作流.py，自动重新绑定、检查和安装，不能把旧电脑绝对路径当已交付资料。目录定位失败时只报告缺口，不搜索旧系统代用。
-
-冻结页头记载的是 2026-09-05 冻结时的部署情况；当前安装状态以接入回执为准。变更冻结业务条款仍须按用户明确修订范围处理，安装不会改写这些条款。
-
-SKillXC 的 30 个旧版生产与控制 Skill 继续封存。共享库原文收存内容中的旧阶段、旧 Skill 名称、空间圣经等仅为来源历史，不能成为新版生产门禁、依赖或调用指令。复用其专业方法时服从用户当前决定、本系统岗位边界和有效项目事实。Profile 的适用范围及证据限制继续保留；不得因接入而提高证据等级。
-
-## 登记资产名与正文使用名
-
-用户于 2026-11-08 明确纠正：“不是平台资产名，是我回传给你登记的资产名字。”2026-11-09 跨岗位复查后，本修订适用于全部 22 岗位涉及资产命名的工作；优先于所引用冻结职责、流程、输出约定、通用约定和模板中的旧平台名字要求，未涉及条款继续生效，冻结正文保持原字节。
-
-正式视频 Prompt 使用 `正文使用名=@用户回传登记的资产名`。右侧依据用户明确回传的登记名字或本次实际读取的有效登记记录原样填写，保留大小写、空格、标点、编号和版本后缀；左侧由视频装配时按对象身份取清楚、无歧义的名字，用于镜头叙述与台词外标注，原台词逐字保留。上游交接传递右侧名字及其实际文件、视图／状态和用途，不要求用户预先提供左侧名字。
-
-用户已给出登记名字及明确对应资产时直接沿用，不要求另取平台名字、查询平台、核验上传或重复登记，也不据此声称已经上传。现有文件名、系统调用名或资产 ID 确实被用户或有效记录用作登记名字时可以沿用；没有这种依据时不自行等同。旧记录字段叫“平台引用名”本身不能证明它就是用户回传登记的名字；依据不明时只核对受影响项，不批量迁移、重命名或改绑历史记录。
-
-登记部只在明确登记、更新任务中写入并回读核验；其他岗位使用已明确名字不等于替用户建立正式登记。只有名字缺失、重名或对象、文件、视图／状态对应不清时，才说明受影响引用；未正式命名不阻止凭可定位真实文件开展已有依据足够的制作或设计。各岗位继续按原职责承接，不因本修订自动启动其他岗位。
-
-## 共享能力
-
-执行单元询问 → 用户确认需求 → 专业控制部查询共享库 → 用户选择 → 实际读取指定版本及必要配套 → 原执行单元继续。查询不是加载；程序返回正文后，当前实际应用方仍需读到与本次任务相关的必要内容，截断时继续分段读取。未选择的独立能力不得随配套文件暗中加载。
-
-待适配 H3 源文件只作储备；Seedance 不增加通用大师询问。无合适共享项时不从空清单要求选择；基础输入足够则按本岗位继续，真实缺口只暂停相关部分。
-'''
-    write(skills/'xcflow-control/references/runtime.md',runtime)
-    table='# 小虫的影视生产流｜实际岗位入口\n\n'+ '\n'.join(f'- [{x["role"]}](../../{x["name"]}/SKILL.md) · `{x["name"]}`' for x in role_index)+'\n'
-    write(skills/'xcflow-control/references/roles.md',table)
-    dump(skills/'xcflow-control/references/roles.json',role_index)
-    dump(skills/'xcflow-control/references/bindings.json',{'system':'小虫的影视生产流','version':'1.0.1','workspace':'../../../..','normative_root':'../../../../影视生产系统规范/规范整合稿_2026-09-05','library_root':'../../../../共享能力库','frozen_files':frozen['files']})
-    dump(PACKAGE/'制作与检查/岗位清单.json',role_index)
-    print(json.dumps({'skills_created':len(ROLES),'frozen_files_verified':len(frozen['files']),'package':str(PACKAGE)},ensure_ascii=False))
+    # SKILL.md and runtime.md are maintained sources. The old scaffolding
+    # templates predated authorized revisions and could silently undo them.
+    frozen = json.loads((BASE/'修订依据/正式冻结记录.json').read_text(encoding='utf-8-sig'))
+    for item in frozen['files']:
+        if hashlib.sha256((BASE/item['path']).read_bytes()).hexdigest() != item['sha256']:
+            raise RuntimeError('冻结正文校验不符：' + item['path'])
+    skills = PACKAGE/'skills'
+    expected = {'xcflow-' + row[0] for row in ROLES}
+    actual = {p.parent.name for p in skills.glob('xcflow-*/SKILL.md')}
+    if actual != expected:
+        raise RuntimeError('岗位入口集合不符：' + str(sorted(actual ^ expected)))
+    if not (skills/'xcflow-control/references/runtime.md').is_file():
+        raise RuntimeError('缺少当前运行与衔接说明')
+    role_index = []
+    for suffix, role in ROLES:
+        name = 'xcflow-' + suffix
+        path = skills/name/'SKILL.md'
+        body = path.read_text(encoding='utf-8-sig')
+        parts = body.split('---', 2)
+        if len(parts) != 3 or parts[0].strip():
+            raise RuntimeError('岗位入口缺少 frontmatter：' + name)
+        fields = dict(line.split(':', 1) for line in parts[1].splitlines() if ':' in line and not line.startswith(' '))
+        if fields.get('name', '').strip() != name:
+            raise RuntimeError('岗位入口名称不符：' + name)
+        description = json.loads(fields['description'].strip())
+        if not isinstance(description, str) or not description.strip():
+            raise RuntimeError('岗位描述为空：' + name)
+        role_index.append({'name': name, 'role': role, 'path': f'../../{name}/SKILL.md', 'description': description})
+    table = '# 小虫的影视生产流｜实际岗位入口\n\n' + '\n'.join(
+        f'- [{x["role"]}](../../{x["name"]}/SKILL.md) · `{x["name"]}`' for x in role_index) + '\n'
+    write(skills/'xcflow-control/references/roles.md', table)
+    dump(skills/'xcflow-control/references/roles.json', role_index)
+    binding_path = skills/'xcflow-control/references/bindings.json'
+    bindings = json.loads(binding_path.read_text(encoding='utf-8-sig')) if binding_path.exists() else {}
+    bindings.update({
+        'system': '小虫的影视生产流', 'workspace': '../../../..',
+        'normative_root': '../../../../影视生产系统规范/规范整合稿_2026-09-05',
+        'library_root': '../../../../共享能力库', 'frozen_files': frozen['files']})
+    dump(binding_path, bindings)
+    production_index = [dict(row, path=f"../skills/{row['name']}/SKILL.md") for row in role_index]
+    dump(PACKAGE/'制作与检查/岗位清单.json', production_index)
+    print(json.dumps({'skills_verified': len(role_index), 'frozen_files_verified': len(frozen['files']),
+                      'role_rules_preserved': True, 'package': str(PACKAGE)}, ensure_ascii=False))
 
 if __name__=='__main__':
     import sys

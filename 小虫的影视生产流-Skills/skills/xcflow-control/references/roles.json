@@ -123,12 +123,12 @@
     "name": "xcflow-shot-design",
     "role": "分镜与镜头设计综合执行",
     "path": "../../xcflow-shot-design/SKILL.md",
-    "description": "完成影视逐镜设计、生成单元组织和连续性检查，交付焦段、声音、受光及真实资产引用齐备的分镜。"
+    "description": "将场戏目的和表演转成逐镜观看过程，设计机位运动、光影与镜间衔接，决定单镜独立生成或组内跳切，交接生成时长与人物接续。"
   },
   {
     "name": "xcflow-video-prompt",
     "role": "视频生成综合执行",
     "path": "../../xcflow-video-prompt/SKILL.md",
-    "description": "把已确认影视分镜装配为 Seedance 或 MiniMax H3 正式视频 Prompt，处理准确引用、时长核对和表达污染修订。"
+    "description": "将已确认分镜装配为 Seedance、可灵或 MiniMax H3 的正式视频 Prompt，核对实际句子、生成时长、人物起幅与换视角接续、受光和声音。"
   }
 ]

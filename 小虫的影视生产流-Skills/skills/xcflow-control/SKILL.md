@@ -2,7 +2,7 @@
 name: xcflow-control
 description: "统筹小虫的影视生产流，处理用户指定的部门启动、职责归属、跨部门协调和回传的 Skill 优化信息。"
 metadata:
-  version: "1.0.2"
+  version: "1.1.1"
 ---
 
 # 小虫的影视生产流｜总控

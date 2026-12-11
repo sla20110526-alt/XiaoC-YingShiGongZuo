@@ -1,4 +1,4 @@
-"""Exercise installed file operations with isolated fixtures, not a model evaluation."""
+"""Exercise installed file operations; legacy text fixtures are not current model evaluations."""
 from pathlib import Path
 import copy
 import os
@@ -45,7 +45,17 @@ def main():
         raise AssertionError('本应拒绝的交付却成功')
     selection=read(FIXTURE/'选择记录.json')
     all_items=lib.query(root)
-    check('目录分类与储备隔离',lambda:require(len(all_items['candidates'])==36 and len(all_items['reserves'])==1,'36 个既有可选项；1 个待适配源文件单列'))
+    current_index=read(root/'接入索引.json')['entries']
+    candidate_keys={(x['id'],x['version']) for x in all_items['candidates']}
+    reserve_keys={(x['id'],x['version']) for x in all_items['reserves']}
+    expected_candidates={(x['id'],x['version']) for x in current_index if x['selectable']}
+    expected_reserves={(x['id'],x['version']) for x in current_index if not x['selectable']}
+    check('目录分类与储备隔离',lambda:require(
+        candidate_keys==expected_candidates and reserve_keys==expected_reserves
+        and candidate_keys.isdisjoint(reserve_keys)
+        and len(candidate_keys)==len(all_items['candidates'])
+        and len(reserve_keys)==len(all_items['reserves']),
+        f'查询与当前接入索引逐版本对应：{len(candidate_keys)} 个可选项；{len(reserve_keys)} 个储备，无重复或混入'))
     check('综合能力按一个条目返回',lambda:require(sum(x['id']=='train-to-busan-film-profile' for x in lib.query(root,domain='导演')['candidates'])==1,'导演查询中《釜山行》只有 1 项'))
     check('声音范围排除',lambda:require(all(x['id']!='train-to-busan-film-profile' for x in lib.query(root,domain='声音')['candidates']),'声音查询没有《釜山行》'))
     check('H3 无可加载适配项',lambda:require(len(lib.query(root,model='MiniMax H3')['candidates'])==0,'返回空候选和 1 个储备，允许原执行单元判断基础装配能否继续'))
@@ -94,15 +104,20 @@ def main():
         check('拒绝后快照仍保持原值',lambda:require(digest(target)==h,'原快照 SHA-256 未改变'))
         blocker=temp/'not-a-directory';blocker.write_text('fixture',encoding='utf-8')
         check('不可写路径不报告保存成功',lambda:rejected(lambda:snap.save(changed,blocker/'snapshot.md')))
-    # Check exact template invariants against the frozen source, not a duplicated rule list.
-    template=(WORKSPACE/'影视生产系统规范/规范整合稿_2026-09-05/模板/正式镜头Prompt模板_v1.0.md').read_text(encoding='utf-8-sig')
+    # These two expectations belong to the archived Seedance 2.0 fixture.
+    # Current production prompts have no universal subtitle or music footer.
     product=(FIXTURE/'Seedance2.0-装配结果.md').read_text(encoding='utf-8')
     blocks=re.findall(r'```text\n(.*?)```',product,re.S)
-    fixed=[next(line for line in template.splitlines() if line.startswith(prefix)) for prefix in ['光线规则：','字幕限制：','音乐限制：']]
-    check('单镜与镜头组的固定限制保持原文',lambda:require(len(blocks)==2 and all(all(line in b.splitlines() for line in fixed) for b in blocks),'两种完整 Prompt 的三个限制段均与冻结模板原文一致'))
+    historical_controls = (
+        '字幕限制：不要字幕，不将台词转写为画面文字，不添加标题或说明性文字。',
+        '音乐限制：不要音乐，不生成背景配乐或情绪铺底音乐。只保留已明确要求的对白、环境声和动作音效。',
+    )
+    check('历史样例的字幕与音乐限制',lambda:require(
+        len(blocks)==2 and all(all(line in block.splitlines() for line in historical_controls) for block in blocks),
+        '核对两份历史样例本身，现行模板按镜头实际需要填写'))
     durations=[float(x) for x in re.findall(r'镜头[12]，([\d.]+)秒。',blocks[0])]
     total=float(re.search(r'镜头组，([\d.]+)秒',blocks[0]).group(1))
-    check('逐镜时长与生成单元求和',lambda:require(durations==[4.5,3.5] and sum(durations)==total==8 and all(x*2==int(x*2) for x in durations) and total<=15,'4.5 + 3.5 = 8，符合 0.5 秒单位和冻结的 15 秒基线'))
+    check('历史 Seedance 2.0 样例时长求和',lambda:require(durations==[4.5,3.5] and sum(durations)==total==8 and all(x*2==int(x*2) for x in durations) and total<=15,'4.5 + 3.5 = 8；15 秒仅属该历史样例基线，不用于判定 Seedance 2.5 或其他当前模型上限'))
     after={str(p.relative_to(root)):digest(p) for p in root.rglob('*') if p.is_file()}
     check('查询与选版不写正式共享库',lambda:require(before==after,'正式库全部文件在查询与交付测试前后保持一致'))
     out={'test_type':'已安装辅助程序的实际文件操作与隔离反例；不包含另一个模型评估或真实出片','cases':results,'passed':sum(x['result']=='通过' for x in results),'failed':sum(x['result']=='失败' for x in results)}

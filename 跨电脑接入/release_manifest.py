@@ -10,10 +10,23 @@ ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = '跨电脑接入/完整文件清单.json'
 EXCLUDED_DIRS = {'.git', '.xcflow-local', '__pycache__'}
 EXCLUDED_NAMES = {'.git', '.DS_Store', 'Thumbs.db', '.env'}
+# Machine-specific receipts and reviews with off-repository project evidence.
+LOCAL_REPORTS = {
+    '小虫的影视生产流-Skills/检查与联调记录/' + name
+    for name in (
+        '资产设计与Prompt落实-2026-12-09.md',
+        '全流程核查与跨次生成连续性-2026-12-09.md',
+        '人物表演设计落实-2026-12-09.md',
+        '分镜设计思路与镜头语言落实-2026-12-09.md',
+        '视频分层装配与三岗意图传递-2026-12-10.md',
+        '全流程复查与问题清单-2026-12-10.md',
+    )
+}
 
 
 def excluded(path):
     return (any(part in EXCLUDED_DIRS for part in path.parts)
+            or path.as_posix() in LOCAL_REPORTS
             or path.name in EXCLUDED_NAMES or path.name.startswith('.env.')
             or path.name.endswith(('.pyc', '.xcflow-writing')))
 
@@ -81,7 +94,7 @@ def refresh(root=ROOT, release=None):
         rows.append({'path': rel, 'bytes': len(data), 'sha256': hashlib.sha256(data).hexdigest()})
     manifest.update({'schema_version': 2, 'files': rows,
                      'release_files_excluding_this_manifest': len(rows),
-                     'inventory_scope': '仓库完整发布文件，排除本清单自身、.git、.xcflow-local、__pycache__、*.pyc、.DS_Store、Thumbs.db、.env、.env.* 和 *.xcflow-writing；不跟随符号链接。',
+                     'inventory_scope': '仓库完整发布文件，排除本清单自身、.git、.xcflow-local、__pycache__、*.pyc、.DS_Store、Thumbs.db、.env、.env.*、*.xcflow-writing 及六份仅供本机使用的项目复查与安装回执。其余新增文件仍须入清单。',
                      'source_comparison_note': 'source_comparison 及其计数保留接入和既往修订的来源对照；当前发布内容以 files 的实际字节与校验值为准。'})
     if release:
         manifest['release'] = release

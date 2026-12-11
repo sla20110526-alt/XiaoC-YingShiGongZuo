@@ -83,7 +83,7 @@ def main():
         else:
             metadata=json.loads((repo_b/'.xcflow-local/宿主发现检查.json').read_text(encoding='utf-8'))
             observations.append({'case':'Codex 宿主发现隔离安装','passed':metadata['all_enabled'] and metadata['new_skill_count']==22,'observed':{'skills':metadata['new_skill_count'],'all_enabled':metadata['all_enabled'],'agent_turns_created':metadata['agent_turns_created']}})
-    result={'version':'1.0.2','scope':'当前电脑的隔离目录和隔离用户环境；不是对真实工作电脑的远程验证','cases':observations,'passed':sum(x['passed'] for x in observations),'failed':sum(not x['passed'] for x in observations)}
+    result={'version':json.loads((ROOT/'跨电脑接入/完整文件清单.json').read_text(encoding='utf-8-sig'))['release'],'scope':'当前电脑的隔离目录和隔离用户环境；不是对真实工作电脑的远程验证','cases':observations,'passed':sum(x['passed'] for x in observations),'failed':sum(not x['passed'] for x in observations)}
     out=local/'跨目录安装验证.json';out.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     print(json.dumps(result,ensure_ascii=False,indent=2))
     if result['failed']:raise SystemExit(1)
