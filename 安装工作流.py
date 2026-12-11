@@ -16,7 +16,7 @@ PACKAGE=ROOT/'小虫的影视生产流-Skills'
 SKILLS=PACKAGE/'skills'
 NORMS=ROOT/'影视生产系统规范/规范整合稿_2026-09-05'
 LIBRARY=ROOT/'共享能力库'
-VERSION='1.0.3'
+VERSION='1.0.4'
 LINK=re.compile(r'\[([^\]]*)\]\((<[^>]+>|[^)]+)\)')
 
 def sha(data):return hashlib.sha256(data).hexdigest()

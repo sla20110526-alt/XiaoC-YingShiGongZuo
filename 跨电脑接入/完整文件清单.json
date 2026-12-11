@@ -1,12 +1,12 @@
 {
   "system": "小虫的影视生产流",
-  "release": "1.0.3",
+  "release": "1.0.4",
   "source_scope": "新系统完整 Skill 包、全部正式规范及其修订历史、完整共享能力库、工作区入口；不包含旧系统仓库",
   "source_files": 320,
   "source_files_preserved": 271,
   "source_files_adapted": 49,
   "missing_source_files": 0,
-  "release_files_excluding_this_manifest": 461,
+  "release_files_excluding_this_manifest": 463,
   "source_comparison": [
     {
       "path": "小虫的影视生产流-Skills/README.md",
@@ -1947,8 +1947,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 4218,
-      "sha256": "fb1a9bbfde43c35c7463c7e911ab19f56345f575ee8ad6969dbb665ba39d1bf3"
+      "bytes": 4462,
+      "sha256": "390ceaa9be1b889b128cee2bca2c8876e6dc86bb0bbc731b5130b3aa503c342b"
     },
     {
       "path": "共享能力库/catalog.json",
@@ -2678,12 +2678,12 @@
     {
       "path": "安装工作流.py",
       "bytes": 10867,
-      "sha256": "e4e454a2bd23041af044f38bded4b88210ad714fb8699b73d20aaca7042d982d"
+      "sha256": "335fa7443630fb8fef5ca6f61e63b3158578cb2f5aa68b63f5d965d87106f81d"
     },
     {
       "path": "小虫的影视生产流-Skills/README.md",
-      "bytes": 4172,
-      "sha256": "a96f01f8158136703c65de2a2f99983c361f4a1092a82f253ee88709573f4d86"
+      "bytes": 4313,
+      "sha256": "47d528bd973eb1256198e2070f0286efa5aea5e605374e809787c2f6af2f4fff"
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-asset-control/SKILL.md",
@@ -2692,8 +2692,8 @@
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-asset-control/references/prompt-delivery.md",
-      "bytes": 5599,
-      "sha256": "d6a66fb62081d1d313db9ce5cd48a70cc159c802c53023d0defe9bf316f32a5c"
+      "bytes": 5964,
+      "sha256": "f4c419c838299e3834edc47d9652091f78ae78293872efa9507146ccf75ab699"
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-asset-priority/SKILL.md",
@@ -2732,8 +2732,8 @@
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-control/references/bindings.json",
-      "bytes": 19049,
-      "sha256": "c9b8702cc26548fea74bc2802758edde2c695792be4a3fd68af2511138ece24d"
+      "bytes": 19191,
+      "sha256": "7eea5985f3559ece1ee24575d8055001294e4ec610a57653abcfd1ab6159e164"
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-control/references/prompt-visibility.md",
@@ -2742,8 +2742,8 @@
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-control/references/roles.json",
-      "bytes": 6286,
-      "sha256": "a25c07c1bca51c3840a1995a07448126abf2055f9dfd65949c7958ac84cbac6d"
+      "bytes": 6320,
+      "sha256": "6fded7698c49e884c0489653767568094b6b2df9da5d937f59e282206f878802"
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-control/references/roles.md",
@@ -2753,7 +2753,7 @@
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-control/references/runtime.md",
       "bytes": 9028,
-      "sha256": "04a2ac6c918c9bd2275909a52d92e475e305d03fb8e8df3edff8651d2a98b712"
+      "sha256": "12d846a0b3db8e94bd021b022fe648229bb6a2e0821cc508557aa815fc19e32e"
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-creature-assets/SKILL.md",
@@ -2797,8 +2797,8 @@
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-project-style/SKILL.md",
-      "bytes": 4673,
-      "sha256": "ee763bb2451188d9217551251cc41db6a842a44e014185171231cc966d24f599"
+      "bytes": 5320,
+      "sha256": "33aaaae5608e6897d9520fb9d925b1b04a2bb2ef976a4096b0ea0b762481fc71"
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-project-style/references/lighting-design.md",
@@ -2807,8 +2807,13 @@
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-project-style/references/style-quality.md",
-      "bytes": 7944,
-      "sha256": "7e90de6a520436dd417c8ba2cebc8b8b8c970476b632bdfe4878973c19598a72"
+      "bytes": 7952,
+      "sha256": "9d4f8f99650a4d7163ab2a49850dbd64926fe5ac3b18d5842aaab683636a5e06"
+    },
+    {
+      "path": "小虫的影视生产流-Skills/skills/xcflow-project-style/references/项目风格锁定清单.md",
+      "bytes": 5701,
+      "sha256": "7b0e11475d87d8735296c0abd3171ca20a962dda58d7c0bb3d62a072f5953a6e"
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-prop-assets/SKILL.md",
@@ -2912,8 +2917,8 @@
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-shot-design/references/shot-language-design.md",
-      "bytes": 11010,
-      "sha256": "f571991c540a2473432c8be7dab8be4a9a19c37ef67aa99096bd35013f1cc000"
+      "bytes": 11336,
+      "sha256": "bc3b881856ea360f9b455d60440953f7654870f27c85c728a16d43449cf2b4c7"
     },
     {
       "path": "小虫的影视生产流-Skills/skills/xcflow-vfx-assets/SKILL.md",
@@ -2987,8 +2992,8 @@
     },
     {
       "path": "小虫的影视生产流-Skills/制作与检查/岗位清单.json",
-      "bytes": 6374,
-      "sha256": "06356adb9257dbb77e92b7f08424f85d571db39dee6e0939781dc4e93aa9788e"
+      "bytes": 6408,
+      "sha256": "2e4406339510b04b36487aba5022686d41b09f7dd5bdcfef02e0c655772d085c"
     },
     {
       "path": "小虫的影视生产流-Skills/实际情境联调/H3候选.json",
@@ -3857,8 +3862,8 @@
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/修订依据/正式冻结记录.json",
-      "bytes": 29980,
-      "sha256": "1b58dae245e0e9cec6f1610f5761128647be2197cbd1fb1d50ee239a343b8d3e"
+      "bytes": 31299,
+      "sha256": "1072d633d49f5a159b07847e84f65aee6e5db3afc8518b5b9447260afb9d1962"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/修订依据/生成单元与三岗交接_2026-12-11.md",
@@ -3872,8 +3877,8 @@
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/修订依据/规范文件索引.json",
-      "bytes": 106752,
-      "sha256": "8c5199e7ded9ee14dab41590eeef7be7fc1ffaf526865fcb8d7b8201dcc5afb2"
+      "bytes": 107928,
+      "sha256": "1c5b311d7c142289008da153a61cac34c7e9f1d72958845bed2b7626e31c9776"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/修订依据/逐条修改记录.json",
@@ -3896,9 +3901,14 @@
       "sha256": "7e7d8cb811c633b76fa579fdd38f8e2ff9c8e04ec91934ba58ba6b7142c9d8e6"
     },
     {
+      "path": "影视生产系统规范/规范整合稿_2026-09-05/修订依据/项目风格锁定_2026-12-11.md",
+      "bytes": 1460,
+      "sha256": "7e8e0d256f47000908f75e71086125a7f12bb73672d708996515991187189b6b"
+    },
+    {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/修订依据索引.md",
-      "bytes": 16932,
-      "sha256": "a8d62432b82d7db6c370a831dba49bc1e9f9538f53dde706bbab645753d6e19a"
+      "bytes": 17047,
+      "sha256": "90c7d4d5030b69baa6ddfb7303205ddb3820ef4f6f82719fc758a9bc4904820e"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/共享能力库/岗位职责.md",
@@ -4037,8 +4047,8 @@
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/正式冻结记录.md",
-      "bytes": 2643,
-      "sha256": "480c4dbf98dac7a6c5011c18a2b83b651714030195f1e1c5c980c20417164869"
+      "bytes": 2758,
+      "sha256": "595f9e418275993b44ad262f66a21a6b68f081605175af4436036212a23a56da"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/生产控制部/岗位职责.md",
@@ -4177,18 +4187,18 @@
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/项目风格锁定/岗位职责.md",
-      "bytes": 16610,
-      "sha256": "f4089454b95b19c262ea111754b14a6305eebe9b96992c7cc0d3869802bf3bdb"
+      "bytes": 17677,
+      "sha256": "4e60fc4551686131a5fad6e121f3abfe1d65cc36e03fe41ceaedb7edac61c511"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/项目风格锁定/执行流程.md",
-      "bytes": 16454,
-      "sha256": "a00680a80ba04c29f6d41c31827138c2ac494c2ccea749ba359668b313f7e7fa"
+      "bytes": 19195,
+      "sha256": "661ae6fd2fab820d3106a91182083cbd878f683ce74704e789b90a13ed6638b5"
     },
     {
       "path": "影视生产系统规范/规范整合稿_2026-09-05/项目风格锁定/输出约定.md",
-      "bytes": 15219,
-      "sha256": "ef08a6b72e712dda3d4de52bdf68b3c980d48be3787d560c39e85533e6292f04"
+      "bytes": 17252,
+      "sha256": "f75b5c42f132506315ef84658bade482ac4890e9732a582a16653f8533a8b4b9"
     },
     {
       "path": "跨电脑接入/release_manifest.py",
@@ -4222,8 +4232,8 @@
     },
     {
       "path": "跨电脑接入/说明.md",
-      "bytes": 2667,
-      "sha256": "51f05411a3e4d6dd0e2208d2f73b88bf4cb775875420577dcaed467260635334"
+      "bytes": 2810,
+      "sha256": "a2bca99cdaa8d8adf36f0fd8b86290dd985d7d921f871d398529e2471472618b"
     },
     {
       "path": "跨电脑接入/跨目录安装验证.json",

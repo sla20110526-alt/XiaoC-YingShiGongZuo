@@ -818,11 +818,20 @@
     "original_body_sha256": "95d1ea3c874d90fe2f36f7b938ecc6e7b44c4250dcc856c6b383e4fa72d2d77e",
     "merged_frozen_body_sha256": "95d1ea3c874d90fe2f36f7b938ecc6e7b44c4250dcc856c6b383e4fa72d2d77e",
     "revised_body_sha256": "c6226b117ed2d4f6e560fd2569243031ca6965e99e5fd8656b7fc68c8052237b",
-    "output_sha256": "f4089454b95b19c262ea111754b14a6305eebe9b96992c7cc0d3869802bf3bdb",
+    "output_sha256": "4e60fc4551686131a5fad6e121f3abfe1d65cc36e03fe41ceaedb7edac61c511",
     "refrozen_date": "2026-09-05",
     "freeze_confirmation": "确认重新冻结",
     "freeze_basis": "本轮修订重新冻结；其余沿用既有冻结",
-    "pre_refreeze_output_sha256": "a812aa4c80716c498d4aaf41c1692447b6e3723f90c987c0c2d8e9cbe07677ee"
+    "pre_refreeze_output_sha256": "a812aa4c80716c498d4aaf41c1692447b6e3723f90c987c0c2d8e9cbe07677ee",
+    "authorized_revisions": [
+      {
+        "id": "2026-12-11-project-style",
+        "date": "2026-12-11",
+        "before_output_sha256": "f4089454b95b19c262ea111754b14a6305eebe9b96992c7cc0d3869802bf3bdb",
+        "output_sha256": "4e60fc4551686131a5fad6e121f3abfe1d65cc36e03fe41ceaedb7edac61c511",
+        "basis": "修订依据/项目风格锁定_2026-12-11.md"
+      }
+    ]
   },
   {
     "unit": "项目风格锁定",
@@ -845,11 +854,20 @@
     "original_body_sha256": "ea97c9beaacdf1a8836968ae9afb1f260522111abd10599b102556ede4df6746",
     "merged_frozen_body_sha256": "ea97c9beaacdf1a8836968ae9afb1f260522111abd10599b102556ede4df6746",
     "revised_body_sha256": "b5e8ebf7146023f855b59a27318d711c3ecf64ca5ab0680a3f234b0d8160a7bf",
-    "output_sha256": "a00680a80ba04c29f6d41c31827138c2ac494c2ccea749ba359668b313f7e7fa",
+    "output_sha256": "661ae6fd2fab820d3106a91182083cbd878f683ce74704e789b90a13ed6638b5",
     "refrozen_date": "2026-09-05",
     "freeze_confirmation": "确认重新冻结",
     "freeze_basis": "本轮修订重新冻结；其余沿用既有冻结",
-    "pre_refreeze_output_sha256": "6c117e7fcca9d739cdde402460b1134a2a038a7c91bb6874b87afac21782590e"
+    "pre_refreeze_output_sha256": "6c117e7fcca9d739cdde402460b1134a2a038a7c91bb6874b87afac21782590e",
+    "authorized_revisions": [
+      {
+        "id": "2026-12-11-project-style",
+        "date": "2026-12-11",
+        "before_output_sha256": "a00680a80ba04c29f6d41c31827138c2ac494c2ccea749ba359668b313f7e7fa",
+        "output_sha256": "661ae6fd2fab820d3106a91182083cbd878f683ce74704e789b90a13ed6638b5",
+        "basis": "修订依据/项目风格锁定_2026-12-11.md"
+      }
+    ]
   },
   {
     "unit": "项目风格锁定",
@@ -872,11 +890,20 @@
     "original_body_sha256": "331b8e0da0e37cc48d4cbe4278b2621436e3b91d341785d4248f1ee885aed318",
     "merged_frozen_body_sha256": "331b8e0da0e37cc48d4cbe4278b2621436e3b91d341785d4248f1ee885aed318",
     "revised_body_sha256": "a4f13cfa57940ca25bcb332a3e3575de20a879c051ee6abf2d8deb3a71f8327e",
-    "output_sha256": "ef08a6b72e712dda3d4de52bdf68b3c980d48be3787d560c39e85533e6292f04",
+    "output_sha256": "f75b5c42f132506315ef84658bade482ac4890e9732a582a16653f8533a8b4b9",
     "refrozen_date": "2026-09-05",
     "freeze_confirmation": "确认重新冻结",
     "freeze_basis": "本轮修订重新冻结；其余沿用既有冻结",
-    "pre_refreeze_output_sha256": "bb986971473e57dcd7a97c64328e507c52997a5a2e2f77ea9993ce009bc15c52"
+    "pre_refreeze_output_sha256": "bb986971473e57dcd7a97c64328e507c52997a5a2e2f77ea9993ce009bc15c52",
+    "authorized_revisions": [
+      {
+        "id": "2026-12-11-project-style",
+        "date": "2026-12-11",
+        "before_output_sha256": "ef08a6b72e712dda3d4de52bdf68b3c980d48be3787d560c39e85533e6292f04",
+        "output_sha256": "f75b5c42f132506315ef84658bade482ac4890e9732a582a16653f8533a8b4b9",
+        "basis": "修订依据/项目风格锁定_2026-12-11.md"
+      }
+    ]
   },
   {
     "unit": "资产生产分控",

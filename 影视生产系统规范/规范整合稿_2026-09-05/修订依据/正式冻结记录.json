@@ -196,19 +196,22 @@
       "path": "项目风格锁定/岗位职责.md",
       "status": "正式冻结",
       "basis": "本轮修订重新冻结；其余沿用既有冻结",
-      "sha256": "f4089454b95b19c262ea111754b14a6305eebe9b96992c7cc0d3869802bf3bdb"
+      "sha256": "4e60fc4551686131a5fad6e121f3abfe1d65cc36e03fe41ceaedb7edac61c511",
+      "latest_authorized_revision": "2026-12-11"
     },
     {
       "path": "项目风格锁定/执行流程.md",
       "status": "正式冻结",
       "basis": "本轮修订重新冻结；其余沿用既有冻结",
-      "sha256": "a00680a80ba04c29f6d41c31827138c2ac494c2ccea749ba359668b313f7e7fa"
+      "sha256": "661ae6fd2fab820d3106a91182083cbd878f683ce74704e789b90a13ed6638b5",
+      "latest_authorized_revision": "2026-12-11"
     },
     {
       "path": "项目风格锁定/输出约定.md",
       "status": "正式冻结",
       "basis": "本轮修订重新冻结；其余沿用既有冻结",
-      "sha256": "ef08a6b72e712dda3d4de52bdf68b3c980d48be3787d560c39e85533e6292f04"
+      "sha256": "f75b5c42f132506315ef84658bade482ac4890e9732a582a16653f8533a8b4b9",
+      "latest_authorized_revision": "2026-12-11"
     },
     {
       "path": "资产生产分控/岗位职责.md",
@@ -640,6 +643,29 @@
           "path": "模板/正式镜头Prompt模板_v1.0.md",
           "before_sha256": "ce336d98f425d2b82ea0c6910328866595e6f937a2126ba00638aa9e497b5a3c",
           "after_sha256": "25628e463faf9d97891b76d870b0896b52819e4fa67bd5198a3d397fc1d39ff9"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-project-style",
+      "date": "2026-12-11",
+      "basis": "用户确认按讨论结果更新项目风格锁定单元。采用剧情剧照计划、摄影画面与运动分项、美术同框验证和逐项锁定清单。",
+      "report": "修订依据/项目风格锁定_2026-12-11.md",
+      "files": [
+        {
+          "path": "项目风格锁定/岗位职责.md",
+          "before_sha256": "f4089454b95b19c262ea111754b14a6305eebe9b96992c7cc0d3869802bf3bdb",
+          "after_sha256": "4e60fc4551686131a5fad6e121f3abfe1d65cc36e03fe41ceaedb7edac61c511"
+        },
+        {
+          "path": "项目风格锁定/执行流程.md",
+          "before_sha256": "a00680a80ba04c29f6d41c31827138c2ac494c2ccea749ba359668b313f7e7fa",
+          "after_sha256": "661ae6fd2fab820d3106a91182083cbd878f683ce74704e789b90a13ed6638b5"
+        },
+        {
+          "path": "项目风格锁定/输出约定.md",
+          "before_sha256": "ef08a6b72e712dda3d4de52bdf68b3c980d48be3787d560c39e85533e6292f04",
+          "after_sha256": "f75b5c42f132506315ef84658bade482ac4890e9732a582a16653f8533a8b4b9"
         }
       ]
     }

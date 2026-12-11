@@ -63,7 +63,7 @@
     "name": "xcflow-project-style",
     "role": "项目风格锁定",
     "path": "../skills/xcflow-project-style/SKILL.md",
-    "description": "根据影视项目资料建立并检验项目视觉风格，制作当前要求的风格测试 Prompt 和锁定结果。"
+    "description": "用电影宣传剧照式剧情关键帧验证项目视觉风格，按项交付画面类型、影调、摄影与美术的锁定清单、依据和缺口。"
   },
   {
     "name": "xcflow-asset-control",
